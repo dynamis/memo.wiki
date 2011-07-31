@@ -1,6 +1,6 @@
 dynamis のメモ  
 
-[ブラウザベンチマーク](bench)  
-[ライブラリ](library)
+[ブラウザベンチマーク](wiki/bench)  
+[ライブラリ](wiki/library)
 
-[その他ページ一覧](_pages)
+[その他ページ一覧](wiki/_pages)
