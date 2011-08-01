@@ -39,10 +39,10 @@ https://developer.mozilla.org/ja/Firefox_5_for_developers
 ## Firefox 4
 https://developer.mozilla.org/ja/Firefox_4_for_developers  
 
-* UI: Firefoxボタン, Tab on Top,
+* UI: Firefoxボタン, Tab on Top
 * DevTools: Web Console
 
-* HTML: Parser, sections, <video preload>, <video bufferd>
+* HTML: Parser, sections, \<video preload>, \<video bufferd>
 * Forms: :invalid, :valid, :required, :optional 
 * CSS: Transitions, -moz-calc(), -moz-element(), :-moz-any
 * Multimedia: WebGL, WebM
