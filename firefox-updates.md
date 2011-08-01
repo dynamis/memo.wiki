@@ -39,7 +39,10 @@ https://developer.mozilla.org/ja/Firefox_5_for_developers
 ## Firefox 4
 https://developer.mozilla.org/ja/Firefox_4_for_developers  
 
-* UI: Firefoxボタン, Tab on Top
+* Feature: Sync
+* Design: Firefoxボタン, Tab on Top
+* ステータスバー: ステータスバーを廃止、ステータスパネルとアドオンバーが残る
+* Perf: JägerMonkey
 * DevTools: Web Console
 
 * HTML: Parser, sections, \<video preload>, \<video bufferd>
@@ -59,14 +62,16 @@ https://developer.mozilla.org/ja/Firefox_3.6_for_developers
 ## Firefox 3.5
 https://developer.mozilla.org/ja/Firefox_3.5_for_developers  
 
-* 
-* 
+* Feature: プライベートブラウジング、プライバシー情報の消去->最近の履歴を消去
+* Design: ロゴ変更、テーマ微調整
+* ステータスバー: SSLドメイン名表示廃止
+* Perf: TraceMonkey
 
 ## Firefox 3
 https://developer.mozilla.org/ja/Firefox_3_for_developers  
 
-* 
-* 
+* Design: テーマ刷新
+* ロケーションバー: 大きい戻るボタン, EVSSLで運営者表示
 
 ## Firefox 2
 https://developer.mozilla.org/ja/Firefox_2_for_developers  
