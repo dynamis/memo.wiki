@@ -1,3 +1,5 @@
+セキュリティやプライバシーについて
+
 ## WebGL
 * 3次元 プラットフォーム https://dev.mozilla.jp/2011/06/a-three-dimensional-platform/
 * WebGL Considered Harmful http://blogs.technet.com/b/srd/archive/2011/06/16/webgl-considered-harmful.aspx
@@ -15,6 +17,21 @@
 * https://bugzilla.mozilla.org/show_bug.cgi?id=147777
 * https://developer.mozilla.org/en/CSS/Privacy_and_the_%3avisited_selector
 * Demo http://www.whattheinternetknowsaboutyou.com/
+
+## BrowserID
+* http://identity.mozilla.com/
+* BrowserIDの紹介：より良いサインインの手段 https://dev.mozilla.jp/2011/07/introducing-browserid-a-better-way-to-sign-in/
+* How BrowserID Works http://lloyd.io/how-browserid-works
+* Privacy and BrowserID http://identity.mozilla.com/post/7899984443/privacy-and-browserid
+* How BrowserID differs from OpenID http://identity.mozilla.com/post/7669886219/how-browserid-differs-from-openid
+
+## Do Not Track
+* 
+* 
+* 
+
+## DNSSEC
+* https://wiki.mozilla.org/Security/DNSSEC-TLS-details
 
 ## デモ
 * A New Type of Phishing Attack http://www.azarask.in/blog/post/a-new-type-of-phishing-attack/
