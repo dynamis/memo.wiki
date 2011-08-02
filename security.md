@@ -10,5 +10,11 @@
 * WebSockets - upgrade to ietf-07 https://bugzilla.mozilla.org/show_bug.cgi?id=640003
 * WebSocket: Implement new WebSocket protocol http://code.google.com/p/chromium/issues/detail?id=64470
 
+## CSS :visited
+* CSS の :visited に行われるプライバシー対策 https://dev.mozilla.jp/hacksmozillaorg/privacy-related-changes-coming-to-css-vistited/
+* https://bugzilla.mozilla.org/show_bug.cgi?id=147777
+* https://developer.mozilla.org/en/CSS/Privacy_and_the_%3avisited_selector
+* Demo http://www.whattheinternetknowsaboutyou.com/
+
 ## デモ
 * A New Type of Phishing Attack http://www.azarask.in/blog/post/a-new-type-of-phishing-attack/
