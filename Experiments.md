@@ -1,6 +1,13 @@
 ## Nightly UX ビルド
 * https://ftp.mozilla.org/pub/mozilla.org/firefox/nightly/latest-ux/
 
+## UX Team
+* Alex Limi http://limi.net/
+* UX improvements in Firefox 4 http://limi.net/articles/firefox-4/
+* Alex Faaborg http://blog.mozilla.com/faaborg/
+* http://people.mozilla.com/~faaborg/files/projects/
+* 
+
 ## プロトタイプアドオン
 ### Prospector http://mozillalabs.com/prospector/archives
 * ... まだまだ古いのいっぱい
@@ -8,10 +15,6 @@
 * Tab Focus http://mozillalabs.com/prospector/2011/07/14/tab-focus-automagically-organize-tab-groups/
 * Snaporama http://mozillalabs.com/prospector/2011/07/26/snaporama-extends-the-life-of-your-tabs/
 * One Liner http://mozillalabs.com/prospector/2011/07/28/oneliner-moves-navigation-to-the-tabs-toolbar/
-
-### xxx
-* 
-* 
 
 ## コンセプト＆モックアップ
 ### Firefox 4 Theme
@@ -36,13 +39,27 @@
 * Tablet http://www.flickr.com/photos/madhava_work/sets/72157626408641509/
 * Tablet Thinking http://www.slideshare.net/madhava/tablet-thinking-all-hands-april-2011
 
-### Widget
-* http://www.flickr.com/photos/madhava_work/sets/72157625893411005/
+### Extension
+* Install http://people.mozilla.com/~faaborg/files/projects/addOnInstallOnline/addOnInstallOnline.htm
 
-### Firefox Home 2
-* http://www.flickr.com/photos/madhava_work/sets/72157625999541262/
+### Web Apps & Widget
+* http://www.flickr.com/photos/madhava_work/sets/72157625893411005/
+* https://apps.mozillalabs.com/gallery/
+* Web Apps https://apps.mozillalabs.com/
+* Web Apps: UI Concepts https://apps.mozillalabs.com/gallery/
+* Demo Apps: https://apps.mozillalabs.com/appdir/
+* Web Site to Web Apps http://people.mozilla.com/~faaborg/files/projects/apps/creation-i1/
+
+### Firefox Sync & Home
+* Account Creation http://people.mozilla.com/~faaborg/files/projects/firefoxAccount/
+* Sync Setup http://people.mozilla.com/~faaborg/files/projects/sync/setup/
+* Firefox Home 2 http://www.flickr.com/photos/madhava_work/sets/72157625999541262/
+* Firefox Home Tab http://blog.mozilla.com/faaborg/2011/04/13/the-firefox-home-tab/
 
 ### Home Tab & New Tab Page
 * http://blog.mozilla.com/faaborg/2011/06/10/home-tab-and-new-tab-conceptual-mockups/
 
-
+## Concept Series
+* http://mozillalabs.com/conceptseries/
+* https://twitter.com/mozconcept
+** Seabird – A Community-driven Mobile Phone Concept http://mozillalabs.com/conceptseries/2010/09/23/seabird/
