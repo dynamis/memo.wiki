@@ -6,30 +6,41 @@ https://developer.mozilla.org/ja/Firefox_8_for_developers
 
 ## Firefox 7 (2011/09/27)
 https://developer.mozilla.org/ja/Firefox_7_for_developers  
+http://hacks.mozilla.org/2011/07/aurora7/  
 
 * ロケーションバー: http:// 省略 (ftp.* は除く)
-* Perf: Azuru API for Canvas
+* Perf: Azuru API for Canvas, GC 時間短縮, js perser 高速化
 * Memory: 時間ベース GC トリガ, TraceMonitor 遅延初期化
+* DevTools: about:memory でページ毎のメモリ表示, Web Console 用 API 追加:
+* console.dir(), console.time(), console.timeEnd(), console.group() and console.groupEnd()
+* Android: WebSocket
+
+* CSS: text-overflow: ellipsis
+* Navigation Timing
 
 ## Firefox 6 (2011/08/16)
 https://developer.mozilla.org/ja/Firefox_6_for_developers  
+http://hacks.mozilla.org/2011/05/aurora-6-is-here/  
+http://blog.mozilla.com/futurereleases/2011/05/27/firefoxaurora/  
 
 * ロケーションバー: ドメイン強調表示
-* マイクロサマリー廃止
-* DevTools: Scratchpad
+* マイクロサマリー廃止, about:permissions 実験導入, アドオンマネージャ内でプラグインチェック
+* Perf: 非アクティブタブで setTimeout() 長く, HTTP 再接続の高速化(キャッシュ), Panorama グループ遅延初期化
+* DevTools: Scratchpad, Web Console 分離可能に
 * about:memory update - GC/CC ボタン付き
 * Android: Android用テーマ(2.3~), MozOrientation->deviceorientation
 
 * HTML: track dom api
-* Forms: prgress UI
+* Forms: progress
 * CSS: text-decoration, hyphen, @-moz-document(urlregexp)
 * window.matchMedia()
 * WebSocket ietf-07, Server-Sent Event
+* JavaScript: WeakMap (Weak Reference)
 
 ## Firefox 5 (2011/06/21)
 https://developer.mozilla.org/ja/Firefox_5_for_developers  
 
-* Perf: Canvas API, CSS Selector & querySelector, HTTP connection cache
+* Perf: Canvas API, CSS Selector & querySelector
 * Android: DoNotTrack, WOFF
 
 * HTML: XHR onloadend イベント
