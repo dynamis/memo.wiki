@@ -49,6 +49,7 @@
 * Web Apps: UI Concepts https://apps.mozillalabs.com/gallery/
 * Demo Apps: https://apps.mozillalabs.com/appdir/
 * Web Site to Web Apps http://people.mozilla.com/~faaborg/files/projects/apps/creation-i1/
+* http://mozillalabs.com/blog/2011/07/web-apps-update-experiments-in-web-activities-app-discovery/
 
 ### Firefox Sync & Home
 * Account Creation http://people.mozilla.com/~faaborg/files/projects/firefoxAccount/
@@ -57,7 +58,7 @@
 * Firefox Home Tab http://blog.mozilla.com/faaborg/2011/04/13/the-firefox-home-tab/
 
 ### Home Tab & New Tab Page
-* http://blog.mozilla.com/faaborg/2011/06/10/home-tab-and-new-tab-conceptual-mockups/
+* experiments in Web Activities, App Discovery http://blog.mozilla.com/faaborg/2011/06/10/home-tab-and-new-tab-conceptual-mockups/
 
 ## Concept Series
 * http://mozillalabs.com/conceptseries/
