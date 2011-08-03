@@ -1,7 +1,7 @@
 ## Nightly UX ビルド
 * https://ftp.mozilla.org/pub/mozilla.org/firefox/nightly/latest-ux/
 
-## UX Team
+### UX Team
 * Alex Limi http://limi.net/
 * UX improvements in Firefox 4 http://limi.net/articles/firefox-4/
 * Alex Faaborg http://blog.mozilla.com/faaborg/
@@ -64,3 +64,20 @@
 * http://mozillalabs.com/conceptseries/
 * https://twitter.com/mozconcept
 ** Seabird – A Community-driven Mobile Phone Concept http://mozillalabs.com/conceptseries/2010/09/23/seabird/
+
+## New API
+### オーディオ
+* Audio Data API https://wiki.mozilla.org/Audio_Data_API
+* Audio Working Group http://www.w3.org/2011/audio/charter/
+* Web Audio API http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html
+ 
+### ジョイスティック
+* https://wiki.mozilla.org/JoystickAPI
+* https://bugzilla.mozilla.org/show_bug.cgi?id=604039
+
+### カメラ
+* Media Capture API http://www.w3.org/TR/media-capture-api/
+
+### ストリーミング, P2P
+* Media Processing API http://weblogs.mozillazine.org/roc/archives/2011/06/media_processin
+* http://hg.mozilla.org/users/rocallahan_mozilla.com/specs/raw-file/tip/StreamProcessing/StreamProcessing.html
