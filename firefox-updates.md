@@ -80,15 +80,21 @@ https://developer.mozilla.org/ja/Firefox_3.5_for_developers
 
 ## Firefox 3
 https://developer.mozilla.org/ja/Firefox_3_for_developers  
+https://developer.mozilla.org/ja/Updating_web_applications_for_Firefox_3  
+https://developer.mozilla.org/ja/Updating_extensions_for_Firefox_3  
+https://developer.mozilla.org/ja/New_in_JavaScript_1.8  
 
 * Design: テーマ刷新
 * ロケーションバー: 大きい戻るボタン, EVSSLで運営者表示
 
+* \<script> タグはHTML仕様に従って閉じタグ必須となる
+* JavaScript 1.8: 式クロージャ、ジェネレータ式、Array.reduce(), Array.reduceRight()
+
 ## Firefox 2
 https://developer.mozilla.org/ja/Firefox_2_for_developers  
+https://developer.mozilla.org/ja/JavaScript/New_in_JavaScript/1.7  
 
-* 
-* 
+* JavaScript 1.7: ジェネレータ、イテレータ、配列内包、let、分割代入
 
 ## Firefox 1.5
 https://developer.mozilla.org/ja/Firefox_1.5_for_developers  
