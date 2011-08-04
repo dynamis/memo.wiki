@@ -2,6 +2,8 @@
 
 ## WebGL
 * 3次元 プラットフォーム https://dev.mozilla.jp/2011/06/a-three-dimensional-platform/
+* A New Dimension for Browser Exploitation http://www.contextis.com/resources/blog/webgl/
+* WebGL – More WebGL Security Flaws http://www.contextis.com/resources/blog/webgl2/
 * WebGL Considered Harmful http://blogs.technet.com/b/srd/archive/2011/06/16/webgl-considered-harmful.aspx
 * WebGL considered harmful? - Silverlight XNA 3D considered harmful http://muizelaar.blogspot.com/2011/06/webgl-considered-harmful.html
 * DOS vulnerability in Silverlight 5's 3D (similar to WebGL DOS vulnerability) http://connect.microsoft.com/VisualStudio/feedback/details/676134/dos-vulnerability-in-silverlight-5s-3d-similar-to-webgl-dos-vulnerability
