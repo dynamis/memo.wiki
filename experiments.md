@@ -9,8 +9,21 @@
 * 
 
 ## プロトタイプアドオン
-### Prospector http://mozillalabs.com/prospector/archives
+### Prospector
+* http://mozillalabs.com/prospector/archives
 * ... まだまだ古いのいっぱい
+* Home Dash Menu http://mozillalabs.com/prospector/2011/04/01/easier-home-dash-menu-access/
+* AwesomeBar HD http://mozillalabs.com/prospector/2011/04/27/awesomebar-hd-find-what-you-want/  
+    http://mozillalabs.com/prospector/2011/04/29/keyboard-usage-with-awesomebar-hd/  
+    http://mozillalabs.com/prospector/2011/05/04/on-demand-categories-and-tab-assist/  
+    http://mozillalabs.com/prospector/2011/05/09/iterating-on-awesomebar-hd-with-user-studies/  
+    http://mozillalabs.com/prospector/2011/05/09/quickly-switch-searches-with-awesomebar-hd/  
+* AwesomeBar HD -> Twitter Addressbar Search http://mozillalabs.com/prospector/2011/06/01/exploring-social-search-with-twitter-address-bar-search/
+* LessChrome HD http://mozillalabs.com/prospector/2011/05/20/lesschrome-hd-more-space-to-browse/
+* RecallMonkey http://mozillalabs.com/prospector/2011/06/20/recallmonkey-finds-what-you-forget/  
+    http://mozillalabs.com/prospector/2011/06/23/recallmonkey-instant-and-other-tweaks/  
+    http://mozillalabs.com/prospector/2011/06/29/recallmonkey-looks-farther-and-deeper/  
+* Making Predictive Newtab smarter with behavior tracking http://mozillalabs.com/prospector/2011/06/24/making-predictive-newtab-smarter-with-behavior-tracking/
 * Colorful Search Tabs http://mozillalabs.com/prospector/2011/07/07/colorful-search-tabs-for-quick-searching/
 * Tab Focus http://mozillalabs.com/prospector/2011/07/14/tab-focus-automagically-organize-tab-groups/
 * Snaporama http://mozillalabs.com/prospector/2011/07/26/snaporama-extends-the-life-of-your-tabs/
