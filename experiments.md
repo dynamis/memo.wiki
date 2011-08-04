@@ -1,13 +1,3 @@
-## Nightly UX ビルド
-* https://ftp.mozilla.org/pub/mozilla.org/firefox/nightly/latest-ux/
-
-### UX Team
-* Alex Limi http://limi.net/
-* UX improvements in Firefox 4 http://limi.net/articles/firefox-4/
-* Alex Faaborg http://blog.mozilla.com/faaborg/
-* http://people.mozilla.com/~faaborg/files/projects/
-* 
-
 ## プロトタイプアドオン
 ### Prospector
 * http://mozillalabs.com/prospector/archives
@@ -29,7 +19,10 @@
 * Snaporama http://mozillalabs.com/prospector/2011/07/26/snaporama-extends-the-life-of-your-tabs/
 * One Liner http://mozillalabs.com/prospector/2011/07/28/oneliner-moves-navigation-to-the-tabs-toolbar/
 
-## コンセプト＆モックアップ
+## User Experience
+* Mockup Presentation http://people.mozilla.com/~shorlander/ux-presentation/ux-presentation.html
+* Nightly UX ビルド https://ftp.mozilla.org/pub/mozilla.org/firefox/nightly/latest-ux/
+
 ### Firefox 4 Theme
 * http://areweprettyyet.com/4/mainWindow/
 * http://areweprettyyet.com/4/traditionalMenu/
@@ -40,20 +33,18 @@
 * http://areweprettyyet.com/5/syncPromotion/
 * http://areweprettyyet.com/5/userAddOnSelection/
 
-### UX builds
-* http://people.mozilla.com/~shorlander/ux-presentation/ux-presentation.html
+### UX Team
+* Alex Limi http://limi.net/
+* UX improvements in Firefox 4 http://limi.net/articles/firefox-4/
+* Alex Faaborg http://blog.mozilla.com/faaborg/
+* http://people.mozilla.com/~faaborg/files/projects/
 
-### Dev Tools
-* https://wiki.mozilla.org/DevTools/DesignMockups
-
+## コンセプト＆モックアップ
 ### Fennec
 * Fennec 2.0 http://www.flickr.com/photos/madhava_work/sets/72157624962763028/
 * Android Theme http://www.flickr.com/photos/madhava_work/sets/72157625031737595/
 * Tablet http://www.flickr.com/photos/madhava_work/sets/72157626408641509/
 * Tablet Thinking http://www.slideshare.net/madhava/tablet-thinking-all-hands-april-2011
-
-### Extension
-* Install http://people.mozilla.com/~faaborg/files/projects/addOnInstallOnline/addOnInstallOnline.htm
 
 ### Web Apps & Widget
 * http://www.flickr.com/photos/madhava_work/sets/72157625893411005/
@@ -69,11 +60,21 @@
 * Sync Setup http://people.mozilla.com/~faaborg/files/projects/sync/setup/
 * Firefox Home 2 http://www.flickr.com/photos/madhava_work/sets/72157625999541262/
 * Firefox Home Tab http://blog.mozilla.com/faaborg/2011/04/13/the-firefox-home-tab/
+* https://wiki.mozilla.org/Features/Firefox_Home
+* HTML/JavaScript https://wiki.mozilla.org/Home/Features/app
+* iOS Wrapper App https://wiki.mozilla.org/Home/Features/wrapper
 
 ### Home Tab & New Tab Page
 * Home Tab and New Tab Conceptual Mockups http://blog.mozilla.com/faaborg/2011/06/10/home-tab-and-new-tab-conceptual-mockups/
+* https://bugzilla.mozilla.org/show_bug.cgi?id=455553
 
-## Concept Series
+### Dev Tools
+* https://wiki.mozilla.org/DevTools/DesignMockups
+
+### Extension Install
+* Install http://people.mozilla.com/~faaborg/files/projects/addOnInstallOnline/addOnInstallOnline.htm
+
+### Concept Series
 * http://mozillalabs.com/conceptseries/
 * https://twitter.com/mozconcept
 ** Seabird – A Community-driven Mobile Phone Concept http://mozillalabs.com/conceptseries/2010/09/23/seabird/
