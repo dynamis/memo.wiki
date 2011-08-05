@@ -1,16 +1,17 @@
 ## Firefox 9 (2011/12/20)
+https://developer.mozilla.org/en/Firefox_9_for_developers  
 
 * 
 * 
 
 ## Firefox 8 (2011/11/08)
-https://developer.mozilla.org/ja/Firefox_8_for_developers  
+https://developer.mozilla.org/en/Firefox_8_for_developers  
 
 * 
 * 
 
 ## Firefox 7 (2011/09/27)
-https://developer.mozilla.org/ja/Firefox_7_for_developers  
+https://developer.mozilla.org/en/Firefox_7_for_developers  
 http://hacks.mozilla.org/2011/07/aurora7/  
 
 * ロケーションバー: http:// 省略 (ftp.* は除く)
@@ -23,36 +24,40 @@ http://hacks.mozilla.org/2011/07/aurora7/
 * Android: WebSocketww
 
 * CSS: text-overflow: ellipsis
-* Navigation Timing
+* [Navigation Timing
 
 ## Firefox 6 (2011/08/16)
 https://developer.mozilla.org/ja/Firefox_6_for_developers  
 http://hacks.mozilla.org/2011/05/aurora-6-is-here/  
 http://blog.mozilla.com/futurereleases/2011/05/27/firefoxaurora/  
+https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/  
 
 * ロケーションバー: ドメイン強調表示
 * マイクロサマリー廃止, about:permissions 実験導入, アドオンマネージャ内でプラグインチェック
 * Perf: 非アクティブタブで setTimeout() 長く, HTTP 再接続の高速化(キャッシュ), Panorama グループ遅延初期化
-* DevTools: Scratchpad, Web Console 分離可能に
+* DevTools: Scratchpad 追加, Web Console 分離可能に
 * about:memory update - GC/CC ボタン付き
 * Android: Android用テーマ(2.3~), MozOrientation->deviceorientation
 
 * HTML: track dom api
 * Forms: progress
-* CSS: text-decoration, hyphen, @-moz-document(urlregexp)
+* CSS: text-decoration 波線なども, hyphen, @-moz-document(urlregexp)
 * window.matchMedia()
-* WebSocket ietf-07, Server-Sent Event
-* JavaScript: WeakMap (Weak Reference)
+* **WebSockets** ietf-07, _Server-Sent Event
+* JavaScript: [WeakMap](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/WeakMap) (Weak Reference) プロトタイプ実装
+
+* Addons: [Preferences API](https://developer.mozilla.org/en/Preferences/Using_preferences_from_application_code)
 
 ## Firefox 5 (2011/06/21)
 https://developer.mozilla.org/ja/Firefox_5_for_developers  
+https://dev.mozilla.jp/2011/06/firefox5-backward-compatibility/  
 
-* Perf: Canvas API, CSS Selector & querySelector
+* DoNotTrack 設定を設定画面中での配置移動
+* Perf: **Canvas API**, CSS Selector & querySelector
 * Android: DoNotTrack, WOFF
 
+* **CSS: Animations**
 * HTML: XHR onloadend イベント
-* CSS: Animations
-
 
 ## Firefox 4 (2010/03/22)
 https://developer.mozilla.org/ja/Firefox_4_for_developers  
