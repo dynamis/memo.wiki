@@ -1,4 +1,9 @@
-## Firefox 8
+## Firefox 9 (2011/12/20)
+
+* 
+* 
+
+## Firefox 8 (2011/11/08)
 https://developer.mozilla.org/ja/Firefox_8_for_developers  
 
 * 
@@ -10,10 +15,12 @@ http://hacks.mozilla.org/2011/07/aurora7/
 
 * ロケーションバー: http:// 省略 (ftp.* は除く)
 * Perf: Azuru API for Canvas, GC 時間短縮, js perser 高速化
-* Memory: 時間ベース GC トリガ, TraceMonitor 遅延初期化
+* Memory: 時間ベース GC トリガ, TraceMonitor 遅延初期化, Telemetry   
+    http://www.legitreviews.com/news/11038/  
+    http://blog.mozilla.com/nnethercote/2011/07/06/memshrink-progress-week-3/  
 * DevTools: about:memory でページ毎のメモリ表示, Web Console 用 API 追加:
-* console.dir(), console.time(), console.timeEnd(), console.group() and console.groupEnd()
-* Android: WebSocket
+    console.dir(), console.time(), console.timeEnd(), console.group() and console.groupEnd()
+* Android: WebSocketww
 
 * CSS: text-overflow: ellipsis
 * Navigation Timing
@@ -47,7 +54,7 @@ https://developer.mozilla.org/ja/Firefox_5_for_developers
 * CSS: Animations
 
 
-## Firefox 4
+## Firefox 4 (2010/03/22)
 https://developer.mozilla.org/ja/Firefox_4_for_developers  
 
 * Feature: Sync
@@ -64,13 +71,13 @@ https://developer.mozilla.org/ja/Firefox_4_for_developers
 * Security: CSP,
 * Privacy: CSS Visited, DoNotTrack
 
-## Firefox 3.6
+## Firefox 3.6 (2010-01-21)
 https://developer.mozilla.org/ja/Firefox_3.6_for_developers  
 
 * 
 * 
 
-## Firefox 3.5
+## Firefox 3.5 (2009/06/30)
 https://developer.mozilla.org/ja/Firefox_3.5_for_developers  
 
 * Feature: プライベートブラウジング、プライバシー情報の消去->最近の履歴を消去
@@ -78,7 +85,7 @@ https://developer.mozilla.org/ja/Firefox_3.5_for_developers
 * ステータスバー: SSLドメイン名表示廃止
 * Perf: TraceMonkey
 
-## Firefox 3
+## Firefox 3 (2008/06/17)
 https://developer.mozilla.org/ja/Firefox_3_for_developers  
 https://developer.mozilla.org/ja/Updating_web_applications_for_Firefox_3  
 https://developer.mozilla.org/ja/Updating_extensions_for_Firefox_3  
@@ -90,14 +97,13 @@ https://developer.mozilla.org/ja/New_in_JavaScript_1.8
 * \<script> タグはHTML仕様に従って閉じタグ必須となる
 * JavaScript 1.8: 式クロージャ、ジェネレータ式、Array.reduce(), Array.reduceRight()
 
-## Firefox 2
+## Firefox 2 (2006/10/24)
 https://developer.mozilla.org/ja/Firefox_2_for_developers  
 https://developer.mozilla.org/ja/JavaScript/New_in_JavaScript/1.7  
 
 * JavaScript 1.7: ジェネレータ、イテレータ、配列内包、let、分割代入
 
-## Firefox 1.5
+## Firefox 1.5 (2004/11/09)
 https://developer.mozilla.org/ja/Firefox_1.5_for_developers  
 
-* 
-* 
+## Firefox 1.0 (2004/11/09)
