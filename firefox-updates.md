@@ -61,6 +61,7 @@ https://dev.mozilla.jp/2011/06/firefox5-backward-compatibility/
 
 ## Firefox 4 (2010/03/22)
 https://developer.mozilla.org/ja/Firefox_4_for_developers  
+https://developer.mozilla.org/en/New_in_JavaScript_1.8.5  
 
 * Feature: Sync
 * Design: Firefoxボタン, Tab on Top
@@ -75,6 +76,8 @@ https://developer.mozilla.org/ja/Firefox_4_for_developers
 * WebSocket hixie-86 (default off)
 * Security: CSP,
 * Privacy: CSS Visited, DoNotTrack
+* JS 1.8.5: [Proxy](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Proxy), Object.create(), Object.defineProperty(), Object.seal(), Object.freeze() etc...
+* JS: [requestAnimationFrame](http://hacks.mozilla.org/2011/08/animating-with-javascript-from-setinterval-to-requestanimationframe/)
 
 ## Firefox 3.6 (2010-01-21)
 https://developer.mozilla.org/ja/Firefox_3.6_for_developers  
