@@ -70,6 +70,7 @@
 
 ### Dev Tools
 * https://wiki.mozilla.org/DevTools/DesignMockups
+* http://people.mozilla.com/~faaborg/files/projects/webDeveloper/web%20developer%20toolbar%20i1.png
 
 ### Extension Install
 * Install http://people.mozilla.com/~faaborg/files/projects/addOnInstallOnline/addOnInstallOnline.htm
@@ -83,6 +84,9 @@
 ### Boot to Gecko
 * https://wiki.mozilla.org/B2G
 * https://wiki.mozilla.org/B2G/FAQ
+
+### Web Activities, Web Intents
+* http://mozillalabs.com/blog/2011/07/web-apps-update-experiments-in-web-activities-app-discovery/
 
 ### オーディオ
 * Audio Data API https://wiki.mozilla.org/Audio_Data_API
@@ -99,6 +103,7 @@
 ### WebRTC (Real Time Communication)
 * http://www.webrtc.org/
 * http://www.whatwg.org/specs/web-apps/current-work/webrtc.html
+* http://mozillalabs.com/rainbow/2011/08/04/whats-next-rainbow-and-webrtc/
 
 ### ストリーミング, P2P
 * Media Processing API http://weblogs.mozillazine.org/roc/archives/2011/06/media_processin
