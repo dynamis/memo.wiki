@@ -79,12 +79,16 @@
 * https://twitter.com/mozconcept
 ** Seabird – A Community-driven Mobile Phone Concept http://mozillalabs.com/conceptseries/2010/09/23/seabird/
 
-## New API
+## New API, WebAPI, New Tech
+### Boot to Gecko
+* https://wiki.mozilla.org/B2G
+* https://wiki.mozilla.org/B2G/FAQ
+
 ### オーディオ
 * Audio Data API https://wiki.mozilla.org/Audio_Data_API
 * Audio Working Group http://www.w3.org/2011/audio/charter/
 * Web Audio API http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html
- 
+
 ### ジョイスティック
 * https://wiki.mozilla.org/JoystickAPI
 * https://bugzilla.mozilla.org/show_bug.cgi?id=604039
@@ -92,6 +96,20 @@
 ### カメラ
 * Media Capture API http://www.w3.org/TR/media-capture-api/
 
+### WebRTC (Real Time Communication)
+* http://www.webrtc.org/
+* http://www.whatwg.org/specs/web-apps/current-work/webrtc.html
+
 ### ストリーミング, P2P
 * Media Processing API http://weblogs.mozillazine.org/roc/archives/2011/06/media_processin
 * http://hg.mozilla.org/users/rocallahan_mozilla.com/specs/raw-file/tip/StreamProcessing/StreamProcessing.html
+
+### WebVTT (Video Text Tracks)
+* http://www.whatwg.org/specs/web-apps/current-work/webvtt.html
+* HTML5 video accessibility and the WebVTT file format http://ontwik.com/html5-2/html5-video-accessibility-and-the-webvtt-file-format/
+
+### pdf.js
+* pdf.js: Rendering PDF with HTML5 and JavaScript http://andreasgal.com/2011/06/15/pdf-js/
+* https://wiki.mozilla.org/PDF.js
+* https://github.com/andreasgal/pdf.js/
+* https://wiki.mozilla.org/PDF.js/Planning/1.0
