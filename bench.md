@@ -29,3 +29,5 @@ Asteroids: http://www.kevs3d.co.uk/dev/asteroidsbench/
 ### ブラウザ比較
 * 多数(150)のタブを開く場合のメモリと速度 Firefox vs Chrome http://gregor-wagner.com/?p=79
 * 同上 Firefox vs Opera http://gregor-wagner.com/?p=95
+
+* サイト読み込み完了時間、表示される領域描画までの時間の比較 Firefox5, Chrome12, Safari5, IE9 http://techcrunch.com/2011/08/08/whats-the-fastest-web-browser-in-the-real-world-chrome/
