@@ -15,7 +15,7 @@ https://developer.mozilla.org/en/Firefox_7_for_developers
 http://hacks.mozilla.org/2011/07/aurora7/  
 
 * ロケーションバー: **http:// 省略 (ftp.* は除く)**
-* Perf: **Azuru API for Canvas**, GC 時間短縮, js perser 高速化
+* Perf: **[Azuru API for Canvas](http://www.basschouten.com/blog1.php/comparing-performance-azure-vs-cairo)**, GC 時間短縮, js perser 高速化, [**起動時間短縮** (preload, 20~50%短縮)](http://glandium.org/blog/?p=2105)
 * Memory: **20~40%の使用メモリ削減** - 時間ベース GC トリガ, TraceMonitor 遅延初期化, etc  
     http://www.legitreviews.com/news/11038/  
     http://blog.mozilla.com/nnethercote/2011/07/06/memshrink-progress-week-3/  
