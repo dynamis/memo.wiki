@@ -1,19 +1,17 @@
 ## Nightly 8.0a1 (2011-08-10)
-* Kraken 1.1: 7561.7ms http://bit.ly/nDHQxm
-* Sunspider 0.9.1: http://www2.webkit.org/perf/sunspider/sunspider.html
-* V8 Bench v6: 3034
-
-* FishBowl: http://ie.microsoft.com/testdrive/Performance/FishBowl/Default.html
-* SpeedReading: 7sec
-* WebVizBench: 4540 - 17.83fps
-* Santa's Workshop: http://ie.microsoft.com/testdrive/Performance/SantasWorkshop/Default.xhtml
-* WebWorkderFoundain: http://ie.microsoft.com/testdrive/Graphics/WorkerFountains/Default.html
-* Firefiles: http://ie.microsoft.com/testdrive/Performance/Fireflies/Default.html
-
-* Peacekeeper: 4120 (3271, 3460, 12294, 5064, 3788, 5472) http://bit.ly/mW3hVd  
-* GUIMark2 - Vector Charting: 15.11 
-* GUIMark2 - Text Colum: 25.95 
-* Asteroids: 1112 - 24fps  
+Kraken 1.1: 7561.7ms http://bit.ly/nDHQxm  
+Sunspider 0.9.1: http://www2.webkit.org/perf/sunspider/sunspider.html  
+V8 Bench v6: 3034  
+FishBowl: http://ie.microsoft.com/testdrive/Performance/FishBowl/Default.html  
+SpeedReading: 7sec  
+WebVizBench: 4540 - 17.83fps  
+Santa's Workshop: http://ie.microsoft.com/testdrive/Performance/SantasWorkshop/Default.xhtml  
+WebWorkderFoundain: http://ie.microsoft.com/testdrive/Graphics/WorkerFountains/Default.html  
+Firefiles: http://ie.microsoft.com/testdrive/Performance/Fireflies/Default.html  
+Peacekeeper: 4120 (3271, 3460, 12294, 5064, 3788, 5472) http://bit.ly/mW3hVd  
+GUIMark2 - Vector Charting: 15.11  
+GUIMark2 - Text Colum: 25.95  
+Asteroids: 1112 - 24fps  
 
 ## Nightly 7.0a1 (2011-07-05)
 
