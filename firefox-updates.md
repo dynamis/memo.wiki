@@ -9,6 +9,7 @@ https://developer.mozilla.org/en/Firefox_8_for_developers
 
 * 
 * 
+* WebGL: [CORS でクロスドメインテクスチャ](https://developer.mozilla.org/en/WebGL/Cross-Domain_Textures)
 
 ## Firefox 7 (2011/09/27)
 https://developer.mozilla.org/en/Firefox_7_for_developers  
@@ -26,6 +27,7 @@ http://hacks.mozilla.org/2011/07/aurora7/
 
 * CSS: **text-overflow: ellipsis**
 * Navigation Timing
+* IPv6: [happy eyeballs](https://bugzilla.mozilla.org/show_bug.cgi?id=621558) (IPv6/IPv4 dual stackでの長時間タイムアウト防止)
 
 ## Firefox 6 (2011/08/16)
 https://developer.mozilla.org/ja/Firefox_6_for_developers  
