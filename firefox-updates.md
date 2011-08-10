@@ -61,6 +61,7 @@ https://dev.mozilla.jp/2011/06/firefox5-backward-compatibility/
 
 * **CSS: Animations**
 * HTML: XHR onloadend イベント
+* WebGL: [クロスドメインテクスチャ禁止 (security)](http://hacks.mozilla.org/2011/06/cross-domain-webgl-textures-disabled-in-firefox-5/)
 
 ## Firefox 4 (2010/03/22)
 https://developer.mozilla.org/ja/Firefox_4_for_developers  
