@@ -3,28 +3,28 @@ WebGL: Google Inc. -- ANGLE -- OpenGL ES 2.0 (ANGLE 0.0.0.611)
 画面解像度: 1024x768
 
 ## JavaScript Bench
-Kraken 1.1: http://krakenbenchmark.mozilla.org/  
-Sunspider 0.9.1: http://www2.webkit.org/perf/sunspider/sunspider.html  
-V8 Bench v6: http://v8.googlecode.com/svn/data/benchmarks/v6/run.html  
-Dromaeo: http://dromaeo.com/  
+* Kraken 1.1: http://krakenbenchmark.mozilla.org/
+* Sunspider 0.9.1: http://www2.webkit.org/perf/sunspider/sunspider.html
+* V8 Bench v6: http://v8.googlecode.com/svn/data/benchmarks/v6/run.html
+* Dromaeo: http://dromaeo.com/
 
 ## MS Demo
-FishIETank: http://ie.microsoft.com/testdrive/Performance/FishIETank/Default.html  
+* FishIETank: http://ie.microsoft.com/testdrive/Performance/FishIETank/Default.html  
 http://people.mozilla.org/~jmuizelaar/fishie/fishie.html  
-WebGL FishIETank: http://muizelaar.blogspot.com/2011/02/drawing-sprites-canvas-2d-vs-webgl.html  
-FishBowl: http://ie.microsoft.com/testdrive/Performance/FishBowl/Default.html  
-SpeedReading: http://ie.microsoft.com/testdrive/Performance/SpeedReading/default.html  
-WebVizBench: http://webvizbench.com/Default.htm?skipdetect  
-Santa's Workshop: http://ie.microsoft.com/testdrive/Performance/SantasWorkshop/Default.xhtml  
-WebWorkderFoundain: http://ie.microsoft.com/testdrive/Graphics/WorkerFountains/Default.html  
-Firefiles: http://ie.microsoft.com/testdrive/Performance/Fireflies/Default.html  
+* WebGL FishIETank: http://muizelaar.blogspot.com/2011/02/drawing-sprites-canvas-2d-vs-webgl.html  
+* FishBowl: http://ie.microsoft.com/testdrive/Performance/FishBowl/Default.html  
+* SpeedReading: http://ie.microsoft.com/testdrive/Performance/SpeedReading/default.html  
+* WebVizBench: http://webvizbench.com/Default.htm?skipdetect  
+* Santa's Workshop: http://ie.microsoft.com/testdrive/Performance/SantasWorkshop/Default.xhtml  
+* WebWorkderFoundain: http://ie.microsoft.com/testdrive/Graphics/WorkerFountains/Default.html  
+* Firefiles: http://ie.microsoft.com/testdrive/Performance/Fireflies/Default.html  
 
 ## Other Bench
-Peacekeeper: http://clients.futuremark.com/peacekeeper/index.action  
-GUIMark2 - Vector Charting: http://www.craftymind.com/factory/guimark2/HTML5AltChartingTest.html  
-GUIMark2 - Bitmap Gaming: http://www.craftymind.com/factory/guimark2/HTML5GamingTest.html  
-GUIMark2 - Text Colum: http://www.craftymind.com/factory/guimark2/HTML5TextTest.html  
-Asteroids: http://www.kevs3d.co.uk/dev/asteroidsbench/  
+* Peacekeeper: http://clients.futuremark.com/peacekeeper/index.action  
+* GUIMark2 - Vector Charting: http://www.craftymind.com/factory/guimark2/HTML5AltChartingTest.html  
+* GUIMark2 - Bitmap Gaming: http://www.craftymind.com/factory/guimark2/HTML5GamingTest.html  
+* GUIMark2 - Text Colum: http://www.craftymind.com/factory/guimark2/HTML5TextTest.html  
+* Asteroids: http://www.kevs3d.co.uk/dev/asteroidsbench/  
 
 ### ブラウザ比較
 * 多数(150)のタブを開く場合のメモリと速度 Firefox vs Chrome http://gregor-wagner.com/?p=79
