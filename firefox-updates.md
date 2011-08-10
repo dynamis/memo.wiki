@@ -67,19 +67,19 @@ https://dev.mozilla.jp/2011/06/firefox5-backward-compatibility/
 https://developer.mozilla.org/ja/Firefox_4_for_developers  
 https://developer.mozilla.org/en/New_in_JavaScript_1.8.5  
 
-* Feature: Sync
-* Design: Firefoxボタン, Tab on Top
-* ステータスバー: ステータスバーを廃止、ステータスパネルとアドオンバーが残る
-* Perf: JägerMonkey
+* Feature: **Sync**
+* Design: **Firefoxボタン**, **Tab on Top**
+* ステータスバー: **ステータスバー廃止**、ステータスパネルとアドオンバーが残る
+* Perf: **JägerMonkey**
 * DevTools: Web Console
 
-* HTML: Parser, sections, \<video preload>, \<video bufferd>
+* HTML: **Parser**, sections, \<video preload>, \<video bufferd>
 * Forms: :invalid, :valid, :required, :optional 
-* CSS: Transitions, -moz-calc(), -moz-element(), :-moz-any
-* Multimedia: WebGL, WebM
+* CSS: **Transitions**, -moz-calc(), -moz-element(), :-moz-any
+* Multimedia: **WebGL**, **WebM**
 * WebSocket hixie-86 (default off)
-* Security: CSP,
-* Privacy: CSS Visited, DoNotTrack
+* Security: **CSP**,
+* Privacy: **CSS Visited**, **DoNotTrack**
 * JS 1.8.5: [Proxy](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Proxy), Object.create(), Object.defineProperty(), Object.seal(), Object.freeze() etc...
 * JS: [requestAnimationFrame](http://hacks.mozilla.org/2011/08/animating-with-javascript-from-setinterval-to-requestanimationframe/)
 
