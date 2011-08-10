@@ -83,16 +83,23 @@ https://developer.mozilla.org/en/New_in_JavaScript_1.8.5
 ## Firefox 3.6 (2010-01-21)
 https://developer.mozilla.org/ja/Firefox_3.6_for_developers  
 
-* 
-* 
+* 軽量テーマ Personas
+
+* HTML: \<video poster>
+* CSS: WOFF, Gradient, multiple background, pointer-events, rem, 
+* JS: File API, MozOrientation
 
 ## Firefox 3.5 (2009/06/30)
 https://developer.mozilla.org/ja/Firefox_3.5_for_developers  
 
 * Feature: プライベートブラウジング、プライバシー情報の消去->最近の履歴を消去
-* Design: ロゴ変更、テーマ微調整
+* Design: ロゴ変更、テーマ微調整, ICC Color Profile
 * ステータスバー: SSLドメイン名表示廃止
-* Perf: TraceMonkey
+* Perf: TraceMonkey, DNS prefetch, Speculative parsing
+
+* HTML: \<audio>, \<video>, SVG Filter for HTML
+* CSS: WebFont (@font-face), Media Queries, CSS Transforms, text-shadow, -moz-box-shadow, -moz-border-image,
+* JS: localStorage, Web Workers, Geolocation, JSON, String.trim()
 
 ## Firefox 3 (2008/06/17)
 https://developer.mozilla.org/ja/Firefox_3_for_developers  
