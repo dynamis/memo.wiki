@@ -28,7 +28,8 @@ TraceMonitor 遅延初期化, [Panorama iQ fix](https://bugzilla.mozilla.org/sho
 * Analysis: **Telemetry** により実環境データを開発に反映
 * DevTools: about:memory で**ページ毎のメモリ**表示, Web Console 用 API 追加:
     console.dir(), console.time(), console.timeEnd(), console.group() and console.groupEnd()
-* Android: [WebSocket (e10s対応版)](https://bugzilla.mozilla.org/show_bug.cgi?id=537787)
+* Android: 終了メニュー追加, テキストコピー
+* Mobile WebDev: [WebSocket (e10s対応版)](https://bugzilla.mozilla.org/show_bug.cgi?id=537787)
 
 * CSS: **text-overflow: ellipsis**
 * JS: [Navigation Timing](https://bugzilla.mozilla.org/show_bug.cgi?id=570341) (Web Timing, window.performance.timing) - IE9/Chrome 実装済み
