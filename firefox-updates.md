@@ -61,7 +61,7 @@ https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/
 * **WebSockets** ietf-07, **Server-Sent Event**
 * JavaScript: [WeakMap](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/WeakMap) (Weak Reference) プロトタイプ実装
 
-* Android: **Android用テーマ(2.3~)**, 初回起動でスライド, 画像拡大品質向上
+* Android: **Android用テーマ(2.3~)**, タブレット対応, 初回起動でスライド, 画像拡大品質向上
 * Android WebDev: MozOrientation->**deviceorientation**, IndexedDB
 
 * Addons: [Preferences API](https://developer.mozilla.org/en/Preferences/Using_preferences_from_application_code)
