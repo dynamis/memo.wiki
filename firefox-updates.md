@@ -108,10 +108,12 @@ https://developer.mozilla.org/ja/Firefox_3.6_for_developers
 
 * HTML: \<video poster>
 * CSS: WOFF, Gradient, multiple background, pointer-events, rem, 
-* JS: File API, MozOrientation
+* JS API: File API, MozOrientation
+* JavaScript 1.8.2: Date.parse(YYYY-MM-DD)
 
 ## Firefox 3.5 (2009/06/30)
 https://developer.mozilla.org/ja/Firefox_3.5_for_developers  
+https://developer.mozilla.org/ja/New_in_JavaScript_1.8.1  
 
 * Feature: プライベートブラウジング、プライバシー情報の消去->最近の履歴を消去
 * Design: ロゴ変更、テーマ微調整, ICC Color Profile
@@ -120,7 +122,8 @@ https://developer.mozilla.org/ja/Firefox_3.5_for_developers
 
 * HTML: \<audio>, \<video>, SVG Filter for HTML
 * CSS: WebFont (@font-face), Media Queries, CSS Transforms, text-shadow, -moz-box-shadow, -moz-border-image,
-* JS: localStorage, Web Workers, Geolocation, JSON, String.trim()
+* JS API: localStorage, Web Workers, Geolocation
+* JavaScript 1.8.1: Object.getPrototypeOf(), JSON, String.trim()
 
 ## Firefox 3 (2008/06/17)
 https://developer.mozilla.org/ja/Firefox_3_for_developers  
