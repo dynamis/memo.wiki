@@ -12,27 +12,34 @@ https://developer.mozilla.org/en/Firefox_8_for_developers
 * WebGL: [CORS でクロスドメインテクスチャ](https://developer.mozilla.org/en/WebGL/Cross-Domain_Textures)
 
 ## Firefox 7 (2011/09/27)
+http://blog.mozilla.com/futurereleases/2011/07/07/firefoxaurora7/  
 https://developer.mozilla.org/en/Firefox_7_for_developers  
 http://hacks.mozilla.org/2011/07/aurora7/  
 
 * ロケーションバー: **http:// 省略 (ftp.* は除く)**
-* Perf: **[Azuru API for Canvas](http://www.basschouten.com/blog1.php/comparing-performance-azure-vs-cairo)**, GC 時間短縮, js perser 高速化, [**起動時間短縮**](http://glandium.org/blog/?p=2105) (win/linux は dll preload で20~50%短縮、super-cache ありの Vista/7 はほぼ変わらない)
-* Memory: **20~40%の使用メモリ削減** - 時間ベース GC トリガ, TraceMonitor 遅延初期化, etc  
+* Perf: **[Azuru for Canvas](http://www.basschouten.com/blog1.php/comparing-performance-azure-vs-cairo)**,
+GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07/01/faster-javascript-parsing/),
+[**起動時間短縮**](http://glandium.org/blog/?p=2105) (win/linux は dll preload で20~50%短縮、super-cache ありの Vista/7 はほぼ変わらない)
+* Memory: **20~40%の使用メモリ削減** - [時間ベース GC トリガ](http://blog.mozilla.com/nnethercote/2011/06/22/memshrink-progress-week-1/),
+TraceMonitor 遅延初期化, [Panorama iQ fix](https://bugzilla.mozilla.org/show_bug.cgi?id=664519) etc  
     http://www.legitreviews.com/news/11038/  
     http://blog.mozilla.com/nnethercote/2011/07/06/memshrink-progress-week-3/  
+* Sync: ブックマークとパスワードは即時同期に
 * Analysis: **Telemetry** により実環境データを開発に反映
 * DevTools: about:memory で**ページ毎のメモリ**表示, Web Console 用 API 追加:
     console.dir(), console.time(), console.timeEnd(), console.group() and console.groupEnd()
-* Android: WebSocket
+* Android: [WebSocket (e10s対応版)](https://bugzilla.mozilla.org/show_bug.cgi?id=537787)
 
 * CSS: **text-overflow: ellipsis**
-* Navigation Timing
+* JS: [Navigation Timing](https://bugzilla.mozilla.org/show_bug.cgi?id=570341) (Web Timing, window.performance.timing) - IE9/Chrome 実装済み
+* File: [FileReader.readAsArrayBuffer()](https://bugzilla.mozilla.org/show_bug.cgi?id=632255)
 * IPv6: [happy eyeballs](https://bugzilla.mozilla.org/show_bug.cgi?id=621558) (IPv6/IPv4 dual stackでの長時間タイムアウト防止)
 
 ## Firefox 6 (2011/08/16)
+http://blog.mozilla.com/futurereleases/2011/07/08/firefoxbeta6-0-2/  
+http://blog.mozilla.com/futurereleases/2011/05/27/firefoxaurora/  
 https://developer.mozilla.org/ja/Firefox_6_for_developers  
 http://hacks.mozilla.org/2011/05/aurora-6-is-here/  
-http://blog.mozilla.com/futurereleases/2011/05/27/firefoxaurora/  
 https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/  
 
 * ロケーションバー: ドメイン強調表示
@@ -40,7 +47,8 @@ https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/
 * Perf: 非アクティブタブで setTimeout() 長く, HTTP 再接続の高速化(キャッシュ), Panorama グループ遅延初期化
 * DevTools: **Scratchpad** 追加, Web Console 分離可能に
 * about:memory update - GC/CC ボタン付き
-* Android: **Android用テーマ(2.3~)**, MozOrientation->**deviceorientation**
+* Android: **Android用テーマ(2.3~)**, 初回起動でスライド, 画像拡大品質向上
+* Android WebDev: MozOrientation->**deviceorientation**, IndexedDB
 
 * HTML: track dom api
 * Forms: progress
@@ -52,6 +60,7 @@ https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/
 * Addons: [Preferences API](https://developer.mozilla.org/en/Preferences/Using_preferences_from_application_code)
 
 ## Firefox 5 (2011/06/21)
+http://blog.mozilla.com/futurereleases/2011/05/20/firefoxbeta/  
 https://developer.mozilla.org/ja/Firefox_5_for_developers  
 https://dev.mozilla.jp/2011/06/firefox5-backward-compatibility/  
 
