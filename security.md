@@ -1,4 +1,4 @@
-セキュリティやプライバシーについて
+[セキュリティやプライバシーについて](http://r.dynamis.jp/security)
 
 ## WebGL
 * 3次元 プラットフォーム https://dev.mozilla.jp/2011/06/a-three-dimensional-platform/
