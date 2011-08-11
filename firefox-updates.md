@@ -7,16 +7,20 @@ https://developer.mozilla.org/en/Firefox_9_for_developers
 ## Firefox 8 (2011/11/08)
 https://developer.mozilla.org/en/Firefox_8_for_developers  
 
-* 
-* 
+* UI:
+* Perf: 
+* Memory: 
 * WebGL: [CORS でクロスドメインテクスチャ](https://developer.mozilla.org/en/WebGL/Cross-Domain_Textures)
+
+* Android: 
+* Android WebDev:
 
 ## Firefox 7 (2011/09/27)
 http://blog.mozilla.com/futurereleases/2011/07/07/firefoxaurora7/  
 https://developer.mozilla.org/en/Firefox_7_for_developers  
 http://hacks.mozilla.org/2011/07/aurora7/  
 
-* ロケーションバー: **http:// 省略 (ftp.* は除く)**
+* UI: ロケーションバー **http:// 省略 (ftp.* は除く)**
 * Perf: **[Azuru for Canvas](http://www.basschouten.com/blog1.php/comparing-performance-azure-vs-cairo)**,
 GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07/01/faster-javascript-parsing/),
 [**起動時間短縮**](http://glandium.org/blog/?p=2105) (win/linux は dll preload で20~50%短縮、super-cache ありの Vista/7 はほぼ変わらない)
@@ -28,13 +32,14 @@ TraceMonitor 遅延初期化, [Panorama iQ fix](https://bugzilla.mozilla.org/sho
 * Analysis: **Telemetry** により実環境データを開発に反映
 * DevTools: about:memory で**ページ毎のメモリ**表示, Web Console 用 API 追加:
     console.dir(), console.time(), console.timeEnd(), console.group() and console.groupEnd()
-* Android: 終了メニュー追加, テキストコピー
-* Mobile WebDev: [WebSocket (e10s対応版)](https://bugzilla.mozilla.org/show_bug.cgi?id=537787)
 
 * CSS: **text-overflow: ellipsis**
 * JS: [Navigation Timing](https://bugzilla.mozilla.org/show_bug.cgi?id=570341) (Web Timing, window.performance.timing) - IE9/Chrome 実装済み
 * File: [FileReader.readAsArrayBuffer()](https://bugzilla.mozilla.org/show_bug.cgi?id=632255)
 * IPv6: [happy eyeballs](https://bugzilla.mozilla.org/show_bug.cgi?id=621558) (IPv6/IPv4 dual stackでの長時間タイムアウト防止)
+
+* Android: 終了メニュー追加, テキストコピー
+* Android WebDev: [WebSocket (e10s対応版)](https://bugzilla.mozilla.org/show_bug.cgi?id=537787)
 
 ## Firefox 6 (2011/08/16)
 http://blog.mozilla.com/futurereleases/2011/07/08/firefoxbeta6-0-2/  
@@ -48,8 +53,6 @@ https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/
 * Perf: 非アクティブタブで setTimeout() 長く, HTTP 再接続の高速化(キャッシュ), Panorama グループ遅延初期化
 * DevTools: **Scratchpad** 追加, Web Console 分離可能に
 * about:memory update - GC/CC ボタン付き
-* Android: **Android用テーマ(2.3~)**, 初回起動でスライド, 画像拡大品質向上
-* Android WebDev: MozOrientation->**deviceorientation**, IndexedDB
 
 * HTML: track dom api
 * Forms: progress
@@ -57,6 +60,9 @@ https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/
 * window.matchMedia()
 * **WebSockets** ietf-07, **Server-Sent Event**
 * JavaScript: [WeakMap](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/WeakMap) (Weak Reference) プロトタイプ実装
+
+* Android: **Android用テーマ(2.3~)**, 初回起動でスライド, 画像拡大品質向上
+* Android WebDev: MozOrientation->**deviceorientation**, IndexedDB
 
 * Addons: [Preferences API](https://developer.mozilla.org/en/Preferences/Using_preferences_from_application_code)
 
@@ -67,11 +73,13 @@ https://dev.mozilla.jp/2011/06/firefox5-backward-compatibility/
 
 * DoNotTrack 設定を設定画面中での配置移動
 * Perf: **Canvas API**, CSS Selector & querySelector
-* Android: DoNotTrack, WOFF
 
 * **CSS: Animations**
 * HTML: XHR onloadend イベント
 * WebGL: [クロスドメインテクスチャ禁止 (security)](http://hacks.mozilla.org/2011/06/cross-domain-webgl-textures-disabled-in-firefox-5/)
+
+* Android: DoNotTrack, WOFF
+
 
 ## Firefox 4 (2010/03/22)
 https://developer.mozilla.org/ja/Firefox_4_for_developers  
