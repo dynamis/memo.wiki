@@ -50,7 +50,7 @@ https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/
 
 * ロケーションバー: ドメイン強調表示
 * マイクロサマリー廃止, about:permissions 実験導入, **アドオンマネージャ内でプラグインチェック**
-* Perf: 非アクティブタブで setTimeout() 長く, HTTP 再接続の高速化(キャッシュ), Panorama グループ遅延初期化
+* Perf: 非アクティブタブで setTimeout() 長く, [HTTP 再接続の高速化(接続キャッシュ)](http://bitsup.blogspot.com/2010/12/accelerated-connection-retry-for-http.html), Panorama グループ遅延初期化
 * DevTools: **Scratchpad** 追加, Web Console 分離可能に
 * about:memory update - GC/CC ボタン付き
 
