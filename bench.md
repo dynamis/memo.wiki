@@ -26,6 +26,9 @@ GUIMark2 - Bitmap Gaming: http://www.craftymind.com/factory/guimark2/HTML5Gaming
 GUIMark2 - Text Colum: http://www.craftymind.com/factory/guimark2/HTML5TextTest.html  
 Asteroids: http://www.kevs3d.co.uk/dev/asteroidsbench/  
 
+## Memory Bench
+MemBench http://gregor-wagner.com/tmp/mem
+
 ### ブラウザ比較
 * 多数(150)のタブを開く場合のメモリと速度 Firefox vs Chrome http://gregor-wagner.com/?p=79
 * 同上 Firefox vs Opera http://gregor-wagner.com/?p=95
