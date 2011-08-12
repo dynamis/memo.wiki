@@ -4,6 +4,7 @@ https://developer.mozilla.org/en/Firefox_9_for_developers
 * 
 * 
 
+
 ## Firefox 8 (2011/11/08)
 https://developer.mozilla.org/en/Firefox_8_for_developers  
 
@@ -14,6 +15,7 @@ https://developer.mozilla.org/en/Firefox_8_for_developers
 
 * Android: 
 * Android WebDev:
+
 
 ## Firefox 7 (2011/09/27)
 http://blog.mozilla.com/futurereleases/2011/07/07/firefoxaurora7/  
@@ -41,6 +43,7 @@ TraceMonitor 遅延初期化, [Panorama iQ fix](https://bugzilla.mozilla.org/sho
 * Android: 終了メニュー追加, テキストコピー
 * Android WebDev: [WebSocket (e10s対応版)](https://bugzilla.mozilla.org/show_bug.cgi?id=537787)
 
+
 ## Firefox 6 (2011/08/16)
 http://blog.mozilla.com/futurereleases/2011/07/08/firefoxbeta6-0-2/  
 http://blog.mozilla.com/futurereleases/2011/05/27/firefoxaurora/  
@@ -50,8 +53,11 @@ https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/
 
 * ロケーションバー: ドメイン強調表示
 * マイクロサマリー廃止, about:permissions 実験導入, **アドオンマネージャ内でプラグインチェック**
-* Perf: 非アクティブタブで setTimeout() 長く, [HTTP 再接続の高速化(接続キャッシュ)](http://bitsup.blogspot.com/2010/12/accelerated-connection-retry-for-http.html), Panorama グループ遅延初期化
-* DevTools: **Scratchpad** 追加, Web Console 分離可能に
+* Perf: 非アクティブタブで setTimeout() 長く,
+  [HTTP 再接続の高速化(接続キャッシュ)](https://bugzilla.mozilla.org/show_bug.cgi?id=623948)
+* Startup: Panorama グループ遅延初期化
+* DevTools: **Scratchpad** 追加,
+  [Web Console 分離可能に](http://blog.mozilla.com/devtools/2011/05/28/web-console-where-you-want-it-to-be-with-nicer-completion-and-more/)
 * about:memory update - GC/CC ボタン付き
 
 * HTML: track dom api
@@ -65,6 +71,7 @@ https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/
 * Android WebDev: MozOrientation->**deviceorientation**, IndexedDB
 
 * Addons: [Preferences API](https://developer.mozilla.org/en/Preferences/Using_preferences_from_application_code)
+
 
 ## Firefox 5 (2011/06/21)
 http://blog.mozilla.com/futurereleases/2011/05/20/firefoxbeta/  
