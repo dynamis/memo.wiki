@@ -28,7 +28,7 @@ GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07
 TraceMonitor 遅延初期化, [Panorama iQ fix](https://bugzilla.mozilla.org/show_bug.cgi?id=664519) etc  
     http://www.legitreviews.com/news/11038/  
     http://blog.mozilla.com/nnethercote/2011/07/06/memshrink-progress-week-3/  
-* Sync: ブックマークとパスワードは即時同期に
+* Sync: ブックマークとパスワードを [Instant](https://bugzilla.mozilla.org/show_bug.cgi?id=600429) [Sync](https://bugzilla.mozilla.org/show_bug.cgi?id=664792)
 * Analysis: **Telemetry** により実環境データを開発に反映
 * DevTools: about:memory で**ページ毎のメモリ**表示, Web Console 用 API 追加:
     console.dir(), console.time(), console.timeEnd(), console.group() and console.groupEnd()
