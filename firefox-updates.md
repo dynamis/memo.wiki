@@ -26,7 +26,7 @@ http://hacks.mozilla.org/2011/07/aurora7/
 * Perf: **[Azuru for Canvas](http://www.basschouten.com/blog1.php/comparing-performance-azure-vs-cairo)**,
 GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07/01/faster-javascript-parsing/)
 * Startup: [**起動時間短縮**](http://glandium.org/blog/?p=2105) win/linux は dll preload で20~50%短縮、[supercache](http://forums.overclockers.com.au/showthread.php?t=640296) ありの Vista/7 はほぼ変化なし
-* Memory: **20~40%の使用メモリ削減** - [時間ベース GC トリガ](http://blog.mozilla.com/nnethercote/2011/06/22/memshrink-progress-week-1/),
+* Memory: **[20~30%, max 50% の使用メモリ削減](http://blog.mozilla.com/nnethercote/2011/08/09/firefox-7-is-lean-and-fast-2/)** - [時間ベース GC トリガ](http://blog.mozilla.com/nnethercote/2011/06/22/memshrink-progress-week-1/),
 TraceMonitor 遅延初期化, [Panorama iQ fix](https://bugzilla.mozilla.org/show_bug.cgi?id=664519) etc  
     http://www.legitreviews.com/news/11038/  
     http://blog.mozilla.com/nnethercote/2011/07/06/memshrink-progress-week-3/  
