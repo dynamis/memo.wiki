@@ -11,7 +11,7 @@ https://developer.mozilla.org/en/Firefox_8_for_developers
 * UI:
 * Perf: 
 * Memory: 
-* WebGL: [CORS でクロスドメインテクスチャ](https://developer.mozilla.org/en/WebGL/Cross-Domain_Textures)
+* WebGL: [CORS で](https://bugzilla.mozilla.org/show_bug.cgi?id=662599)[クロスドメインテクスチャ](https://developer.mozilla.org/en/WebGL/Cross-Domain_Textures)
 
 * Android: 
 * Android WebDev:
@@ -32,16 +32,18 @@ TraceMonitor 遅延初期化, [Panorama iQ fix](https://bugzilla.mozilla.org/sho
     http://blog.mozilla.com/nnethercote/2011/07/06/memshrink-progress-week-3/  
 * Sync: ブックマークとパスワードを [Instant](https://bugzilla.mozilla.org/show_bug.cgi?id=600429) [Sync](https://bugzilla.mozilla.org/show_bug.cgi?id=664792)
 * Analysis: **Telemetry** により実環境データを開発に反映
-* DevTools: about:memory で**ページ毎のメモリ**表示, Web Console 用 API 追加:
-    console.dir(), console.time(), console.timeEnd(), console.group() and console.groupEnd()
+* DevTools: about:memory で**ページ毎のメモリ**表示
+* Web Console: コンソールを開く前の console.log() も記録され開いたときに表示、サポート API 追加:
+  console.dir(), console.time(), console.timeEnd(), console.group() and console.groupEnd()
 
 * CSS: **text-overflow: ellipsis**
 * JS: [Navigation Timing](https://bugzilla.mozilla.org/show_bug.cgi?id=570341) (Web Timing, window.performance.timing) - IE9/Chrome 実装済み
+* WebSockets: [ietf-10](https://bugzilla.mozilla.org/show_bug.cgi?id=663871) (MozWebSocket)
 * File: [FileReader.readAsArrayBuffer()](https://bugzilla.mozilla.org/show_bug.cgi?id=632255)
 * IPv6: [happy eyeballs](https://bugzilla.mozilla.org/show_bug.cgi?id=621558) (IPv6/IPv4 dual stackでの長時間タイムアウト防止)
 
 * Android: 終了メニュー追加, テキストコピー
-* Android WebDev: [WebSocket (e10s対応版)](https://bugzilla.mozilla.org/show_bug.cgi?id=537787)
+* Android WebDev: [WebSocket (e10s対応)](https://bugzilla.mozilla.org/show_bug.cgi?id=537787)
 
 
 ## Firefox 6 (2011/08/16)
@@ -63,8 +65,8 @@ https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/
 * HTML: track dom api
 * Forms: progress
 * CSS: text-decoration 波線なども, hyphen, @-moz-document(urlregexp)
-* window.matchMedia()
-* **WebSockets** ietf-07, **Server-Sent Event**
+* JS API: window.matchMedia()
+* **WebSockets** ietf-07 (MozWebSocket), **Server-Sent Event**
 * JavaScript: [WeakMap](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/WeakMap) (Weak Reference) プロトタイプ実装
 
 * Android: **Android用テーマ(2.3~)**, タブレット対応, 初回起動でスライド, 画像拡大品質向上
