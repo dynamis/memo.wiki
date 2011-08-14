@@ -38,7 +38,7 @@ TraceMonitor 遅延初期化, [Panorama iQ fix](https://bugzilla.mozilla.org/sho
 
 * CSS: **text-overflow: ellipsis**
 * JS: [Navigation Timing](https://bugzilla.mozilla.org/show_bug.cgi?id=570341) (Web Timing, window.performance.timing) - IE9/Chrome 実装済み
-* WebSockets: [ietf-10](https://bugzilla.mozilla.org/show_bug.cgi?id=663871) (MozWebSocket)
+* WebSockets: [ietf-10](https://bugzilla.mozilla.org/show_bug.cgi?id=663871) (MozWebSocket, 08~10 互換)
 * File: [FileReader.readAsArrayBuffer()](https://bugzilla.mozilla.org/show_bug.cgi?id=632255)
 * IPv6: [happy eyeballs](https://bugzilla.mozilla.org/show_bug.cgi?id=621558) (IPv6/IPv4 dual stackでの長時間タイムアウト防止)
 
