@@ -72,7 +72,7 @@ https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/
 * JavaScript: [WeakMap](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/WeakMap) (Weak Reference) プロトタイプ実装
 
 * Android: **Android用テーマ(2.3~)**, タブレット対応, 初回起動でスライド, 画像拡大品質向上
-* Android WebDev: MozOrientation->**deviceorientation**,
+* Android WebDev: MozOrientation -> [**deviceorientation**](https://bugzilla.mozilla.org/show_bug.cgi?id=615597),
   [single-touch API](http://digdug2k.wordpress.com/2011/05/02/touchevents/), IndexedDB
 
 * Addons: [Preferences API](https://developer.mozilla.org/en/Preferences/Using_preferences_from_application_code)
