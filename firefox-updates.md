@@ -8,7 +8,7 @@ https://developer.mozilla.org/en/Firefox_9_for_developers
 ## Firefox 8 (2011/11/08)
 https://developer.mozilla.org/en/Firefox_8_for_developers  
 
-* UI:
+* UI: [無断インストールアドオンを削除可能に](http://blog.mozilla.com/addons/2011/08/11/strengthening-user-control-of-add-ons/)
 * Perf: 
 * Memory: 
 * WebGL: [CORS で](https://bugzilla.mozilla.org/show_bug.cgi?id=662599)[クロスドメインテクスチャ](https://developer.mozilla.org/en/WebGL/Cross-Domain_Textures)
