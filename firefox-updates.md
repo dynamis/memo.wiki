@@ -18,6 +18,7 @@ https://developer.mozilla.org/en/Firefox_8_for_developers
 
 
 ## Firefox 7 (2011/09/27)
+https://dev.mozilla.jp/2011/08/firefox7/  
 http://blog.mozilla.com/futurereleases/2011/07/07/firefoxaurora7/  
 https://developer.mozilla.org/en/Firefox_7_for_developers  
 http://hacks.mozilla.org/2011/07/aurora7/  
