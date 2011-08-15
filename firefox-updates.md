@@ -40,7 +40,7 @@ GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07
 
 * CSS: **text-overflow: ellipsis**
 * JS: [Navigation Timing](https://bugzilla.mozilla.org/show_bug.cgi?id=570341) (Web Timing, window.performance.timing) - IE9/Chrome 実装済み
-* WebSockets: [ietf-10](https://bugzilla.mozilla.org/show_bug.cgi?id=663871) (MozWebSocket, 08~10 互換)
+* WebSocket: [ietf-10](https://bugzilla.mozilla.org/show_bug.cgi?id=663871) (MozWebSocket, 08~10 互換)
 * File: [FileReader.readAsArrayBuffer()](https://bugzilla.mozilla.org/show_bug.cgi?id=632255)
 * IPv6: [happy eyeballs](https://bugzilla.mozilla.org/show_bug.cgi?id=621558) (IPv6/IPv4 dual stackでの長時間タイムアウト防止)
 
@@ -68,7 +68,7 @@ https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/
 * Forms: progress
 * CSS: text-decoration 波線なども, hyphen, @-moz-document(urlregexp)
 * JS API: window.matchMedia()
-* **WebSockets** ietf-07 (MozWebSocket), **Server-Sent Event**
+* **WebSocket** ietf-07 (MozWebSocket), **Server-Sent Event**
 * JavaScript: [WeakMap](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/WeakMap) (Weak Reference) プロトタイプ実装
 
 * Android: **Android用テーマ(2.3~)**, タブレット対応, 初回起動でスライド, 画像拡大品質向上
