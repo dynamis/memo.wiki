@@ -1,19 +1,15 @@
 ## Firefox 6 Final:
 Kraken 1.1: http://krakenbenchmark.mozilla.org/  
-Sunspider 0.9.1: http://www2.webkit.org/perf/sunspider/sunspider.html  
-V8 Bench v6: http://v8.googlecode.com/svn/data/benchmarks/v6/run.html  
-FishIETank: http://ie.microsoft.com/testdrive/Performance/FishIETank/Default.html  
-http://people.mozilla.org/~jmuizelaar/fishie/fishie.html  
-WebGL FishIETank: http://muizelaar.blogspot.com/2011/02/drawing-sprites-canvas-2d-vs-webgl.html  
-FishBowl: http://ie.microsoft.com/testdrive/Performance/FishBowl/Default.html  
-SpeedReading: http://ie.microsoft.com/testdrive/Performance/SpeedReading/default.html  
-WebVizBench: http://webvizbench.com/Default.htm?skipdetect  
+Sunspider 0.9.1: 351.8 http://bit.ly/nIYGmm    
+V8 Bench v6: 3020  
+FishBowl: 60fps@100, 16fps@250, 7fps@500  
+SpeedReading: 11sec  
+WebVizBench: 3510 - 7.8fps   
 Paintball : 31.29sec  
 Peacekeeper: http://clients.futuremark.com/peacekeeper/index.action  
-GUIMark2 - Vector Charting: http://www.craftymind.com/factory/guimark2/HTML5AltChartingTest.html  
-GUIMark2 - Bitmap Gaming: http://www.craftymind.com/factory/guimark2/HTML5GamingTest.html  
-GUIMark2 - Text Colum: http://www.craftymind.com/factory/guimark2/HTML5TextTest.html  
-Asteroids: http://www.kevs3d.co.uk/dev/asteroidsbench/  
+GUIMark2 - Vector Charting: 15.9fps  
+GUIMark2 - Text Colum: 31.62fps  
+Asteroids: 634 - 14fps  
 
 ## Firefox 5 Final:
 
