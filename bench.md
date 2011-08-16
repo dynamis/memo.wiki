@@ -1,6 +1,14 @@
 ベンチ実行環境: Windows7@MacBookAir:  
 WebGL: Google Inc. -- ANGLE -- OpenGL ES 2.0 (ANGLE 0.0.0.611)  
-画面解像度: 1024x768
+画面解像度: 1024x768  
+
+## Bench Results
+* Firefox: https://github.com/dynamis/memo/wiki/bench-firefox
+* Aurora: https://github.com/dynamis/memo/wiki/bench-aurora
+* Nightly: https://github.com/dynamis/memo/wiki/bench-nightly
+* IE: https://github.com/dynamis/memo/wiki/bench-ie
+* Chrome: https://github.com/dynamis/memo/wiki/bench-chrome
+* Safari: https://github.com/dynamis/memo/wiki/bench-safari
 
 ## JavaScript Bench
 Kraken 1.1: http://krakenbenchmark.mozilla.org/  
