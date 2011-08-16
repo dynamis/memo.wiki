@@ -1,9 +1,7 @@
 ## Nightly 8.0a1 (2011-08-15)
-Sunspider 0.9.1: http://www2.webkit.org/perf/sunspider/sunspider.html  
-FishBowl: http://ie.microsoft.com/testdrive/Performance/FishBowl/Default.html  
-Santa's Workshop: http://ie.microsoft.com/testdrive/Performance/SantasWorkshop/Default.xhtml  
-WebWorkderFoundain: http://ie.microsoft.com/testdrive/Graphics/WorkerFountains/Default.html  
-Firefiles: http://ie.microsoft.com/testdrive/Performance/Fireflies/Default.html  
+Sunspider 0.9.1: 345.6ms http://bit.ly/mXmLex  
+FishBowl: 60fps@250, 33fps@500, 21fps@750, 15fps@1000
+Paintball: 11.32sec  
 
 ## Nightly 8.0a1 (2011-08-10)
 Kraken 1.1: 7561.7ms http://bit.ly/nDHQxm  
