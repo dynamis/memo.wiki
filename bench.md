@@ -23,6 +23,7 @@ WebGL FishIETank: http://muizelaar.blogspot.com/2011/02/drawing-sprites-canvas-2
 FishBowl: http://ie.microsoft.com/testdrive/Performance/FishBowl/Default.html  
 SpeedReading: http://ie.microsoft.com/testdrive/Performance/SpeedReading/default.html  
 WebVizBench: http://webvizbench.com/Default.htm?skipdetect  
+Paintball : http://ie.microsoft.com/testdrive/Performance/Paintball/Default.html  
 Santa's Workshop: http://ie.microsoft.com/testdrive/Performance/SantasWorkshop/Default.xhtml  
 WebWorkderFoundain: http://ie.microsoft.com/testdrive/Graphics/WorkerFountains/Default.html  
 Firefiles: http://ie.microsoft.com/testdrive/Performance/Fireflies/Default.html  
