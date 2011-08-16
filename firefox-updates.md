@@ -1,5 +1,6 @@
 ## Firefox 9 (2011/12/20)
 https://developer.mozilla.org/en/Firefox_9_for_developers  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
 
 * 
 * 
@@ -7,6 +8,7 @@ https://developer.mozilla.org/en/Firefox_9_for_developers
 
 ## Firefox 8 (2011/11/08)
 https://developer.mozilla.org/en/Firefox_8_for_developers  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
 
 * UI: [無断インストールアドオンの管理](http://blog.mozilla.com/addons/2011/08/11/strengthening-user-control-of-add-ons/) -
   [デフォルト無効、ユーザがインストール確認](https://bugzilla.mozilla.org/show_bug.cgi?id=476430), [更新時に継続利用確認](https://bugzilla.mozilla.org/show_bug.cgi?id=596343)
@@ -23,6 +25,7 @@ https://dev.mozilla.jp/2011/08/firefox7/
 http://blog.mozilla.com/futurereleases/2011/07/07/firefoxaurora7/  
 https://developer.mozilla.org/en/Firefox_7_for_developers  
 http://hacks.mozilla.org/2011/07/aurora7/  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/7.0  
 
 * UI: ロケーションバー **http:// 省略 (ftp.* は除く)**
 * Perf: **[Azuru for Canvas](http://www.basschouten.com/blog1.php/comparing-performance-azure-vs-cairo)**,
@@ -56,6 +59,7 @@ http://blog.mozilla.com/futurereleases/2011/05/27/firefoxaurora/
 https://developer.mozilla.org/ja/Firefox_6_for_developers  
 http://hacks.mozilla.org/2011/05/aurora-6-is-here/  
 https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/6.0  
 
 * ロケーションバー: ドメイン強調表示
 * マイクロサマリー廃止, about:permissions 実験導入, **アドオンマネージャ内でプラグインチェック**
@@ -84,6 +88,7 @@ https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/
 http://blog.mozilla.com/futurereleases/2011/05/20/firefoxbeta/  
 https://developer.mozilla.org/ja/Firefox_5_for_developers  
 https://dev.mozilla.jp/2011/06/firefox5-backward-compatibility/  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/5.0  
 
 * DoNotTrack 設定を設定画面中での配置移動
 * Perf: **Canvas API**, CSS Selector & querySelector
@@ -98,6 +103,7 @@ https://dev.mozilla.jp/2011/06/firefox5-backward-compatibility/
 ## Firefox 4 (2010/03/22)
 https://developer.mozilla.org/ja/Firefox_4_for_developers  
 https://developer.mozilla.org/en/New_in_JavaScript_1.8.5  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0  
 
 * Feature: **Sync**
 * Design: **Firefoxボタン**, **Tab on Top**
@@ -117,6 +123,7 @@ https://developer.mozilla.org/en/New_in_JavaScript_1.8.5
 
 ## Firefox 3.6 (2010-01-21)
 https://developer.mozilla.org/ja/Firefox_3.6_for_developers  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.6  
 
 * 軽量テーマ Personas
 
@@ -128,6 +135,7 @@ https://developer.mozilla.org/ja/Firefox_3.6_for_developers
 ## Firefox 3.5 (2009/06/30)
 https://developer.mozilla.org/ja/Firefox_3.5_for_developers  
 https://developer.mozilla.org/ja/New_in_JavaScript_1.8.1  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.5  
 
 * Feature: プライベートブラウジング、プライバシー情報の消去->最近の履歴を消去
 * Design: ロゴ変更、テーマ微調整, ICC Color Profile
