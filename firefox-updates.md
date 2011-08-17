@@ -1,7 +1,7 @@
 ## Firefox not yet
 
 * Memory: 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189), [NSPR でのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=676457)
-
+* Memory: [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
 
 ## Firefox 9 (2011/12/20)
 https://developer.mozilla.org/en/Firefox_9_for_developers  
