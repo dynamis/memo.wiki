@@ -72,8 +72,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/6.0
 
 * HTML: track dom api
 * Forms: progress
-* CSS: text-decoration 波線なども, hyphen, @-moz-document(urlregexp)
-* JS API: window.matchMedia()
+* CSS: **text-decoration** 波線なども, **hyphen**, @-moz-document(urlregexp)
+* JS API: window.**matchMedia()**
 * **WebSocket** ietf-07 (MozWebSocket), **Server-Sent Event**
 * JavaScript: [WeakMap](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/WeakMap) (Weak Reference) プロトタイプ実装
 
