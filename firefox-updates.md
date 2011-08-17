@@ -1,6 +1,6 @@
 ## Firefox not yet
 
-* Memory: 続メモリ確保ミス修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189), [NSPR でのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=676457)
+* Memory: 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189), [NSPR でのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=676457)
 
 
 ## Firefox 9 (2011/12/20)
@@ -17,8 +17,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0
 * UI: [無断インストールアドオンの管理](http://blog.mozilla.com/addons/2011/08/11/strengthening-user-control-of-add-ons/) -
   [デフォルト無効、ユーザがインストール確認](https://bugzilla.mozilla.org/show_bug.cgi?id=476430), [更新時に継続利用確認](https://bugzilla.mozilla.org/show_bug.cgi?id=596343)
 * Perf: 
-* Memory: [メモリ確保ミス修正](http://blog.mozilla.com/nnethercote/2011/08/05/clownshoes-available-in-sizes-2101-and-up/) -
-  [文字列連結時に 2^x+2](https://bugzilla.mozilla.org/show_bug.cgi?id=675132)
+* Memory: [メモリ確保サイズ修正](http://blog.mozilla.com/nnethercote/2011/08/05/clownshoes-available-in-sizes-2101-and-up/) - [文字列連結時に 2^x+2](https://bugzilla.mozilla.org/show_bug.cgi?id=675132)
 * WebGL: [CORS で](https://bugzilla.mozilla.org/show_bug.cgi?id=662599)[クロスドメインテクスチャ](https://developer.mozilla.org/en/WebGL/Cross-Domain_Textures)
 
 * Android: 
@@ -42,6 +41,8 @@ GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07
   [Panorama iQ fix](https://bugzilla.mozilla.org/show_bug.cgi?id=664519), TraceMonitor 遅延初期化 etc  
     http://www.legitreviews.com/news/11038/  
     http://blog.mozilla.com/nnethercote/2011/07/06/memshrink-progress-week-3/  
+* Memory: [メモリ確保サイズ修正](http://blog.mozilla.com/nnethercote/2011/08/05/clownshoes-available-in-sizes-2101-and-up/) -
+  [NSPRのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=678422)
 * Sync: ブックマークとパスワードを [Instant](https://bugzilla.mozilla.org/show_bug.cgi?id=600429) [Sync](https://bugzilla.mozilla.org/show_bug.cgi?id=664792)
 * Analysis: **Telemetry** により実環境データを開発に反映
 * DevTools: about:memory で**ページ毎のメモリ**表示
