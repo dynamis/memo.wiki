@@ -1,10 +1,14 @@
+## Firefox not yet
+
+* Memory: 続メモリ確保ミス修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189), [NSPR でのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=676457)
+
+
 ## Firefox 9 (2011/12/20)
 https://developer.mozilla.org/en/Firefox_9_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
 
 * 
-* 
-
+*
 
 ## Firefox 8 (2011/11/08)
 https://developer.mozilla.org/en/Firefox_8_for_developers  
@@ -13,7 +17,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0
 * UI: [無断インストールアドオンの管理](http://blog.mozilla.com/addons/2011/08/11/strengthening-user-control-of-add-ons/) -
   [デフォルト無効、ユーザがインストール確認](https://bugzilla.mozilla.org/show_bug.cgi?id=476430), [更新時に継続利用確認](https://bugzilla.mozilla.org/show_bug.cgi?id=596343)
 * Perf: 
-* Memory: 
+* Memory: [メモリ確保ミス修正](http://blog.mozilla.com/nnethercote/2011/08/05/clownshoes-available-in-sizes-2101-and-up/) -
+  [文字列連結時に 2^x+2](https://bugzilla.mozilla.org/show_bug.cgi?id=675132)
 * WebGL: [CORS で](https://bugzilla.mozilla.org/show_bug.cgi?id=662599)[クロスドメインテクスチャ](https://developer.mozilla.org/en/WebGL/Cross-Domain_Textures)
 
 * Android: 
