@@ -17,12 +17,20 @@ https://developer.mozilla.org/en/Firefox_8_for_developers
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
 
 * UI: [無断インストールアドオンの管理](http://blog.mozilla.com/addons/2011/08/11/strengthening-user-control-of-add-ons/) -
-  [デフォルト無効、ユーザがインストール確認](https://bugzilla.mozilla.org/show_bug.cgi?id=476430), [更新時に継続利用確認](https://bugzilla.mozilla.org/show_bug.cgi?id=596343)
+  [デフォルト無効、ユーザがインストール確認](https://bugzilla.mozilla.org/show_bug.cgi?id=476430),
+  [更新時に継続利用確認](https://bugzilla.mozilla.org/show_bug.cgi?id=596343),
+  Firefox ボタン色が[チャンネル別に](https://lh5.googleusercontent.com/-sfdSrOuKZ0C3BOSVZkQlbe8O8VuEWHradnCpWTbhRQqoDkhbf8hIXaeLKschp-3lHmgS84Lf8e4fd70JXzyLFrIM6t0yaroxcWPerYXeIhF1oGC3Qw)
+* Tab: タブの移動、並び替え、分離時のアニメーションを改善
 * Perf: 
-* Memory: [メモリ確保サイズ修正](http://blog.mozilla.com/nnethercote/2011/08/05/clownshoes-available-in-sizes-2101-and-up/) - [文字列連結時に 2^x+2](https://bugzilla.mozilla.org/show_bug.cgi?id=675132)
+* Startup: 再起動時に復元したタブを選択するまで読み込まない設定
+* Memory: \<video> & \<audio> のスレッド削減,
+  [メモリ確保サイズ修正](http://blog.mozilla.com/nnethercote/2011/08/05/clownshoes-available-in-sizes-2101-and-up/) - [文字列連結時に 2^x+2](https://bugzilla.mozilla.org/show_bug.cgi?id=675132)
 * WebGL: [CORS で](https://bugzilla.mozilla.org/show_bug.cgi?id=662599)[クロスドメインテクスチャ](https://developer.mozilla.org/en/WebGL/Cross-Domain_Textures)
 
-* Android: 
+* HTML5: [コンテキストメニュー](https://bugzilla.mozilla.org/show_bug.cgi?id=617528), [innerHTML より遙かに高速](http://jsperf.com/insertadjacenthtml)な [insertAdjacentHTML](https://developer.mozilla.org/en/DOM/Element.insertAdjacentHTML) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=613662)
+* Security: [HTMLImageElement](https://developer.mozilla.org/en/DOM/HTMLImageElement) で HTML5 の [crossdomain 属性サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=664299)
+
+* Android: マスターパスワード、ホーム画面へのブックマーク
 * Android WebDev:
 
 
