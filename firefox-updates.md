@@ -11,6 +11,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0
 *
 
 ## Firefox 8 (2011/11/08)
+http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
+http://hacks.mozilla.org/2011/08/aurora8/  
 https://developer.mozilla.org/en/Firefox_8_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
 
@@ -27,8 +29,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0
 ## Firefox 7 (2011/09/27)
 https://dev.mozilla.jp/2011/08/firefox7/  
 http://blog.mozilla.com/futurereleases/2011/07/07/firefoxaurora7/  
-https://developer.mozilla.org/en/Firefox_7_for_developers  
 http://hacks.mozilla.org/2011/07/aurora7/  
+https://developer.mozilla.org/en/Firefox_7_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/7.0  
 
 * UI: ロケーションバー **http:// 省略 (ftp.* は除く)**、ルートの時は末尾の / も省略してドメイン名のみ
