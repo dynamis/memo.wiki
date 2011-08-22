@@ -32,7 +32,7 @@ http://hacks.mozilla.org/2011/07/aurora7/
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/7.0  
 
 * UI: ロケーションバー **http:// 省略 (ftp.* は除く)**
-* Perf: **[Azuru for Canvas](http://www.basschouten.com/blog1.php/comparing-performance-azure-vs-cairo)**,
+* Perf: [Azure 導入](http://www.basschouten.com/blog1.php/releasing-azure) - **[Azuru for Canvas](http://www.basschouten.com/blog1.php/comparing-performance-azure-vs-cairo)**,
 GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07/01/faster-javascript-parsing/)
 * Startup: [**起動時間短縮**](http://glandium.org/blog/?p=2105) win/linux は dll preload で20~50%短縮、[supercache](http://forums.overclockers.com.au/showthread.php?t=640296) ありの Vista/7 はほぼ変化なし
 * Memory: **[20~30%, max 50% の使用メモリ削減](http://blog.mozilla.com/nnethercote/2011/08/09/firefox-7-is-lean-and-fast-2/)** -
