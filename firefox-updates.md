@@ -69,7 +69,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/6.0
 
 * ロケーションバー: ドメイン強調表示
 * マイクロサマリー廃止, about:permissions 実験導入, **アドオンマネージャ内でプラグインチェック**
-* Perf: 非アクティブタブで setTimeout() 長く,
+* [Perf: Chrome MethodJIT](https://bugzilla.mozilla.org/show_bug.cgi?id=646312),
+  非アクティブタブで setTimeout() 長く,
   [HTTP 再接続の高速化(接続キャッシュ)](https://bugzilla.mozilla.org/show_bug.cgi?id=623948)
 * Startup: Panorama グループ遅延初期化
 * DevTools: **Scratchpad** 追加,
