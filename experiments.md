@@ -20,7 +20,6 @@
 * One Liner http://mozillalabs.com/prospector/2011/07/28/oneliner-moves-navigation-to-the-tabs-toolbar/
 
 ## User Experience
-* Mockup Presentation http://people.mozilla.com/~shorlander/ux-presentation/ux-presentation.html
 * Nightly UX ビルド https://ftp.mozilla.org/pub/mozilla.org/firefox/nightly/latest-ux/
 
 ### Firefox 4 Theme
@@ -33,11 +32,22 @@
 * http://areweprettyyet.com/5/syncPromotion/
 * http://areweprettyyet.com/5/userAddOnSelection/
 
+### New Theme Idea
+* Mockup Presentation http://people.mozilla.com/~shorlander/ux-presentation/ux-presentation.html
+
+### Home Tab & New Tab Page
+* Home Tab and New Tab Conceptual Mockups http://blog.mozilla.com/faaborg/2011/06/10/home-tab-and-new-tab-conceptual-mockups/
+* https://bugzilla.mozilla.org/show_bug.cgi?id=455553
+
+## Location Bar
+* Improve display of location bar results https://wiki.mozilla.org/Improve_display_of_location_bar_results
+
 ### UX Team
 * Alex Limi http://limi.net/
 * UX improvements in Firefox 4 http://limi.net/articles/firefox-4/
 * Alex Faaborg http://blog.mozilla.com/faaborg/
 * http://people.mozilla.com/~faaborg/files/projects/
+* Stephen Horlander - Visual Designer http://blog.stephenhorlander.com/
 
 ## コンセプト＆モックアップ
 ### Fennec
@@ -63,10 +73,6 @@
 * https://wiki.mozilla.org/Features/Firefox_Home
 * HTML/JavaScript https://wiki.mozilla.org/Home/Features/app
 * iOS Wrapper App https://wiki.mozilla.org/Home/Features/wrapper
-
-### Home Tab & New Tab Page
-* Home Tab and New Tab Conceptual Mockups http://blog.mozilla.com/faaborg/2011/06/10/home-tab-and-new-tab-conceptual-mockups/
-* https://bugzilla.mozilla.org/show_bug.cgi?id=455553
 
 ### Dev Tools
 * https://wiki.mozilla.org/DevTools/DesignMockups
