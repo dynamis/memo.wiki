@@ -19,7 +19,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0
 * UI: [無断インストールアドオンの管理](http://blog.mozilla.com/addons/2011/08/11/strengthening-user-control-of-add-ons/) -
   [デフォルト無効、ユーザがインストール確認](https://bugzilla.mozilla.org/show_bug.cgi?id=476430),
   [更新時に継続利用確認](https://bugzilla.mozilla.org/show_bug.cgi?id=596343),
-  Firefox ボタン色が[チャンネル別に](https://lh5.googleusercontent.com/-sfdSrOuKZ0C3BOSVZkQlbe8O8VuEWHradnCpWTbhRQqoDkhbf8hIXaeLKschp-3lHmgS84Lf8e4fd70JXzyLFrIM6t0yaroxcWPerYXeIhF1oGC3Qw)
+  Firefox ボタン色が[チャンネル別に](https://lh5.googleusercontent.com/-sfdSrOuKZ0C3BOSVZkQlbe8O8VuEWHradnCpWTbhRQqoDkhbf8hIXaeLKschp-3lHmgS84Lf8e4fd70JXzyLFrIM6t0yaroxcWPerYXeIhF1oGC3Qw),
+  モバイル用のネットワークエラーメッセージ
 * Tab: タブの移動、並び替え、分離時のアニメーションを改善
 * Perf: 
 * Startup: 再起動時に復元したタブを選択するまで読み込まない設定
