@@ -44,6 +44,7 @@ https://developer.mozilla.org/en/Firefox_7_for_developers
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/7.0  
 
 * UI: ロケーションバー **http:// 省略 (ftp.* は除く)**、ルートの時は末尾の / も省略してドメイン名のみ
+* Tab: タブの分離時にドロップ位置に新規ウィンドウを表示
 * Perf: [Azure 導入](http://www.basschouten.com/blog1.php/releasing-azure) - **[Azuru for Canvas](http://www.basschouten.com/blog1.php/comparing-performance-azure-vs-cairo)**,
 GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07/01/faster-javascript-parsing/)
 * Startup: [**起動時間短縮**](http://glandium.org/blog/?p=2105) win/linux は dll preload で20~50%短縮、[supercache](http://forums.overclockers.com.au/showthread.php?t=640296) ありの Vista/7 はほぼ変化なし
