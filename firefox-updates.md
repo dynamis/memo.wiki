@@ -79,7 +79,7 @@ http://hacks.mozilla.org/2011/05/aurora-6-is-here/
 https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/6.0  
 
-* ロケーションバー: ドメイン強調表示, [javascript: data: URL 禁止](https://bugzilla.mozilla.org/show_bug.cgi?id=656433)
+* ロケーションバー: ドメイン強調表示, [javascript: data: URL は現ページの権限で動作しなくなる](https://bugzilla.mozilla.org/show_bug.cgi?id=656433)
 * マイクロサマリー廃止, about:permissions 実験導入, **アドオンマネージャ内でプラグインチェック**
 * [Perf: Chrome MethodJIT](https://bugzilla.mozilla.org/show_bug.cgi?id=646312),
   非アクティブタブで setTimeout() 長く,
