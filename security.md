@@ -1,5 +1,9 @@
 [セキュリティやプライバシーについて](http://r.dynamis.jp/security)
 
+## Content Security Policy
+* csp boomkarklet http://brandon.sternefamily.net/posts/2011/01/update-to-csp-bookmarklet/
+* csp bookmarklet source https://github.com/bsterne/bsterne-tools/blob/master/csp-bookmarklet/csp-bookmarklet.js
+
 ## WebGL
 * 3次元 プラットフォーム https://dev.mozilla.jp/2011/06/a-three-dimensional-platform/
 * A New Dimension for Browser Exploitation http://www.contextis.com/resources/blog/webgl/
