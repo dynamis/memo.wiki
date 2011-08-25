@@ -186,7 +186,7 @@ https://developer.mozilla.org/ja/JavaScript/New_in_JavaScript/1.7
 
 * JavaScript 1.7: ジェネレータ、イテレータ、配列内包、let、分割代入
 
-## Firefox 1.5 (2004/11/09)
+## Firefox 1.5 (2005/11/29)
 https://developer.mozilla.org/ja/Firefox_1.5_for_developers  
 
 ## Firefox 1.0 (2004/11/09)
