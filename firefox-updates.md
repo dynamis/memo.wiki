@@ -83,9 +83,10 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/6.0
 * ロケーションバー: ドメイン強調表示, [javascript: data: URL は現ページの権限で動作しなくなる](https://bugzilla.mozilla.org/show_bug.cgi?id=656433)
 * マイクロサマリー廃止, about:permissions 実験導入, **アドオンマネージャ内でプラグインチェック**
 * [Perf: Chrome MethodJIT](https://bugzilla.mozilla.org/show_bug.cgi?id=646312),
-  非アクティブタブで setTimeout() 長く,
-  [HTTP 再接続の高速化(接続キャッシュ)](https://bugzilla.mozilla.org/show_bug.cgi?id=623948)
+  非アクティブタブで setTimeout() 長く
 * Startup: Panorama グループ遅延初期化
+* Network: [HTTP 再接続の高速化(接続キャッシュ)](https://bugzilla.mozilla.org/show_bug.cgi?id=623948),
+  network.http.max-connections が 30 から 256 に変更
 * DevTools: **Scratchpad** 追加,
   [Web Console 分離可能に](http://blog.mozilla.com/devtools/2011/05/28/web-console-where-you-want-it-to-be-with-nicer-completion-and-more/)
 * about:memory update - GC/CC ボタン付き
