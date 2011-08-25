@@ -121,7 +121,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/5.0
 * Android: DoNotTrack, WOFF
 
 
-## Firefox 4 (2010/03/22)
+## Firefox 4 (2011/03/22)
 https://developer.mozilla.org/ja/Firefox_4_for_developers  
 https://developer.mozilla.org/en/New_in_JavaScript_1.8.5  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0  
