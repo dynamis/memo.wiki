@@ -86,7 +86,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/6.0
   非アクティブタブで setTimeout() 長く
 * Startup: Panorama グループ遅延初期化
 * Network: [HTTP 再接続の高速化(接続キャッシュ)](https://bugzilla.mozilla.org/show_bug.cgi?id=623948),
-  network.http.max-connections が 30 から 256 に変更
+  network.http.max-connections=256 に変更 (以前は30、network.http.max-connections-per-server=15 は変更なし)
 * DevTools: **Scratchpad** 追加,
   [Web Console 分離可能に](http://blog.mozilla.com/devtools/2011/05/28/web-console-where-you-want-it-to-be-with-nicer-completion-and-more/)
 * about:memory update - GC/CC ボタン付き
