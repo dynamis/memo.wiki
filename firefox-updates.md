@@ -33,7 +33,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0
 * HTML5: [コンテキストメニュー](https://bugzilla.mozilla.org/show_bug.cgi?id=617528), [innerHTML より遙かに高速](http://jsperf.com/insertadjacenthtml)な [insertAdjacentHTML](https://developer.mozilla.org/en/DOM/Element.insertAdjacentHTML) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=613662)
 * Security: [HTMLImageElement](https://developer.mozilla.org/en/DOM/HTMLImageElement) で HTML5 の [crossdomain 属性サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=664299)
 
-* Android: マスターパスワード、ホーム画面へのブックマーク
+* Android: マスターパスワード、ホーム画面に追加(ブックマークから)、アプリとしてインストール(サイトアイコンから)
 * Android WebDev:
 
 
