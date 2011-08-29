@@ -1,0 +1,23 @@
+## Browser Share
+* StatCounter http://gs.statcounter.com/
+    
+* Net Applications http://marketshare.hitslink.com/
+ * Browser Market Share http://marketshare.hitslink.com/browser-market-share.aspx?spider=1&qprid=0
+ * Top Browser Share Trend http://marketshare.hitslink.com/browser-market-share.aspx?spider=1&qprid=1
+ * Browser Version Market Share http://marketshare.hitslink.com/browser-market-share.aspx?spider=1&qprid=2
+ * Top Browser Share Trend http://marketshare.hitslink.com/browser-market-share.aspx?spider=1&qprid=3
+ * Firefox Market Share Worldview http://marketshare.hitslink.com/report.aspx?qprid=12&qpcustom=*2
+
+## Add-ons
+* 統計ダッシュボード https://addons.mozilla.org/ja/statistics/
+* panorama http://panorama.fligtar.khan.mozilla.org/
+
+## Network
+* HTTP Archive http://httparchive.org/
+ * ファイル種別サイズ http://httparchive.org/interesting.php#bytesperpage
+ * 使用JSライブラリ http://httparchive.org/interesting.php#popularjslib
+ * Flash 使用率 http://httparchive.org/interesting.php#flash
+ * サーバソフトウェア http://httparchive.org/interesting.php#servers
+
+## Crash Report
+* Firefox Crash Data https://crash-stats.mozilla.com/products/Firefox
