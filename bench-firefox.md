@@ -21,6 +21,7 @@ GUIMark2 - Text Colum: 31.62fps
 Asteroids: 634 - 14fps  
 
 ## Firefox 5:
+Update: Some Canvas Perf
 
 Kraken 1.1: 7470.7ms http://bit.ly/kiA8hM  
 Sunspider 0.9.1: 352.9ms http://bit.ly/jV1Gra  
