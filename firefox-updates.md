@@ -1,12 +1,43 @@
 ## Firefox not yet
 * Features https://wiki.mozilla.org/Features
- * Release Tracking https://wiki.mozilla.org/Features/Release_Tracking
-* Devtools status http://mozilla.github.com/devtools/status/
+* Release Tracking https://wiki.mozilla.org/Features/Release_Tracking
+* Inbox https://wiki.mozilla.org/Features/Inbox
+* Desktop https://wiki.mozilla.org/Features/Desktop
+ * [Silent Update](https://wiki.mozilla.org/Silent_Update),
+   [Chrome Migration](https://wiki.mozilla.org/Firefox/Features/Chrome_migration),
+   [Verified Email Client](https://wiki.mozilla.org/Identity/Features/Firefox-native_Verified_Email_Client),
+   [New Tab Page](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page),
+   [Multi Search](https://wiki.mozilla.org/Features/Desktop/multi-Search),
+   [Global App Tab](https://wiki.mozilla.org/Global_App_Tabs),
+   [50ms Assert](https://wiki.mozilla.org/Firefox/Features/50ms_ASSERT),
+   [Panel Base Download Manager](https://wiki.mozilla.org/User:P.A./Panel-based_Download_Manager),   
+* Mobile https://wiki.mozilla.org/Features/Mobile
+ * [Flash](https://wiki.mozilla.org/Fennec/Features/Plugins),
+   [Tablet UI](https://wiki.mozilla.org/Fennec/Features/TabletUI),
+   [Readability](https://wiki.mozilla.org/Fennec/Features/readability),
+   [App Tab, App Cache](https://wiki.mozilla.org/Fennec/Features/appcache),
+   [Multi touch](https://wiki.mozilla.org/Fennec/Features/multitouch),
+   [perf](https://wiki.mozilla.org/Fennec/Features/perf),
+   [memory](https://wiki.mozilla.org/Fennec/Features/mem)   
+* Platform https://wiki.mozilla.org/Features/Platform
+ * [Mac Installer](https://wiki.mozilla.org/Improved_Mac_installer),
+   [Show PDF Inline](https://wiki.mozilla.org/Show_PDF_inline),
+   [Full Screen API](https://wiki.mozilla.org/Platform/Features/Full_Screen_APIs),
+* Services https://wiki.mozilla.org/Features/Services
+ * [Addon Sync](https://wiki.mozilla.org/Services/Sync/Addon_Sync)
+* Jetpack https://wiki.mozilla.org/Features/Jetpack
+* Firefox Home https://wiki.mozilla.org/Features/Firefox_Home
+* Devtools http://mozilla.github.com/devtools/status/
 
 * Memory: 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189), [NSPR でのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=676457)
 * Memory: [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
 * [独自配布アドオンも含めてデフォルト互換に](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible) - バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
+
+## Firefox 10.0 (2011/12/20)
+https://developer.mozilla.org/en/Firefox_9_for_developers  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
+
 
 ## Firefox 9 (2011/12/20)
 https://developer.mozilla.org/en/Firefox_9_for_developers  
@@ -39,7 +70,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0
 * Security: [HTMLImageElement](https://developer.mozilla.org/en/DOM/HTMLImageElement) で HTML5 の [crossdomain 属性サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=664299)
 * other: [jsdbg2](https://bugzilla.mozilla.org/show_bug.cgi?id=672829)
 
-* Android: マスターパスワード、ホーム画面に追加(ブックマークから)、アプリとしてインストール(サイトアイコンから), モバイル用のネットワークエラーページ
+* Android: [マスターパスワード](https://bugzilla.mozilla.org/show_bug.cgi?id=592772)、ホーム画面に追加(ブックマークから)、アプリとしてインストール(サイトアイコンから), モバイル用のネットワークエラーページ
 * Android WebDev:
 
 
