@@ -35,6 +35,7 @@ GUIMark2 - Vector Charting: http://www.craftymind.com/factory/guimark2/HTML5AltC
 GUIMark2 - Bitmap Gaming: http://www.craftymind.com/factory/guimark2/HTML5GamingTest.html  
 GUIMark2 - Text Colum: http://www.craftymind.com/factory/guimark2/HTML5TextTest.html  
 Asteroids: http://www.kevs3d.co.uk/dev/asteroidsbench/  
+JS Linux: http://bellard.org/jslinux/  
 
 ## Memory Bench
 MemBench http://gregor-wagner.com/tmp/mem
