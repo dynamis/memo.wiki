@@ -34,14 +34,16 @@
 * [独自配布アドオンも含めてデフォルト互換に](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible) - バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
 
-## Firefox 10.0 (2011/12/20)
-https://developer.mozilla.org/en/Firefox_9_for_developers  
-https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
+## Firefox 10.0 (2012/01/31)
+https://developer.mozilla.org/en/Firefox_10_for_developers  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 
+*
+*
 
 ## Firefox 9 (2011/12/20)
 https://developer.mozilla.org/en/Firefox_9_for_developers  
-https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0  
 
 * UI: (Mac テーマの Lion 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=679708)
 * other: [タブをブックマークバーにドロップしてもブックマークしない](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/322ee2ffce987fe0) - タブの分離をやりやすくするため意図的変更。
