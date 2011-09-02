@@ -1,3 +1,5 @@
+[ブラウザベンチマーク](wiki/bench) > [Firefox](wiki/bench-firefox), [Aurora](wiki/bench-aurora), Nightly 
+
 ## Nightly 9.0a1 (2011-09-01) with Type Inference
 Kraken 1.1: 5219.5ms http://bit.ly/n8zPob  
 SunSpider 0.9.1x50: 262.6ms http://bit.ly/rbz9ng  
