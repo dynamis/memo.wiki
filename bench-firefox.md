@@ -1,3 +1,12 @@
+## Firefox 9 Final:
+New: Type Inference
+
+## Firefox 8 Final:
+
+## Firefox 7 Final:
+New: Azure for Canvas
+
+
 ## Firefox 6 Final:
 Kraken 1.1: http://krakenbenchmark.mozilla.org/  
 Sunspider 0.9.1: 351.8 http://bit.ly/nIYGmm    
@@ -30,6 +39,7 @@ GUIMark2 - Text Colum: 31.22fps
 Asteroids: 557 - 12fps  
 
 ## Firefox 4 Final:
+New: JägerMonkey, GPU Acceleration
 
 Kraken 1.1:  
 Sunspider 0.9.1:  
