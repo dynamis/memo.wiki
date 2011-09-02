@@ -1,13 +1,13 @@
-## Firefox 9 Final:
+## Firefox 9:
 New: Type Inference
 
-## Firefox 8 Final:
+## Firefox 8:
 
-## Firefox 7 Final:
+## Firefox 7:
 New: Azure for Canvas
 
 
-## Firefox 6 Final:
+## Firefox 6:
 Kraken 1.1: http://krakenbenchmark.mozilla.org/  
 Sunspider 0.9.1: 351.8 http://bit.ly/nIYGmm    
 V8 Bench v6: 3020  
@@ -20,7 +20,7 @@ GUIMark2 - Vector Charting: 15.9fps
 GUIMark2 - Text Colum: 31.62fps  
 Asteroids: 634 - 14fps  
 
-## Firefox 5 Final:
+## Firefox 5:
 
 Kraken 1.1: 7470.7ms http://bit.ly/kiA8hM  
 Sunspider 0.9.1: 352.9ms http://bit.ly/jV1Gra  
@@ -38,7 +38,7 @@ GUIMark2 - Bitmap Gaming: 58.48fps (~=max60)
 GUIMark2 - Text Colum: 31.22fps  
 Asteroids: 557 - 12fps  
 
-## Firefox 4 Final:
+## Firefox 4:
 New: JägerMonkey, GPU Acceleration
 
 Kraken 1.1:  
@@ -53,7 +53,7 @@ GUIMark2 - Vector Charting: 15.73fps
 GUIMark2 - Bitmap Gaming: 49.66fps  
 GUIMark2 - Text Colum: 28.37fps  
 
-##  Firefox 4 Final (no gpu acceleration):
+##  Firefox 4 (no gpu acceleration):
 
 FishIETank: 17~20fps@250, 8~10fps@500, 3fps@1000  
 FishBowl: 11fps@10, 9fps@25, 8fps@50, 5fps@100, 3fps@250, 1fps@500  
