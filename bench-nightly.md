@@ -1,3 +1,11 @@
+## Nightly 9.0a1 (2011-09-01) with Type Inference
+Kraken 1.1: 5219.5ms http://bit.ly/n8zPob  
+SunSpider 0.9.1x50: 262.6ms http://bit.ly/rbz9ng  
+V8 Bench v6: 4191
+Paintball: 11.60sec  
+WebVizBench: 4360 - 15.93fps  
+JS Linux: 9.619ms  
+
 ## Nightly 8.0a1 (2011-08-15)
 Sunspider 0.9.1: 345.6ms http://bit.ly/mXmLex  
 FishBowl: 60fps@250, 33fps@500, 21fps@750, 15fps@1000
