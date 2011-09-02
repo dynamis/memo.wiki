@@ -68,7 +68,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0
   [メモリ確保サイズ修正](http://blog.mozilla.com/nnethercote/2011/08/05/clownshoes-available-in-sizes-2101-and-up/) - [文字列連結時に 2^x+2](https://bugzilla.mozilla.org/show_bug.cgi?id=675132)
 * WebGL: [CORS で](https://bugzilla.mozilla.org/show_bug.cgi?id=662599)[クロスドメインテクスチャ](https://developer.mozilla.org/en/WebGL/Cross-Domain_Textures)
 
-* HTML5: [コンテキストメニュー](https://bugzilla.mozilla.org/show_bug.cgi?id=617528), [innerHTML より遙かに高速](http://jsperf.com/insertadjacenthtml)な [insertAdjacentHTML](https://developer.mozilla.org/en/DOM/Element.insertAdjacentHTML) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=613662)
+* HTML5: \<menu>要素による[コンテキストメニュー](https://bugzilla.mozilla.org/show_bug.cgi?id=617528), [innerHTML より遙かに高速](http://jsperf.com/insertadjacenthtml)な [insertAdjacentHTML](https://developer.mozilla.org/en/DOM/Element.insertAdjacentHTML) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=613662)
 * Security: [HTMLImageElement](https://developer.mozilla.org/en/DOM/HTMLImageElement) で HTML5 の [crossdomain 属性サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=664299)
 * other: [jsdbg2](https://bugzilla.mozilla.org/show_bug.cgi?id=672829)
 
