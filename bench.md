@@ -40,7 +40,7 @@ JS Linux: http://bellard.org/jslinux/
 ## Memory Bench
 MemBench http://gregor-wagner.com/tmp/mem
 
-### ブラウザ比較
+## ブラウザ比較
 * 多数(150)のタブを開く場合のメモリと速度 Firefox vs Chrome http://gregor-wagner.com/?p=79
 * 同上 Firefox vs Opera http://gregor-wagner.com/?p=95
 
