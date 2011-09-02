@@ -1,4 +1,4 @@
-# [ブラウザベンチマーク](wiki/bench) - Firefox
+[ブラウザベンチマーク](wiki/bench) > Firefox, [Aurora](wiki/bench-aurora), [Nightly](wiki/bench-nightly) 
 
 ## Firefox 9:
 New: Type Inference
