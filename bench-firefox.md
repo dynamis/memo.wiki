@@ -1,3 +1,5 @@
+# [ブラウザベンチマーク](wiki/bench) - Firefox
+
 ## Firefox 9:
 New: Type Inference
 
