@@ -1,5 +1,24 @@
-## Chrome 12 release (default config)
+## Chrome 15.0.868.0 canary (2011-09-01, default config)
+Kraken 1.1: 4512.2 http://bit.ly/pjf0v1  
+SunSpider 0.9.1x50: 237.3ms  
+V8 Bench v6: 6486  
+SpeedReading: 25sec  
+WebVizBench: 3470 1087fps  
+Paintball : 13.62 (描画バグ)  
+Peacekeeper: 7371 (4208, 4086, 6018, 21995, 4949, 11626) http://bit.ly/n9tWvJ  
+JS Linux: 8.463ms  
 
+## Chrome 13 release (2011-09-01, default config)
+Kraken 1.1: 5445.2ms http://bit.ly/nY2tcE  
+SunSpider 0.9.1x50: 243.0 http://bit.ly/nWk7go  
+V8 Bench v6: 6779  
+SpeedReading: 1174sec  
+WebVizBench: 3270 10.66fps  
+Paintball: 73.21sec  
+Peacekeeper: 7413 (4306, 4269, 11262, 21876, 4753, 11719) http://bit.ly/r5EkFs  
+JS Linux: 8.314ms  
+
+## Chrome 12 release (default config)
 Kraken 1.1: 6242.7ms http://bit.ly/nuECPQ  
 Sunspider 0.9.1: 385.1ms http://bit.ly/pGp9Sq  
 V8 Bench v6: 5766  
