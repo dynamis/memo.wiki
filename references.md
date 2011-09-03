@@ -33,6 +33,9 @@
 ## ECMA Harmony
 
 
+## Debug
+* Modern Debugging Tips and Tricks http://www.alistapart.com/articles/modern-debugging-tips-and-tricks/
+
 ## Performance
 * Mozilla Hacks http://hacks.mozilla.org/category/performance/
 * HTML5 Canvas の細かな速度比較と Tips http://dt.deviantart.com/blog/38471599/
