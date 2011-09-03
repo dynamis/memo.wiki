@@ -34,6 +34,10 @@
 
 
 ## Debug
+* MDN - Debugging https://developer.mozilla.org/en/Debugging
+ * https://developer.mozilla.org/en/Debugging_JavaScript
+ * https://developer.mozilla.org/en/Tools
+ * https://developer.mozilla.org/en/Debugging/Debugging_memory_leaks
 * Modern Debugging Tips and Tricks http://www.alistapart.com/articles/modern-debugging-tips-and-tricks/
 
 ## Performance
