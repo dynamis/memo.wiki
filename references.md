@@ -1,20 +1,20 @@
 ブラウザ、Web 標準関連リファレンス集
 
-## Mozilla
+## <a id="mozilla">Mozilla</a>
 * Mozilla Hacks Blog http://hacks.mozilla.org/
  * 翻訳 https://dev.mozilla.jp/hacksmozillaorg/
 * Mozilla Developer Network https://developer.mozilla.org/
 
-## ブラウザ互換性
+## <a id="support">ブラウザサポート状況</a>
 * When I can use... http://caniuse.com/
  * http://caniuse.com/#cats=HTML5&statuses=rec,pr,cr,wd,ietf
 
-## Spec
+## <a id="spec">Spec</a>
 * WHATWG HTML5 http://whatwg.org/html5
 * Web Applications 1.0 http://whatwg.org/c
 * その他仕様へのリンク集 http://platform.html5.org/
 
-## HTML
+## <a id="html">HTML</a>
 * Dive Into HTML5 http://diveintohtml5.org/
  * O'Reilly 入門 HTML5 http://www.oreilly.co.jp/books/9784873114828/
  * 結局どうすればいいの？ http://hail2u.net/documents/diveintohtml5-semantics.html
@@ -24,23 +24,23 @@
 * Microdata: A Primer http://www.slideshare.net/myakura/microdata-a-primer
 * HTML5 についてのおさらい http://w3g.jp/blog/studies/html5report
 
-## CSS
+## <a id="css">CSS</a>
 * ウェブフォントの未来 http://people.mozilla.org/~jdaggett/webfontsfuture.pdf
 
-## ECMAScript 5th
+## <a id="ecma5th">ECMAScript 5th</a>
 
 
-## ECMA Harmony
+## <a id="ecmaharmony">ECMA Harmony</a>
 
 
-## Debug
+## <a id="debug">Debug</a>
 * MDN - Debugging https://developer.mozilla.org/en/Debugging
  * https://developer.mozilla.org/en/Debugging_JavaScript
  * https://developer.mozilla.org/en/Tools
  * https://developer.mozilla.org/en/Debugging/Debugging_memory_leaks
 * Modern Debugging Tips and Tricks http://www.alistapart.com/articles/modern-debugging-tips-and-tricks/
 
-## Performance
+## <a id="performance">Performance</a>
 * Mozilla Hacks http://hacks.mozilla.org/category/performance/
 * HTML5 Canvas の細かな速度比較と Tips http://dt.deviantart.com/blog/38471599/
 * JS Game Bench - アニメーション主体ベンチと分析 https://github.com/facebook/jsgamebench
@@ -48,28 +48,28 @@
  * https://developers.facebook.com/blog/post/468
  * https://developers.facebook.com/blog/post/492
 
-## Sites
+## <a id="sites">Sites</a>
 * http://html5gallery.com/
 * YouTube HTML5 動画プレイヤー http://www.youtube.com/html5
 * Nike Better World (HTML5) http://www.nikebetterworld.com/
 * 日産の Leaf 特設サイト (Raphaël 利用) http://www.nissanusa.com/leaf-electric-car/index
 
-## Demos
+## <a id="demos">Demos</a>
 * Browser Vendors:
  * Mozilla's Web O'(pen) Wonder https://demos.mozilla.org/ja/
  * HTML5 Rocks http://www.html5rocks.com/
  * Safari Technology Demos http://developer.apple.com/safaridemos/
  * IE Test Drive http://ie.microsoft.com/testdrive/
 
-* お絵かき
+* <a id="draw">お絵かき</a>
  * deviantART http://muro.deviantart.com/
  * Sketchpad http://mugtug.com/sketchpad/
 
-* ドキュメント
+* <a id="docs">ドキュメント</a>
  * 280 Slides http://280slides.com/
  * Scribd in HTML5 http://www.scribd.com/doc/30964170/Scribd-in-HTML5
 
-* Emulator
+* <a id="emulator">Emulator</a>
  * Linux Emulator http://bellard.org/jslinux/
  * JSNES http://benfirshman.com/projects/jsnes/
  * GameBoy http://www.grantgalitz.org/gameboy/
@@ -77,12 +77,12 @@
  * CPC Box http://www.cpcbox.com/
  * 8080 http://www.bluishcoder.co.nz/js8080/
 
-* Game
+* <a id="game">Game</a>
  * Mozilla Labs Gaming https://gaming.mozillalabs.com/
  * canvasdemos - 比較的シンプルなデモ集 http://www.canvasdemos.com/type/games/
  * Quark II GWT Port - 商用ゲームの移植として有名 http://code.google.com/p/quake2-gwt-port/
 
-## Test Suite
+## <a id="testsuite">Test Suite</a>
 * HTML5 Test Suite (主に MS 寄贈のテスト...) http://w3c-test.org/html/tests/reporting/report.htm
 * Mozilla の MochiTest & RefTest (の一部)
  * http://mxr.mozilla.org/mozilla-central/find?string=test_.*(html|svg)$
