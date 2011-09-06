@@ -2,7 +2,7 @@
 WebGL: Google Inc. -- ANGLE -- OpenGL ES 2.0 (ANGLE 0.0.0.611)  
 画面解像度: 1024x768  
 
-## Bench Results
+## <a id="results">Bench Results</a>
 * Firefox: https://github.com/dynamis/memo/wiki/bench-firefox
 * Aurora: https://github.com/dynamis/memo/wiki/bench-aurora
 * Nightly: https://github.com/dynamis/memo/wiki/bench-nightly
@@ -10,14 +10,14 @@ WebGL: Google Inc. -- ANGLE -- OpenGL ES 2.0 (ANGLE 0.0.0.611)
 * Chrome: https://github.com/dynamis/memo/wiki/bench-chrome
 * Safari: https://github.com/dynamis/memo/wiki/bench-safari
 
-## JavaScript Bench
+## <a id="js">JavaScript Bench</a>
 Kraken 1.1: http://krakenbenchmark.mozilla.org/  
 SunSpider 0.9.1: http://www2.webkit.org/perf/sunspider/sunspider.html  
 SunSpider 0.9.1x50: http://sunspider-mod.googlecode.com/svn/data/hosted/sunspider.html  
 V8 Bench v6: http://v8.googlecode.com/svn/data/benchmarks/v6/run.html  
 Dromaeo: http://dromaeo.com/  
 
-## MS Demo
+## <a id="ms">MS Demo</a>
 FishIETank: http://ie.microsoft.com/testdrive/Performance/FishIETank/Default.html  
 http://people.mozilla.org/~jmuizelaar/fishie/fishie.html  
 WebGL FishIETank: http://muizelaar.blogspot.com/2011/02/drawing-sprites-canvas-2d-vs-webgl.html  
@@ -29,7 +29,7 @@ Santa's Workshop: http://ie.microsoft.com/testdrive/Performance/SantasWorkshop/D
 WebWorkderFoundain: http://ie.microsoft.com/testdrive/Graphics/WorkerFountains/Default.html  
 Firefiles: http://ie.microsoft.com/testdrive/Performance/Fireflies/Default.html  
 
-## Other Bench
+## <a id="other">Other Bench</a>
 Peacekeeper: http://clients.futuremark.com/peacekeeper/index.action  
 GUIMark2 - Vector Charting: http://www.craftymind.com/factory/guimark2/HTML5AltChartingTest.html  
 GUIMark2 - Bitmap Gaming: http://www.craftymind.com/factory/guimark2/HTML5GamingTest.html  
@@ -37,10 +37,10 @@ GUIMark2 - Text Colum: http://www.craftymind.com/factory/guimark2/HTML5TextTest.
 Asteroids: http://www.kevs3d.co.uk/dev/asteroidsbench/  
 JS Linux: http://bellard.org/jslinux/  
 
-## Memory Bench
+## <a id="memory">Memory Bench</a>
 MemBench http://gregor-wagner.com/tmp/mem
 
-## ブラウザ比較
+## <a id="browsers">ブラウザ比較</a>
 * 多数(150)のタブを開く場合のメモリと速度 Firefox vs Chrome http://gregor-wagner.com/?p=79
 * 同上 Firefox vs Opera http://gregor-wagner.com/?p=95
 
