@@ -52,6 +52,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0
 * DevTools: Eclipse Orion の統合、[Style Inspector](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596)
 * Multimedia: [Media Fragment URI](https://bugzilla.mozilla.org/show_bug.cgi?id=648595)
 
+* CSS: [font-stretch for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512)
+
 ## Firefox 8 (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
 http://hacks.mozilla.org/2011/08/aurora8/  
