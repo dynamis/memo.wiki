@@ -1,4 +1,4 @@
-## Firefox not yet
+## <a id="notyet"/>Firefox not yet
 * Features https://wiki.mozilla.org/Features
 * Release Tracking https://wiki.mozilla.org/Features/Release_Tracking
 * Inbox https://wiki.mozilla.org/Features/Inbox
@@ -34,14 +34,14 @@
 * [独自配布アドオンも含めてデフォルト互換に](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible) - バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
 
-## Firefox 10.0 (2012/01/31)
+## <a id="firefox10"/> Firefox 10.0 (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 
 *
 *
 
-## Firefox 9 (2011/12/20)
+## <a id="firefox9"/> Firefox 9 (2011/12/20)
 https://developer.mozilla.org/en/Firefox_9_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0  
 
@@ -54,7 +54,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0
 
 * CSS: [font-stretch for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512)
 
-## Firefox 8 (2011/11/08)
+## <a id="firefox8"/> Firefox 8 (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
 http://hacks.mozilla.org/2011/08/aurora8/  
 https://developer.mozilla.org/en/Firefox_8_for_developers  
@@ -79,7 +79,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0
 * Android WebDev:
 
 
-## Firefox 7 (2011/09/27)
+## <a id="firefox7"/> Firefox 7 (2011/09/27)
 https://dev.mozilla.jp/2011/08/firefox7/  
 http://blog.mozilla.com/futurereleases/2011/07/07/firefoxaurora7/  
 http://hacks.mozilla.org/2011/07/aurora7/  
@@ -115,7 +115,7 @@ GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07
 * Android WebDev: [WebSocket (e10s対応)](https://bugzilla.mozilla.org/show_bug.cgi?id=537787)
 
 
-## Firefox 6 (2011/08/16)
+## <a id="firefox6"/> Firefox 6 (2011/08/16)
 http://blog.mozilla.com/futurereleases/2011/07/08/firefoxbeta6-0-2/  
 http://blog.mozilla.com/futurereleases/2011/05/27/firefoxaurora/  
 https://developer.mozilla.org/ja/Firefox_6_for_developers  
@@ -148,7 +148,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/6.0
 * Addons: [Preferences API](https://developer.mozilla.org/en/Preferences/Using_preferences_from_application_code)
 
 
-## Firefox 5 (2011/06/21)
+## <a id="firefox5"/> Firefox 5 (2011/06/21)
 http://blog.mozilla.com/futurereleases/2011/05/20/firefoxbeta/  
 https://developer.mozilla.org/ja/Firefox_5_for_developers  
 https://dev.mozilla.jp/2011/06/firefox5-backward-compatibility/  
@@ -164,7 +164,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/5.0
 * Android: DoNotTrack, WOFF
 
 
-## Firefox 4 (2011/03/22)
+## <a id="firefox4"/> Firefox 4 (2011/03/22)
 https://developer.mozilla.org/ja/Firefox_4_for_developers  
 https://developer.mozilla.org/en/New_in_JavaScript_1.8.5  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0  
@@ -185,7 +185,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0
 * JS 1.8.5: [Proxy](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Proxy), Object.create(), Object.defineProperty(), Object.seal(), Object.freeze() etc...
 * JS: [requestAnimationFrame](http://hacks.mozilla.org/2011/08/animating-with-javascript-from-setinterval-to-requestanimationframe/)
 
-## Firefox 3.6 (2010-01-21)
+## <a id="firefox3.6"/> Firefox 3.6 (2010-01-21)
 https://developer.mozilla.org/ja/Firefox_3.6_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.6  
 
@@ -196,7 +196,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.6
 * JS API: File API, MozOrientation
 * JavaScript 1.8.2: Date.parse(YYYY-MM-DD)
 
-## Firefox 3.5 (2009/06/30)
+## <a id="firefox3.5"/> Firefox 3.5 (2009/06/30)
 https://developer.mozilla.org/ja/Firefox_3.5_for_developers  
 https://developer.mozilla.org/ja/New_in_JavaScript_1.8.1  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.5  
@@ -211,7 +211,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.5
 * JS API: localStorage, Web Workers, Geolocation
 * JavaScript 1.8.1: Object.getPrototypeOf(), JSON, String.trim()
 
-## Firefox 3 (2008/06/17)
+## <a id="firefox3"/> Firefox 3 (2008/06/17)
 https://developer.mozilla.org/ja/Firefox_3_for_developers  
 https://developer.mozilla.org/ja/Updating_web_applications_for_Firefox_3  
 https://developer.mozilla.org/ja/Updating_extensions_for_Firefox_3  
@@ -223,13 +223,13 @@ https://developer.mozilla.org/ja/New_in_JavaScript_1.8
 * \<script> タグはHTML仕様に従って閉じタグ必須となる
 * JavaScript 1.8: 式クロージャ、ジェネレータ式、Array.reduce(), Array.reduceRight()
 
-## Firefox 2 (2006/10/24)
+## <a id="firefox2"/> Firefox 2 (2006/10/24)
 https://developer.mozilla.org/ja/Firefox_2_for_developers  
 https://developer.mozilla.org/ja/JavaScript/New_in_JavaScript/1.7  
 
 * JavaScript 1.7: ジェネレータ、イテレータ、配列内包、let、分割代入
 
-## Firefox 1.5 (2005/11/29)
+## <a id="firefox1.5"/> Firefox 1.5 (2005/11/29)
 https://developer.mozilla.org/ja/Firefox_1.5_for_developers  
 
-## Firefox 1.0 (2004/11/09)
+## <a id="firefox1"/> Firefox 1.0 (2004/11/09)
