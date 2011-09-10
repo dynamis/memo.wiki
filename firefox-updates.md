@@ -59,6 +59,7 @@ http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/
 http://hacks.mozilla.org/2011/08/aurora8/  
 https://developer.mozilla.org/en/Firefox_8_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
+https://dev.mozilla.jp/2011/09/add-on-compatibility-for-firefox-8/  
 
 * UI: [無断インストールアドオンの管理](http://blog.mozilla.com/addons/2011/08/11/strengthening-user-control-of-add-ons/) -
   [デフォルト無効、ユーザがインストール確認](https://bugzilla.mozilla.org/show_bug.cgi?id=476430),
@@ -85,6 +86,7 @@ http://blog.mozilla.com/futurereleases/2011/07/07/firefoxaurora7/
 http://hacks.mozilla.org/2011/07/aurora7/  
 https://developer.mozilla.org/en/Firefox_7_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/7.0  
+https://dev.mozilla.jp/2011/07/firefox-7-compat-looking-to-8/  
 
 * UI: ロケーションバー **http:// 省略 (ftp.* は除く)**、ルートの時は末尾の / も省略してドメイン名のみ
 * Tab: タブの分離時にドロップ位置に新規ウィンドウを表示
@@ -153,6 +155,7 @@ http://blog.mozilla.com/futurereleases/2011/05/20/firefoxbeta/
 https://developer.mozilla.org/ja/Firefox_5_for_developers  
 https://dev.mozilla.jp/2011/06/firefox5-backward-compatibility/  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/5.0  
+https://dev.mozilla.jp/2011/06/making-compatible-with-firefox-5-and-6/  
 
 * DoNotTrack 設定を設定画面中での配置移動
 * Perf: **Canvas API**, CSS Selector & querySelector
