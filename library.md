@@ -52,10 +52,10 @@
  * [gRaphaël](http://g.raphaeljs.com/) - グラフ描画機能を追加
  * ex: [Nissan Leaf](http://www.nissanusa.com/leaf-electric-car/)
 * [d3.js](http://mbostock.github.com/d3/) - SVG でデータ可視化に
-* [Highcharts.js](www.highcharts.com) - インタラクティブグラフを生成
+* [Highcharts.js](www.highcharts.com) - インタラクティブグラフを生成
 
 ## WebGL
-* [PhiloGL](http://senchalabs.github.com/philogl/) - データの3次元可視化フレームワーク
+* [PhiloGL](http://senchalabs.github.com/philogl/) - データの3次元可視化フレームワーク
 
 ## Web App Framework
 * [Cappuccino](http://objective-j.org/)
@@ -69,7 +69,7 @@
 * [jQTouch](http://www.jqtouch.com/)
 
 ## Game Framework
-* [Aves Game Engine](http://www.dextrose.com/en/projects/aves-engine) - Social ゲームエンジン
+* [Aves Game Engine](http://www.dextrose.com/en/projects/aves-engine) - Social ゲームエンジン
 * [Impact](http://impactjs.com/) - 高速を売りとしている商用フレームワーク ($99)
 * [Rocket Engine](http://rocketpack.fi/engine/) - Disney が開発元を買収したことで有名
 * [LimeJS](http://limejs.com/) - WebGL にも対応
@@ -82,9 +82,9 @@
 * [Adobe Edge](http://labs.adobe.com/technologies/edge/) - プレビュー版公開中の HTML5 オーサリングツール
  * [公開前の紹介ビデオ](http://tv.adobe.com/watch/adc-presents/preview-of-the- edge-prototype-tool-for-html5-/)
 * [Google Web Toolkit](http://code.google.com/intl/ja/webtoolkit/) and [Incubator](http://code.google.com/p/google-web-toolkit-incubator/) 
-* [Microsoft Visual Web Developer 2010 Express](http://www.microsoft.com/web/downloads/platform.aspx) - コード補完が得意、Web PI でインストール
-* [Maqetta](http://maqetta.org/) - ブラウザ上で動作する WYSIWYG エディタ
-* [Microsoft Expression Studio 4](http://www.microsoft.com/japan/products/expression/) ブラウザ比較が便利 (最新版対応は遅れ気味?) スーパープレビューだけの体験版もある
+* [Microsoft Visual Web Developer 2010 Express](http://www.microsoft.com/web/downloads/platform.aspx) - コード補完が得意、Web PI でインストール
+* [Maqetta](http://maqetta.org/) - ブラウザ上で動作する WYSIWYG エディタ
+* [Microsoft Expression Studio 4](http://www.microsoft.com/japan/products/expression/) ブラウザ比較が便利 (最新版対応は遅れ気味?) スーパープレビューだけの体験版もある
 * Adobe Dreamweaver CS5.5 or [CS5+html5pack](http://labs.adobe.com/technologies/html5pack/) - jQuery & jQuery Mobile, Phone Gap なども対応
 
 ## Converter
