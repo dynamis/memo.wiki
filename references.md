@@ -28,7 +28,10 @@
 * ウェブフォントの未来 http://people.mozilla.org/~jdaggett/webfontsfuture.pdf
 
 ## <a id="ecma5th">ECMAScript 5th</a>
+* ECMAScript 5th spec http://www.ecma-international.org/publications/standards/Ecma-262.htm
 
+## <a id="ecma6th">ECMAScript 6th</a>
+* ECMAScript 6th Draft Spec http://wiki.ecmascript.org/doku.php?id=harmony:specification_drafts&s=6th
 
 ## <a id="ecmaharmony">ECMA Harmony</a>
 
