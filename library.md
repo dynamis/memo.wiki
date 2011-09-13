@@ -4,11 +4,11 @@
 * [jQuery](http://jquery.com/) - 何はともあれ互換対応の業界標準
 * [Modernizr](http://modernizr.com/) - ブラウザのサポートする機能を CSS/JS から検出しやすく。たまに正しくないのは要注意。
 * [html5shim](http://code.google.com/p/html5shim/) - IE6~8 で HTML5 要素を認識させる
-* [IE7.js, IE8.js, IE9.js](http://code.google.com/p/ie7-js/) - IE の各種バグをある程度修正
-* [PIE](https://github.com/lojjic/PIE) - IE でも CSS に1行追記して角丸や影など
-* [selectivizr](http://selectivizr.com/) - IE でも CSS3 の疑似セレクタ
+* [IE7.js, IE8.js, IE9.js](http://code.google.com/p/ie7-js/) - IE の各種バグをある程度修正
+* [PIE](https://github.com/lojjic/PIE) - IE でも CSS に1行追記して角丸や影など
+* [selectivizr](http://selectivizr.com/) - IE てでも CSS3 の疑似セレクタ
 * [DD_belatedPNG](http://www.dillerdesign.com/experiment/DD_belatedPNG/) - IE 6 でも透過 PNG を (repeat にも対応)
-* [uupaa.js](http://d.hatena.ne.jp/uupaa/searchdiary?word=*%5Buupaa.js%5D) - Canvas などいろいろ対応
+* [uupaa.js](http://d.hatena.ne.jp/uupaa/searchdiary?word=*%5Buupaa.js%5D) - Canvas なとどいろいろ対応
  * [uuCanvas](http://uupaa-js-spinoff.googlecode.com/svn/trunk/uuCanvas.js/README.htm) - Canvas 対応のみ版
 * [Socket.io](http://socket.io/) - WebSocket と代替技術を共通 API で操作する双方向通信サポート API
 
@@ -26,7 +26,7 @@
 
 ## CSS Meta Language
 * CSS をメンテナンスしやすくするためのメタ言語とライブラリ
-* [LESS](http://lesscss.org/) - CSS に近い記法でシンプルな拡張、オススメ
+* [LESS](http://lesscss.org/) - CSS に近い記法でシンプルな拡張、オススメ
  * [Less.app for Mac OS X](http://incident57.com/less/) - GUI で使いやすい
  * [LESS CSS Plugin for Coda](http://incident57.com/coda/index2.php)
 
