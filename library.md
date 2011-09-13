@@ -64,7 +64,6 @@
 * [Ample SDK](http://www.amplesdk.com/)
 
 ## Mobile App Framework
-モバイル Web アプリ用のフレームワーク
 * [jQuery Mobile](http://jquerymobile.com/)
 * [Sencha Touch](http://www.sencha.com/products/touch/)
 * [jQTouch](http://www.jqtouch.com/)
