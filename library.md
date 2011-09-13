@@ -49,7 +49,9 @@
 
 ## SVG
 * [Raphaël](http://raphaeljs.com/) - JavaScript から簡単に SVG を生成
- * [gRaphaël](http://g.raphaeljs.com/) - グラフ描画
+ * [gRaphaël](http://g.raphaeljs.com/) - グラフ描画機能を追加
+ * ex: [Nissan Leaf](http://www.nissanusa.com/leaf-electric-car/)
+* [d3.js](http://mbostock.github.com/d3/) - SVG でデータ可視化に
 * [Highcharts.js](www.highcharts.com) - インタラクティブグラフを生成
 
 ## WebGL
