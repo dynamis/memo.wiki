@@ -34,6 +34,22 @@
 * [独自配布アドオンも含めてデフォルト互換に](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible) - バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
 
+## <a id="firefox13"/> Firefox 13.0 (2012/06/05)
+https://developer.mozilla.org/en/Firefox_13_for_developers  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0  
+
+## <a id="firefox12"/> Firefox 12.0 (2012/04/24)
+https://developer.mozilla.org/en/Firefox_12_for_developers  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0  
+
+## <a id="firefox11"/> Firefox 11.0 (2012/03/13)
+https://developer.mozilla.org/en/Firefox_11_for_developers  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0  
+
+## <a id="firefox10"/> Firefox 10.0 (2012/01/31)
+https://developer.mozilla.org/en/Firefox_10_for_developers  
+https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
+
 ## <a id="firefox10"/> Firefox 10.0 (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
@@ -57,7 +73,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0
 ## <a id="firefox8"/> Firefox 8 (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
 http://hacks.mozilla.org/2011/08/aurora8/  
-https://developer.mozilla.org/en/Firefox_8_for_developers  
+https://developer.mozilla.org/ja/Firefox_8_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
 https://dev.mozilla.jp/2011/09/add-on-compatibility-for-firefox-8/  
 
@@ -84,7 +100,7 @@ https://dev.mozilla.jp/2011/09/add-on-compatibility-for-firefox-8/
 https://dev.mozilla.jp/2011/08/firefox7/  
 http://blog.mozilla.com/futurereleases/2011/07/07/firefoxaurora7/  
 http://hacks.mozilla.org/2011/07/aurora7/  
-https://developer.mozilla.org/en/Firefox_7_for_developers  
+https://developer.mozilla.org/ja/Firefox_7_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/7.0  
 https://dev.mozilla.jp/2011/07/firefox-7-compat-looking-to-8/  
 
