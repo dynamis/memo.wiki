@@ -102,6 +102,7 @@ https://dev.mozilla.jp/2011/08/firefox7/
 http://blog.mozilla.com/futurereleases/2011/07/07/firefoxaurora7/  
 http://hacks.mozilla.org/2011/07/aurora7/  
 https://developer.mozilla.org/ja/Firefox_7_for_developers  
+https://dev.mozilla.jp/2011/08/firefox7-backward-compatibility/  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/7.0  
 https://dev.mozilla.jp/2011/07/firefox-7-compat-looking-to-8/  
 
