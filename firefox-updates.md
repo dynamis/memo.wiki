@@ -34,6 +34,8 @@
 * [独自配布アドオンも含めてデフォルト互換に](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible) - バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
 
+* [Send Tab to Device](https://addons.mozilla.org/en-US/firefox/addon/send-tab-to-device/) - 他のマシンにタブを開く
+
 ## <a id="firefox13"/> Firefox 13.0 (2012/06/05)
 https://developer.mozilla.org/en/Firefox_13_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0  
