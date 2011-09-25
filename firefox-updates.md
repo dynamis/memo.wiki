@@ -73,6 +73,9 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0
 
 * CSS: [font-stretch for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512)
 
+* Android Tablet 用テーマ
+* Android: アプリとしてインストール(サイトアイコンから、位置情報、オフラインデータ、デスクトップ通知の許可も)
+
 ## <a id="firefox8"/> Firefox 8 (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
 http://hacks.mozilla.org/2011/08/aurora8/  
@@ -95,7 +98,7 @@ https://dev.mozilla.jp/2011/09/add-on-compatibility-for-firefox-8/
 * Security: [HTMLImageElement](https://developer.mozilla.org/en/DOM/HTMLImageElement) で HTML5 の [crossdomain 属性サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=664299)
 * other: [jsdbg2](https://bugzilla.mozilla.org/show_bug.cgi?id=672829)
 
-* Android: [マスターパスワード](https://bugzilla.mozilla.org/show_bug.cgi?id=592772)、ホーム画面に追加(ブックマークから)、アプリとしてインストール(サイトアイコンから), モバイル用のネットワークエラーページ
+* Android: [マスターパスワード](https://bugzilla.mozilla.org/show_bug.cgi?id=592772)、ホーム画面に追加(ブックマークメニュー、URLへのショートカット)、モバイル用のネットワークエラーページ
 * Android WebDev:
 
 
