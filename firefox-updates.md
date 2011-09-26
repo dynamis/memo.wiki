@@ -52,10 +52,6 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 
-## <a id="firefox10"/> Firefox 10.0 (2012/01/31)
-https://developer.mozilla.org/en/Firefox_10_for_developers  
-https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
-
 *
 *
 
