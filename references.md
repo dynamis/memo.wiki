@@ -45,7 +45,8 @@
 
 ## <a id="performance">Performance</a>
 * Mozilla Hacks http://hacks.mozilla.org/category/performance/
-* HTML5 Canvas の細かな速度比較と Tips http://dt.deviantart.com/blog/38471599/
+* Canvas の細かな速度比較と Tips http://dt.deviantart.com/blog/38471599/
+* Canvas の基本的な高速化テクニック http://www.html5rocks.com/en/tutorials/canvas/performance/
 * JS Game Bench - アニメーション主体ベンチと分析 https://github.com/facebook/jsgamebench
  * https://developers.facebook.com/blog/post/460
  * https://developers.facebook.com/blog/post/468
