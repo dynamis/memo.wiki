@@ -92,6 +92,7 @@ https://dev.mozilla.jp/2011/09/add-on-compatibility-for-firefox-8/
 
 * HTML5: \<menu>要素による[コンテキストメニュー](https://bugzilla.mozilla.org/show_bug.cgi?id=617528), [innerHTML より遙かに高速](http://jsperf.com/insertadjacenthtml)な [insertAdjacentHTML](https://developer.mozilla.org/en/DOM/Element.insertAdjacentHTML) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=613662)
 * Security: [HTMLImageElement](https://developer.mozilla.org/en/DOM/HTMLImageElement) で HTML5 の [crossdomain 属性サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=664299)
+* DevTools: [console.dir() サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=659907)
 * other: [jsdbg2](https://bugzilla.mozilla.org/show_bug.cgi?id=672829)
 
 * Android: [マスターパスワード](https://bugzilla.mozilla.org/show_bug.cgi?id=592772)、ホーム画面に追加(ブックマークメニュー、URLへのショートカット)、モバイル用のネットワークエラーページ
@@ -123,8 +124,7 @@ GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07
 * Sync: ブックマークとパスワードを [Instant](https://bugzilla.mozilla.org/show_bug.cgi?id=600429) [Sync](https://bugzilla.mozilla.org/show_bug.cgi?id=664792)
 * Analysis: **Telemetry** により実環境データを開発に反映
 * DevTools: about:memory で**ページ毎のメモリ**表示
-* Web Console: コンソールを開く前の console.log() も記録され開いたときに表示、サポート API 追加:
-  console.dir(), console.time(), console.timeEnd(), console.group() and console.groupEnd()
+* Web Console: コンソールを開く前の console.log() も記録され開いたときに表示
 
 * CSS: **text-overflow: ellipsis**
 * JS: [Navigation Timing](https://bugzilla.mozilla.org/show_bug.cgi?id=570341) (Web Timing, window.performance.timing) - IE9/Chrome 実装済み
@@ -152,7 +152,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/6.0
 * Network: [HTTP 再接続の高速化(接続キャッシュ)](https://bugzilla.mozilla.org/show_bug.cgi?id=623948),
   network.http.max-connections=256 に変更 (以前は30、network.http.max-connections-per-server=15 は変更なし)
 * DevTools: **Scratchpad** 追加,
-  [Web Console 分離可能に](http://blog.mozilla.com/devtools/2011/05/28/web-console-where-you-want-it-to-be-with-nicer-completion-and-more/)
+  [Web Console 分離可能に](http://blog.mozilla.com/devtools/2011/05/28/web-console-where-you-want-it-to-be-with-nicer-completion-and-more/), [console.trace() サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=585956)
 * about:memory update - GC/CC ボタン付き
 
 * HTML: track dom api
