@@ -63,14 +63,16 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0
 * other: [タブをブックマークバーにドロップしてもブックマークしない](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/322ee2ffce987fe0) - タブの分離をやりやすくするため意図的変更。
 * [Twitter検索プラグイン](https://bugzilla.mozilla.org/show_bug.cgi?id=671307)
 
-* Perf: Type Inference
+* Perf: Type Inference, chunked XHR
 * DevTools: Eclipse Orion の統合、[Style Inspector](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596)
 * Multimedia: [Media Fragment URI](https://bugzilla.mozilla.org/show_bug.cgi?id=648595)
 
 * CSS: [font-stretch for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512)
+* WebDev: navigator.doNotTrack プロパティ, mouseenter/leave イベント
 
 * Android Tablet 用テーマ
 * Android: アプリとしてインストール(サイトアイコンから、位置情報、オフラインデータ、デスクトップ通知の許可も)
+* Android WebDev: Camera Capture
 
 ## <a id="firefox8"/> Firefox 8 (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
