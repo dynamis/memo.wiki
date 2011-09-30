@@ -135,6 +135,7 @@ GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07
 * WebSocket: [ietf-10](https://bugzilla.mozilla.org/show_bug.cgi?id=663871) (MozWebSocket, 08~10 互換)
 * File: [FileReader.readAsArrayBuffer()](https://bugzilla.mozilla.org/show_bug.cgi?id=632255)
 * IPv6: [happy eyeballs](https://bugzilla.mozilla.org/show_bug.cgi?id=621558) (IPv6/IPv4 dual stackでの長時間タイムアウト防止) -> 問題あり[デフォルト無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=679090)
+* other: window.openで開かれた単一タブウィンドウ以外は[サイズ変更禁止](https://bugzilla.mozilla.org/show_bug.cgi?id=565541#c24)
 
 * Android: 終了メニュー追加, テキストコピー
 * Android WebDev: [WebSocket (e10s対応)](https://bugzilla.mozilla.org/show_bug.cgi?id=537787)
