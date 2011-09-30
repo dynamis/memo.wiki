@@ -76,6 +76,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0
 
 ## <a id="firefox8"/> Firefox 8 (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
+http://blog.mozilla.com/futurereleases/2011/09/30/firefoxbeta8/  
 http://hacks.mozilla.org/2011/08/aurora8/  
 https://developer.mozilla.org/ja/Firefox_8_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
