@@ -105,6 +105,7 @@ https://dev.mozilla.jp/2011/09/add-on-compatibility-for-firefox-8/
 ## <a id="firefox7"/> Firefox 7 (2011/09/27)
 https://dev.mozilla.jp/2011/08/firefox7/  
 http://blog.mozilla.com/futurereleases/2011/07/07/firefoxaurora7/  
+http://blog.mozilla.com/futurereleases/2011/08/18/firefoxbeta7/  
 http://hacks.mozilla.org/2011/07/aurora7/  
 https://developer.mozilla.org/ja/Firefox_7_for_developers  
 https://dev.mozilla.jp/2011/08/firefox7-backward-compatibility/  
