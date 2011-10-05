@@ -52,8 +52,9 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 
-*
-*
+* 
+* CSS: [3D Transform](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
+* 
 
 ## <a id="firefox9"/> Firefox 9 (2011/12/20)
 https://developer.mozilla.org/en/Firefox_9_for_developers  
