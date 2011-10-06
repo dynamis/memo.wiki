@@ -56,6 +56,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0
 * CSS: [3D Transform](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
 * 
 
+* Android: Reading モード？、Flash 対応？
+
 ## <a id="firefox9"/> Firefox 9 (2011/12/20)
 https://developer.mozilla.org/en/Firefox_9_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0  
@@ -80,6 +82,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0
 * Android: アプリとしてインストール(サイトアイコンから、位置情報、オフラインデータ、デスクトップ通知の許可も)
 * Android WebDev: [Camera Capture](http://jsbin.com/iwerow/27/),
   [HTML5 Forms Validation UI](https://bugzilla.mozilla.org/show_bug.cgi?id=605365)
+* Android Perf: 起動時の Java Native UI
 
 ## <a id="firefox8"/> Firefox 8 (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
