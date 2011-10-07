@@ -13,6 +13,13 @@
  * [uuCanvas](http://uupaa-js-spinoff.googlecode.com/svn/trunk/uuCanvas.js/README.htm) - Canvas 対応のみ版
 * [Socket.io](http://socket.io/) - WebSocket と代替技術を共通 API で操作する双方向通信サポート API
 
+## Compilers
+* [CoffeeScript](http://jashkenas.github.com/coffee-script/)
+ * [CoffeeScript and You](http://www.slideshare.net/markykang/coffeescript-and-you-9510745) - 機能紹介
+* [GWT (Java)](http://code.google.com/intl/ja/webtoolkit/)
+* [JSIL (.net)](http://jsil.org/)
+* [pyjamas (Python)](http://pyjs.org/)
+
 ## CSS
 * [CSS3 Patterns](http://leaverou.me/css3patterns/)
 * [CSS3 Generator.com](http://www.css3generator.com/)
