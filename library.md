@@ -103,7 +103,7 @@
 
 ## Native App Framework
 * [Titanium Mobile](http://www.appcelerator.com/products/titanium-mobile- application-development/) - iOS/Android 専用
-* [PhoneGap](http://phonegap.com/) - iOS/Android 以外に BlackBerry なども
+* [PhoneGap](http://phonegap.com/) - iOS/Android 以外に BlackBerry なども - Adobe に買収された
 
 ## Authoring Tools
 * [Adobe Edge](http://labs.adobe.com/technologies/edge/) - プレビュー版公開中の HTML5 オーサリングツール
