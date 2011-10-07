@@ -51,6 +51,7 @@
  * https://developers.facebook.com/blog/post/460
  * https://developers.facebook.com/blog/post/468
  * https://developers.facebook.com/blog/post/492
+* Optimizing Animations on Canvas - 基本から実例含めて分かり易く http://impresariodigital.com/pub/jqcon-canvas/deck.html
 
 ## <a id="sites">Sites</a>
 * http://html5gallery.com/
