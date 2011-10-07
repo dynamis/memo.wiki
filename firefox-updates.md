@@ -52,7 +52,9 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 
-* 
+* Memory: [jemalloc on Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=414946)
+* Perf: [定期フリーズバグ解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025)
+
 * CSS: [3D Transform](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
 * 
 
