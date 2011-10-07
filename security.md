@@ -54,3 +54,13 @@
 
 ## Chrome のプライバシーポリシー
 * http://www.google.com/chrome/intl/ja/privacy.html
+
+## Amazon Silk
+* [Help > Amazon Silk](http://www.amazon.com/gp/help/customer/display.html//ref=amb_link_357584342_3?ie=UTF8&nodeId=200775440&pf_rd_m=ATVPDKIKX0DER&pf_rd_s=center-21-0&pf_rd_r=1KFPCER73E2ZEW6GS26V&pf_rd_t=201&pf_rd_p=1321395082&pf_rd_i=B0051VVOB2)
+
+> **What about handling secure (https) connections?**  
+> We will **establish a secure connection from the cloud to the site owner** on your behalf for page requests of sites using SSL (e.g. https://example.com).
+> 
+> Amazon Silk will facilitate a direct connection between your device and that site.  Any security provided by these particular sites to their users would still exist.
+
+End-to-End で暗号化しないということは、あらゆる通信内容を Amazon が見られるということ。
