@@ -49,6 +49,16 @@
 * [Popcorn.js](http://popcornjs.org/) - ビデオと他のコンテンツを連携させるのに便利なライブラリ
 
 ## JS Animation
+* [GX](http://gx.riccardodegni.net/) - jQuery と一緒に使う軽量ライブラリ
+* [Glimmer](http://visitmix.com/work/glimmer/) - jQueryと組み合わせて使う。基本的なバナーアニメーションなどに使えるGUIのAuthoring Toolもあり
+* [script.aculo.us](http://script.aculo.us/) - Prototype.jsベースでアニメーションやドラッグ＆ドロップなどの機能を含む
+* [$fx()](http://fx.inetcat.com/) - 単純なアニメーションに便利な超軽量単独動作ライブラリ
+* [Javascript Motion Tween](http://jstween.blogspot.com/) - トゥイーン効果のためのライブラリ。Flash の [_Fc_]Tween[_/Fc_] クラス利用者には便利
+* [JSTweener](http://coderepos.org/share/wiki/JSTweener) - トゥイーン効果のライブラリ。ActionScript の [tweener](http://code.google.com/p/tweener/) 利用者には便利
+* [Animator.js](http://berniesumption.com/software/animator/) - クラスベース実装、Prototype.js などの書式に近いアニメーションライブラリ
+* [scripty2](http://scripty2.com/) - JavaScriptアニメーションフレームワーク。CSS Transitionsにも対応
+* [jsAnim](http://jsanim.com/) - 高機能なJavaScriptアニメーションフレームワーク
+
 * [requestTimeout/Interval](http://blog.joelambert.co.uk/2011/06/01/a-better-settimeoutsetinterval/) - setTimeout/Interval と単純置き換えで requestAnimationFrame を使う
  * gist: https://gist.github.com/1002116
 
