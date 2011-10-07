@@ -58,6 +58,8 @@
 * YouTube HTML5 動画プレイヤー http://www.youtube.com/html5
 * Nike Better World (HTML5) http://www.nikebetterworld.com/
 * 日産の Leaf 特設サイト (Raphaël 利用) http://www.nissanusa.com/leaf-electric-car/index
+* 電子書籍ビューア http://books.bookpic.net/
+* コンテンツ社のサイト http://www.contents.ne.jp/
 
 ## <a id="demos">Demos</a>
 * Browser Vendors:
