@@ -35,9 +35,9 @@
 * WordPress Plugin http://wordpress.org/extend/plugins/browserid/
 
 ## Do Not Track
-* 
-* 
-* 
+* [Do Not Track Field Guide](https://developer.mozilla.org/en/The_Do_Not_Track_Field_Guide/Introduction)
+* Firefox 5 でプライバシー設定の配下に移動、Android 版にも設定 UI 追加
+* Firefox 9 で JavaScript API (navigator.doNotTrack) 追加
 
 ## DNSSEC
 * https://wiki.mozilla.org/Security/DNSSEC-TLS-details
