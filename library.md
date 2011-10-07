@@ -35,6 +35,15 @@
 
 ## WebFonts
 
+* 商用フォントサービス
+ * [TypeKit](http://typekit.com/) - 欧米フォントの最有力サービス
+ * [Fonts.com Web Fonts](http://webfonts.fonts.com/) - タイプバンクやモトヤもあり
+ * [デコもじ](http://decomoji.jp/) - 日本初のフォントサービス
+ * [もじdeパ](http://mojidepa.com/) - 個人ユーザ向け
+ * [FONT+](http://webfont.fontplus.jp/) - 
+ * [TypeSquare(仮称)](http://www.morisawa.co.jp/corp/news/20110810_03.html) - モリサワのサービス、タイプバンクやリョービもモリサワが吸収している
+* [Google Web Fonts API](http://code.google.com/webfonts)
+* [@font-face kit generator](http://www.fontsquirrel.com/fontface/generator) - EOT や WOFF に変換
 
 ## Video
 * [Popcorn.js](http://popcornjs.org/) - ビデオと他のコンテンツを連携させるのに便利なライブラリ
