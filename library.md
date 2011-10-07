@@ -2,6 +2,7 @@
 
 ## basic
 * [jQuery](http://jquery.com/) - 何はともあれ互換対応の業界標準
+ * [Extending Your jQuery App with AmplifyJS](http://elijahmanor.github.com/talks/amplifyjs/#title-slide)
 * [Modernizr](http://modernizr.com/) - ブラウザのサポートする機能を CSS/JS から検出しやすく。たまに正しくないのは要注意。
 * [html5shim](http://code.google.com/p/html5shim/) - IE6~8 で HTML5 要素を認識させる
 * [IE7.js, IE8.js, IE9.js](http://code.google.com/p/ie7-js/) - IE の各種バグをある程度修正
