@@ -1,6 +1,7 @@
 [セキュリティやプライバシーについて](http://r.dynamis.jp/security)
 
 ## Content Security Policy
+* Mozilla 勉強会でのスライド: http://www.slideshare.net/dynamis/firefox-security-features
 * csp boomkarklet http://brandon.sternefamily.net/posts/2011/01/update-to-csp-bookmarklet/
 * csp bookmarklet source https://github.com/bsterne/bsterne-tools/blob/master/csp-bookmarklet/csp-bookmarklet.js
 
