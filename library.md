@@ -48,6 +48,9 @@
 ## Video
 * [Popcorn.js](http://popcornjs.org/) - ビデオと他のコンテンツを連携させるのに便利なライブラリ
 
+## JS Animation
+* [requestTimeout/Interval](http://blog.joelambert.co.uk/2011/06/01/a-better-settimeoutsetinterval/) - setTimeout/Interval と単純置き換えで requestAnimationFrame を使う
+ * gist: https://gist.github.com/1002116
 
 ## Canvas
 * [Processing.js](http://processingjs.org/) - Canvas/WebGL で Processing 言語
@@ -65,6 +68,10 @@
 * [Highcharts.js](www.highcharts.com) - インタラクティブグラフを生成
 
 ## WebGL
+* [SceneJS](http://scenejs.org/) - JSON ベースの API で 3D 操作 使いやすい
+* [GLGE](http://www.glge.org/) - WebGL の Wrapper API かなり高機能な模様
+* [Three.js](https://github.com/mrdoob/three.js) - Canvas2D でも WebGL でも
+* [CubicVR.js](https://github.com/cjcliffe/CubicVR.js/) - CubicVR 3D エンジンの移植版
 * [PhiloGL](http://senchalabs.github.com/philogl/) - データの3次元可視化フレームワーク
 
 ## Web App Framework
