@@ -121,5 +121,18 @@
 * [Microsoft Expression Studio 4](http://www.microsoft.com/japan/products/expression/) ブラウザ比較が便利 (最新版対応は遅れ気味?) スーパープレビューだけの体験版もある
 * Adobe Dreamweaver CS5.5 or [CS5+html5pack](http://labs.adobe.com/technologies/html5pack/) - jQuery & jQuery Mobile, Phone Gap なども対応
 
+## Debug
+* [Firebug](http://getfirebug.com/)
+ * [Firebug Extensions](http://getfirebug.com/wiki/index.php/Firebug_Extensions)
+ * [ChromeBug](http://getfirebug.com/wiki/index.php/Chromebug) - 拡張機能デバッグ
+ * [YSlow](http://developer.yahoo.com/yslow/) - パフォーマンス分析
+ * [FirePHP](http://www.firephp.org/) - PHP デバッグに
+ * [FireQuery](http://firequery.binaryage.com/) - jQuery 用に機能を追加
+ * [FireCookie](http://www.softwareishard.com/blog/firecookie/) - Cookie データの調査に
+ * [AceBug](http://www.msi-stuff.com/acebug/) - Cloud9 Ace エディタの統合
+ * [WiderBug](http://www.command-tab.com/2008/01/19/widerbug-widescreen-firebug/) - 下ではなく右側に開く
+ * [FirePath](http://code.google.com/p/firepath/) - XPath や CSS3 セレクターを取得
+* [Socket Bug](http://socketbug.com/) - Mobile Web のデバッグ
+
 ## Converter
 * [Google Swiffy](http://www.google.com/doubleclick/studio/swiffy/)
