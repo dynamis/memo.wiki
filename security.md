@@ -66,4 +66,4 @@
 > 
 > Amazon Silk will facilitate a direct connection between your device and that site.  Any security provided by these particular sites to their users would still exist.
 
-End-to-End で暗号化しないということは、あらゆる通信内容を Amazon が見られるということ。
+End-to-End で暗号化しないということは、あらゆる通信内容を Amazon が見られるということ。Kindle Fire にはプライバシーなんて概念はないと思った方が良い。
