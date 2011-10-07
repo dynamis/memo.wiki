@@ -62,7 +62,7 @@
 * コンテンツ社のサイト http://www.contents.ne.jp/
 
 ## <a id="demos">Demos</a>
-* Browser Vendors:
+* Browser Vendors
  * Mozilla's Web O'(pen) Wonder https://demos.mozilla.org/ja/
  * HTML5 Rocks http://www.html5rocks.com/
  * Safari Technology Demos http://developer.apple.com/safaridemos/
@@ -79,6 +79,7 @@
 * <a id="emulator">Emulator</a>
  * Linux Emulator http://bellard.org/jslinux/
  * JSNES http://benfirshman.com/projects/jsnes/
+ * JSNES 開発者の解説: http://jsconf.eu/2010/speaker/lessons_learnt_pushing_browser.html
  * GameBoy http://www.grantgalitz.org/gameboy/
  * JSGB http://www.codebase.es/jsgb/
  * CPC Box http://www.cpcbox.com/
