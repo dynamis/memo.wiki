@@ -36,7 +36,7 @@
 
 * [Send Tab to Device](https://addons.mozilla.org/en-US/firefox/addon/send-tab-to-device/) - 他のマシンにタブを開く
 
-## <a id="firefox13"/> Firefox 13.0 (2012/06/05)
+## <a id="firefox13"/> Firefox 13.0 = ESR 2? (2012/06/05)
 https://developer.mozilla.org/en/Firefox_13_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0  
 
@@ -85,7 +85,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0
   [HTML5 Forms Validation UI](https://bugzilla.mozilla.org/show_bug.cgi?id=605365)
 * Android Perf: 起動時の Java Native UI
 
-## <a id="firefox8"/> Firefox 8 (2011/11/08)
+## <a id="firefox8"/> Firefox 8 = ESR 1? (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
 http://blog.mozilla.com/futurereleases/2011/09/30/firefoxbeta8/  
 http://hacks.mozilla.org/2011/08/aurora8/  
