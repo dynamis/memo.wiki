@@ -56,7 +56,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0
 * Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025)
 
 * CSS: [3D Transform](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
-* 
+* WebDev: [mouseenter/leave イベント](https://bugzilla.mozilla.org/show_bug.cgi?id=432698)
 
 * Android: Reading モード？、Flash 対応？
 
@@ -75,7 +75,6 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0
 
 * CSS: [font-stretch for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512)
 * WebDev: navigator.doNotTrack プロパティ,
-  mouseenter/leave イベント,
   [document.caretPositionFromPoint](https://bugzilla.mozilla.org/show_bug.cgi?id=654352),
   [Node.contains()](https://bugzilla.mozilla.org/show_bug.cgi?id=683852), [Node.parentElement](https://bugzilla.mozilla.org/show_bug.cgi?id=685798),
   [PNG フォーマット ICO](https://bugzilla.mozilla.org/show_bug.cgi?id=600556)
