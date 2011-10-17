@@ -13,6 +13,7 @@
    [Panel Base Download Manager](https://wiki.mozilla.org/User:P.A./Panel-based_Download_Manager),   
 * Mobile https://wiki.mozilla.org/Features/Mobile
  * [Flash](https://wiki.mozilla.org/Fennec/Features/Plugins),
+   [Native UI](http://mozillalinks.org/2011/10/firefox-to-go-with-native-ui-on-android/),
    [Tablet UI](https://wiki.mozilla.org/Fennec/Features/TabletUI),
    [Readability](https://wiki.mozilla.org/Fennec/Features/readability),
    [App Tab, App Cache](https://wiki.mozilla.org/Fennec/Features/appcache),
