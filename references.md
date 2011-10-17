@@ -93,6 +93,11 @@
 * <a id="applications">Applications</a>
  * April/Zero - 時計 http://aprilzero.com/
 
+* <a id="websocket">WebSocket</a>
+ * IE10 demo - https://websockets.interop.msftlabs.com/flipbook/
+ * chat http://bloga.jp/ws/jq/ref/#/ws/jq/ref/demo/websocketchat.htm
+ * Avator in 3D space - http://kataspace.sirikata.com/
+
 ## <a id="testsuite">Test Suite</a>
 * HTML5 Test Suite (主に MS 寄贈のテスト...) http://w3c-test.org/html/tests/reporting/report.htm
 * Mozilla の MochiTest & RefTest (の一部)
