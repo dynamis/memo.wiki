@@ -8,6 +8,8 @@
  * Top Browser Share Trend http://marketshare.hitslink.com/browser-market-share.aspx?spider=1&qprid=3
  * Firefox Market Share Worldview http://marketshare.hitslink.com/report.aspx?qprid=12&qpcustom=*2
 
+* Browsers & Flash Adaption Rate http://www.netmagazine.com/node/1465
+
 ## Add-ons
 * 統計ダッシュボード https://addons.mozilla.org/ja/statistics/
 * panorama http://panorama.fligtar.khan.mozilla.org/
