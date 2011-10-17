@@ -31,6 +31,8 @@
 * Firefox Home https://wiki.mozilla.org/Features/Firefox_Home
 * Devtools http://mozilla.github.com/devtools/status/
 
+* WebDev: [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
+
 * [Video](http://msujaws.wordpress.com/2011/10/07/enhancements-for-html5-videos-in-firefox/): ビデオコントロールにフルスクリーンボタン、自動再生でないビデオ中央に再生ボタン
 * Memory: 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189)
 * Memory: [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
@@ -94,7 +96,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0
 * Android Tablet 用テーマ
 * Android: アプリとしてインストール(サイトアイコンから、位置情報、オフラインデータ、デスクトップ通知の許可も)
 * Android WebDev: [Camera Capture](http://jsbin.com/iwerow/27/),
-  [HTML5 Forms Validation UI](https://bugzilla.mozilla.org/show_bug.cgi?id=605365)
+  [HTML5 Forms](http://lucasr.org/2011/09/20/html5-form-validation-in-firefox-mobile/) [Validation UI](https://bugzilla.mozilla.org/show_bug.cgi?id=605365)
 * Android Perf: 起動時の Java Native UI
 
 ## <a id="firefox8"/> Firefox 8 = ESR 1? (2011/11/08)
