@@ -59,6 +59,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0
 * WebDev: [mouseenter/leave イベント](https://bugzilla.mozilla.org/show_bug.cgi?id=432698)
 
 * Android: Reading モード？、Flash 対応？
+* [Native UI](https://wiki.mozilla.org/Fennec/NativeUI): 10から [birch](http://hg.mozilla.org/projects/birch) に切り替え？
+ * [Tinderbox ビルド](https://ftp.mozilla.org/pub/mozilla.org/mobile/tinderbox-builds/birch-android/)でテスト可能
 
 ## <a id="firefox9"/> Firefox 9 (2011/12/20)
 https://developer.mozilla.org/en/Firefox_9_for_developers  
