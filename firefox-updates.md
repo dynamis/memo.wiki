@@ -104,23 +104,26 @@ https://developer.mozilla.org/ja/Firefox_8_for_developers
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
 https://dev.mozilla.jp/2011/09/add-on-compatibility-for-firefox-8/  
 
-* Add-on Manager: [無断インストールアドオンの管理](http://blog.mozilla.com/addons/2011/08/11/strengthening-user-control-of-add-ons/) -
+* Add-on Manager: [**無断インストールアドオンの管理**](http://blog.mozilla.com/addons/2011/08/11/strengthening-user-control-of-add-ons/) -
   [デフォルト無効、ユーザがインストール確認](https://bugzilla.mozilla.org/show_bug.cgi?id=476430),
   [更新時に継続利用確認](https://bugzilla.mozilla.org/show_bug.cgi?id=596343),
-* UI: Firefox ボタン色が[チャンネル別に](https://lh5.googleusercontent.com/-sfdSrOuKZ0C3BOSVZkQlbe8O8VuEWHradnCpWTbhRQqoDkhbf8hIXaeLKschp-3lHmgS84Lf8e4fd70JXzyLFrIM6t0yaroxcWPerYXeIhF1oGC3Qw)
-* Tab: タブの移動、並び替え、分離時のアニメーションを改善, [blank icon](https://bugzilla.mozilla.org/show_bug.cgi?id=648668)
+* UI: デフォルトサイトアイコンがファイルアイコンから点線の四角に,
+  Firefox ボタン色が[チャンネル別に](https://lh5.googleusercontent.com/-sfdSrOuKZ0C3BOSVZkQlbe8O8VuEWHradnCpWTbhRQqoDkhbf8hIXaeLKschp-3lHmgS84Lf8e4fd70JXzyLFrIM6t0yaroxcWPerYXeIhF1oGC3Qw)
+* Tab: **タブの移動、並び替え、分離時のアニメーションを改善**, [blank icon](https://bugzilla.mozilla.org/show_bug.cgi?id=648668)
 * Video: クリックで一時停止＆再生
-* Startup: [復元したタブを選択するまで読み込まない設定](https://bugzilla.mozilla.org/show_bug.cgi?id=648683)
+* Startup: [**復元したタブを選択するまで読み込まない設定**](https://bugzilla.mozilla.org/show_bug.cgi?id=648683)
 * Memory: \<video> & \<audio> のスレッド削減,
   [メモリ確保サイズ修正](http://blog.mozilla.com/nnethercote/2011/08/05/clownshoes-available-in-sizes-2101-and-up/) - [文字列連結時に 2^x+2](https://bugzilla.mozilla.org/show_bug.cgi?id=675132)
 * WebGL: [CORS で](https://bugzilla.mozilla.org/show_bug.cgi?id=662599)[クロスドメインテクスチャ](https://developer.mozilla.org/en/WebGL/Cross-Domain_Textures)
 
-* HTML5: \<menu>要素による[コンテキストメニュー](https://bugzilla.mozilla.org/show_bug.cgi?id=617528), [innerHTML より遙かに高速](http://jsperf.com/insertadjacenthtml)な [insertAdjacentHTML](https://developer.mozilla.org/en/DOM/Element.insertAdjacentHTML) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=613662)
+* HTML5: **\<menu>要素**による[コンテキストメニュー](https://bugzilla.mozilla.org/show_bug.cgi?id=617528), [innerHTML より遙かに高速](http://jsperf.com/insertadjacenthtml)な [insertAdjacentHTML](https://developer.mozilla.org/en/DOM/Element.insertAdjacentHTML) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=613662)
 * Security: [HTMLImageElement](https://developer.mozilla.org/en/DOM/HTMLImageElement) で HTML5 の [crossdomain 属性サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=664299)
 * DevTools: [console.dir() サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=659907)
 * other: [jsdbg2](https://bugzilla.mozilla.org/show_bug.cgi?id=672829)
 
-* Android: [マスターパスワード](https://bugzilla.mozilla.org/show_bug.cgi?id=592772)、ホーム画面に追加(ブックマークメニュー、URLへのショートカット)、モバイル用のネットワークエラーページ
+* Android: [**マスターパスワード**](https://bugzilla.mozilla.org/show_bug.cgi?id=592772),
+  **ホーム画面に追加**(ブックマークメニュー、URLへのショートカット),
+  モバイル用のネットワークエラーページ
 
 
 ## <a id="firefox7"/> Firefox 7 (2011/09/27)
