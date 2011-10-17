@@ -20,6 +20,7 @@
    [Multi touch](https://wiki.mozilla.org/Fennec/Features/multitouch),
    [perf](https://wiki.mozilla.org/Fennec/Features/perf),
    [memory](https://wiki.mozilla.org/Fennec/Features/mem)   
+* Firefox Widget https://wiki.mozilla.org/Features/Mobile/Android_Firefox_Widget
 * Platform https://wiki.mozilla.org/Features/Platform
  * [Mac Installer](https://wiki.mozilla.org/Improved_Mac_installer),
    [Show PDF Inline](https://wiki.mozilla.org/Show_PDF_inline),
