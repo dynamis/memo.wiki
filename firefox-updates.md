@@ -29,7 +29,7 @@
 * Firefox Home https://wiki.mozilla.org/Features/Firefox_Home
 * Devtools http://mozilla.github.com/devtools/status/
 
-* Video: ビデオコントロールにフルスクリーンボタン、自動再生でないビデオ中央に再生ボタン
+* [Video](http://msujaws.wordpress.com/2011/10/07/enhancements-for-html5-videos-in-firefox/): ビデオコントロールにフルスクリーンボタン、自動再生でないビデオ中央に再生ボタン
 * Memory: 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189), [NSPR でのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=676457)
 * Memory: [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
 * [独自配布アドオンも含めてデフォルト互換に](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible) - バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
@@ -57,7 +57,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 
-* [Video](http://msujaws.wordpress.com/2011/10/07/enhancements-for-html5-videos-in-firefox/): スクリーンキャプチャと[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
+* Video: スクリーンキャプチャと[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
 * Memory: [jemalloc on Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=414946)
 * Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025)
 
