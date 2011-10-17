@@ -104,6 +104,7 @@ http://hacks.mozilla.org/2011/08/aurora8/
 https://developer.mozilla.org/ja/Firefox_8_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
 https://dev.mozilla.jp/2011/09/add-on-compatibility-for-firefox-8/  
+https://developer.mozilla.org/en/Firefox/Updating_add-ons_for_Firefox_8  
 
 * Add-on Manager: [**無断インストールアドオンの管理**](http://blog.mozilla.com/addons/2011/08/11/strengthening-user-control-of-add-ons/) -
   [デフォルト無効、ユーザがインストール確認](https://bugzilla.mozilla.org/show_bug.cgi?id=476430),
