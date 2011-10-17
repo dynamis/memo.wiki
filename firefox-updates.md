@@ -56,6 +56,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 
+* Video: スクリーンキャプチャと統計データの右クリックメニュー追加
 * Memory: [jemalloc on Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=414946)
 * Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025)
 
@@ -71,6 +72,7 @@ https://developer.mozilla.org/en/Firefox_9_for_developers
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0  
 
 * UI: (Mac テーマの Lion 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=679708)
+* Video: [単独再生時ウィンドウ中央に表示](https://bugzilla.mozilla.org/show_bug.cgi?id=472942)
 * other: [タブをブックマークバーにドロップしてもブックマークしない](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/322ee2ffce987fe0) - タブの分離をやりやすくするため意図的変更。
 * [Twitter検索プラグイン](https://bugzilla.mozilla.org/show_bug.cgi?id=671307)
 
@@ -99,11 +101,12 @@ https://developer.mozilla.org/ja/Firefox_8_for_developers
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
 https://dev.mozilla.jp/2011/09/add-on-compatibility-for-firefox-8/  
 
-* UI: [無断インストールアドオンの管理](http://blog.mozilla.com/addons/2011/08/11/strengthening-user-control-of-add-ons/) -
+* Add-on Manager: [無断インストールアドオンの管理](http://blog.mozilla.com/addons/2011/08/11/strengthening-user-control-of-add-ons/) -
   [デフォルト無効、ユーザがインストール確認](https://bugzilla.mozilla.org/show_bug.cgi?id=476430),
   [更新時に継続利用確認](https://bugzilla.mozilla.org/show_bug.cgi?id=596343),
-  Firefox ボタン色が[チャンネル別に](https://lh5.googleusercontent.com/-sfdSrOuKZ0C3BOSVZkQlbe8O8VuEWHradnCpWTbhRQqoDkhbf8hIXaeLKschp-3lHmgS84Lf8e4fd70JXzyLFrIM6t0yaroxcWPerYXeIhF1oGC3Qw)
+* UI: Firefox ボタン色が[チャンネル別に](https://lh5.googleusercontent.com/-sfdSrOuKZ0C3BOSVZkQlbe8O8VuEWHradnCpWTbhRQqoDkhbf8hIXaeLKschp-3lHmgS84Lf8e4fd70JXzyLFrIM6t0yaroxcWPerYXeIhF1oGC3Qw)
 * Tab: タブの移動、並び替え、分離時のアニメーションを改善, [blank icon](https://bugzilla.mozilla.org/show_bug.cgi?id=648668)
+* Video: クリックで一時停止＆再生
 * Perf: 
 * Startup: [復元したタブを選択するまで読み込まない設定](https://bugzilla.mozilla.org/show_bug.cgi?id=648683)
 * Memory: \<video> & \<audio> のスレッド削減,
