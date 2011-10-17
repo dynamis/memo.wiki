@@ -36,6 +36,10 @@
 
 * [Send Tab to Device](https://addons.mozilla.org/en-US/firefox/addon/send-tab-to-device/) - 他のマシンにタブを開く
 
+* [Extended Support Release](https://wiki.mozilla.org/Enterprise/Firefox/ExtendedSupport:Proposal)
+ * 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョンの間サポート
+ * バージョンアップ前にはサポートが重なる 2 バージョン Aurora/Beta 併せて 4*6=24 週間の新バージョン検証期間あり
+
 ## <a id="firefox13"/> Firefox 13.0 = ESR 2? (2012/06/05)
 https://developer.mozilla.org/en/Firefox_13_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0  
