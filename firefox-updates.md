@@ -69,7 +69,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0
 * Video: スクリーンキャプチャと[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
 * Memory: [jemalloc on Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=414946)
 * Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025)
-* SilentUpdate: [Windows で OS の確認ダイアログを無くす](https://wiki.mozilla.org/Silent_Update_OS_Dialogs)
+* SilentUpdate: [Windows で OS の確認ダイアログを無くす](https://wiki.mozilla.org/Silent_Update_OS_Dialogs)？
 
 * CSS: [3D Transform](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
 * WebDev: [mouseenter/leave イベント](https://bugzilla.mozilla.org/show_bug.cgi?id=432698)
