@@ -27,6 +27,9 @@
    [Full Screen API](https://wiki.mozilla.org/Platform/Features/Full_Screen_APIs),
 * Services https://wiki.mozilla.org/Features/Services
  * [Addon Sync](https://wiki.mozilla.org/Services/Sync/Addon_Sync)
+ * [Sync UI Refresh](http://people.mozilla.com/~faaborg/files/projects/sync/usabilityProblems/#)
+ * [他のマシンのタブを](https://bugzilla.mozilla.org/show_bug.cgi?id=652040) [Panorama に](https://bugzilla.mozilla.org/show_bug.cgi?id=589336)
+ * [Firefox ボタンに Sync アカウント名を表示](https://bugzilla.mozilla.org/show_bug.cgi?id=592914)
 * Jetpack https://wiki.mozilla.org/Features/Jetpack
 * Firefox Home https://wiki.mozilla.org/Features/Firefox_Home
 * Devtools http://mozilla.github.com/devtools/status/
