@@ -82,7 +82,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0
 https://developer.mozilla.org/en/Firefox_9_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0  
 
-* UI: (Mac テーマの Lion 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=679708)
+* UI: [Mac テーマの Lion 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=679708)
 * Video: [単独再生時ウィンドウ中央に表示](https://bugzilla.mozilla.org/show_bug.cgi?id=472942)
 * other: [タブをブックマークバーにドロップしてもブックマークしない](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/322ee2ffce987fe0) - タブの分離をやりやすくするため意図的変更。
 * [Twitter検索プラグイン](https://bugzilla.mozilla.org/show_bug.cgi?id=671307)
