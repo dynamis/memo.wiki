@@ -43,7 +43,9 @@
 
 * [Extended Support Release](https://wiki.mozilla.org/Enterprise/Firefox/ExtendedSupport:Proposal)
  * 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョンの間サポート
- * バージョンアップ前にはサポートが重なる 2 バージョン Aurora/Beta 併せて 4*6=24 週間の新バージョン検証期間あり
+ * バージョンアップ前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 4*6=24 週間
+
+* Slient Update What's New: https://wiki.mozilla.org/Silent_Update_whatsnew
 
 ## <a id="firefox13"/> Firefox 13.0 = ESR 2? (2012/06/05)
 https://developer.mozilla.org/en/Firefox_13_for_developers  
