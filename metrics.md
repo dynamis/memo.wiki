@@ -10,6 +10,9 @@
 
 * Browsers & Flash Adaption Rate http://www.netmagazine.com/node/1465
 
+## Internet & Web Services
+* Internet Trends 2011 http://www.scribd.com/doc/69309864/KPCB-Internet-Trends-2011
+
 ## Add-ons
 * 統計ダッシュボード https://addons.mozilla.org/ja/statistics/
 * panorama http://panorama.fligtar.khan.mozilla.org/
