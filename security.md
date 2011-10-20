@@ -66,4 +66,11 @@
 > 
 > Amazon Silk will facilitate a direct connection between your device and that site.  Any security provided by these particular sites to their users would still exist.
 
-End-to-End で暗号化しないということは、あらゆる通信内容を Amazon が見られるということ。Kindle Fire にはプライバシーなんて概念はないと思った方が良い。
+End-to-End で暗号化しないということは、あらゆる通信内容を Amazon が見られるということ。Kindle Fire の Split Browser モードにはプライバシーなんて概念はないと思った方が良い。Split Browser モードを無効化することを推奨。
+
+## Android 関連
+* 2.3.3 以前の Calendar/Contact アプリが Google に HTTP 接続するため容易にアカウント乗っ取られる
+ * http://www.pcmag.com/article2/0,2817,2385565,00.asp
+ * http://www.itmedia.co.jp/news/articles/1105/18/news020.html
+* docomo メディアプレイヤーが単一固有識別子 IMEI を HTTP ヘッダに付加して送信する
+ * http://www.narazaki.info/2011/10/androidimei.html
