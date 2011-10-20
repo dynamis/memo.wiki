@@ -74,3 +74,8 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
  * http://www.itmedia.co.jp/news/articles/1105/18/news020.html
 * docomo メディアプレイヤーが単一固有識別子 IMEI を HTTP ヘッダに付加して送信する
  * http://www.narazaki.info/2011/10/androidimei.html
+
+## SND 関連
+* mixi 足あと機能でログ
+ * http://internet.kill.jp/wiki/index.php?%B5%BB%BD%D1%2Fmixi%C2%AD%A4%A2%A4%C8%A5%ED%A5%B0%CC%E4%C2%EA%A4%DE%A4%C8%A4%E1%A5%B5%A5%A4%A5%C8
+ * http://internet.kill.jp/d/200502.html#d14_t2
