@@ -67,7 +67,9 @@ https://developer.mozilla.org/en/Firefox_10_for_developers
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 
 * Video: スクリーンキャプチャと[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
-* Memory: [jemalloc on Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=414946)
+* Memory: [jemalloc on Mac 10.6](https://bugzilla.mozilla.org/show_bug.cgi?id=414946),
+  [正規表現遅延コンパイル](https://bugzilla.mozilla.org/show_bug.cgi?id=673188),
+  [nsTArray を nsAutoTArray に](https://bugzilla.mozilla.org/show_bug.cgi?id=681755)
 * Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025)
 * SilentUpdate: [Windows で OS の確認ダイアログを無くす](https://wiki.mozilla.org/Silent_Update_OS_Dialogs)？
 
@@ -75,12 +77,15 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0
 * WebDev: [mouseenter/leave イベント](https://bugzilla.mozilla.org/show_bug.cgi?id=432698)
 
 * Android: Reading モード？、Flash 対応？
-* [Native UI](https://wiki.mozilla.org/Fennec/NativeUI): 10から [birch](http://hg.mozilla.org/projects/birch) に切り替え？
+* Android Memory: [バックグラウンドタブの ThebesLayers 破棄](https://bugzilla.mozilla.org/show_bug.cgi?id=693930) - タブあたり12MB削減
+
+* [Native UI](https://wiki.mozilla.org/Fennec/NativeUI): 10から [birch](http://hg.mozilla.org/projects/birch) に切り替え？多分まだ無理
  * [Tinderbox ビルド](https://ftp.mozilla.org/pub/mozilla.org/mobile/tinderbox-builds/birch-android/)でテスト可能
 
 ## <a id="firefox9"/> Firefox 9 (2011/12/20)
 https://developer.mozilla.org/en/Firefox_9_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0  
+http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/
 
 * UI: [Mac テーマの Lion 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=679708)
 * Video: [単独再生時ウィンドウ中央に表示](https://bugzilla.mozilla.org/show_bug.cgi?id=472942)
