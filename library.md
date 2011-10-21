@@ -43,7 +43,7 @@
 ## WebFonts
 
 * 商用フォントサービス
- * [TypeKit](http://typekit.com/) - 欧米フォントの最有力サービス
+ * [TypeKit](http://typekit.com/) - 欧米フォントの最有力サービス - [2011/10 Adobe が買収](http://blog.typekit.com/2011/10/03/adobe-acquires-typekit/)
  * [Fonts.com Web Fonts](http://webfonts.fonts.com/) - タイプバンクやモトヤもあり
  * [デコもじ](http://decomoji.jp/) - 日本初のフォントサービス
  * [もじdeパ](http://mojidepa.com/) - 個人ユーザ向け
