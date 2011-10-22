@@ -50,7 +50,9 @@
 
 * Slient Update What's New: https://wiki.mozilla.org/Silent_Update_whatsnew
 
-## <a id="firefox13"/> Firefox 13.0 = ESR 2? (2012/06/05)
+## <a id="firefox15"/> Firefox 15.0 = ESR 2? (2012/08/28)
+## <a id="firefox14"/> Firefox 14.0 (2012/07/17)
+## <a id="firefox13"/> Firefox 13.0 (2012/06/05)
 https://developer.mozilla.org/en/Firefox_13_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0  
 
@@ -62,7 +64,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0
 https://developer.mozilla.org/en/Firefox_11_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0  
 
-## <a id="firefox10"/> Firefox 10.0 (2012/01/31)
+## <a id="firefox10"/> Firefox 10.0 = ESR 1? (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 
@@ -110,7 +112,7 @@ http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/
   [HTML5 Forms](http://lucasr.org/2011/09/20/html5-form-validation-in-firefox-mobile/) [Validation UI](https://bugzilla.mozilla.org/show_bug.cgi?id=605365)
 * Android Perf: 起動時の Java Native UI
 
-## <a id="firefox8"/> Firefox 8 = ESR 1? (2011/11/08)
+## <a id="firefox8"/> Firefox 8 (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
 http://blog.mozilla.com/futurereleases/2011/09/30/firefoxbeta8/  
 http://hacks.mozilla.org/2011/08/aurora8/  
