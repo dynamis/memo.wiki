@@ -91,11 +91,11 @@
 * [CubicVR.js](https://github.com/cjcliffe/CubicVR.js/) - CubicVR 3D エンジンの移植版
 * [PhiloGL](http://senchalabs.github.com/philogl/) - データの3次元可視化フレームワーク
 
-## WebGL for IE
-* [IEWebGL](http://iewebgl.com/) - IE 用プラグイン
-* [jebgl](http://code.google.com/p/jebgl/) - Java Applet
-* [webgl-compat](https://github.com/sinisterchipmunk/webgl-compat) - Canvas で描画
-* [cwebgl](http://code.google.com/p/cwebgl/) - Canvas で描画
+* IE 対応互換ライブラリ
+ * [IEWebGL](http://iewebgl.com/) - IE 用プラグイン
+ * [jebgl](http://code.google.com/p/jebgl/) - Java Applet
+ * [webgl-compat](https://github.com/sinisterchipmunk/webgl-compat) - Canvas で描画
+ * [cwebgl](http://code.google.com/p/cwebgl/) - Canvas で描画
 
 ## Web App Framework
 * [Cappuccino](http://objective-j.org/)
