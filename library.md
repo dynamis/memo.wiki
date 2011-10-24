@@ -97,6 +97,9 @@
  * [webgl-compat](https://github.com/sinisterchipmunk/webgl-compat) - Canvas で描画
  * [cwebgl](http://code.google.com/p/cwebgl/) - Canvas で描画
 
+## Library for Documents
+* Tangle http://worrydream.com/Tangle/ - reactive documents 作成ライブラリ
+
 ## Web App Framework
 * [Cappuccino](http://objective-j.org/)
 * [Sproutcore](http://www.sproutcore.com/)
