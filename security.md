@@ -37,6 +37,7 @@
 ## Do Not Track
 * [Do Not Track Field Guide](https://developer.mozilla.org/en/The_Do_Not_Track_Field_Guide/Introduction)
 * Firefox 5 でプライバシー設定の配下に移動、Android 版にも設定 UI 追加
+ * Firefox は Android 版初の DNT 対応ブラウザ
 * Firefox 9 で JavaScript API (navigator.doNotTrack) 追加
 
 ## DNSSEC
@@ -44,6 +45,10 @@
 
 ## デモ
 * A New Type of Phishing Attack http://www.azarask.in/blog/post/a-new-type-of-phishing-attack/
+
+## Firefox のプライバシーポリシー
+* Mozilla Firefox Privacy Policy http://www.mozilla.org/en-US/legal/privacy/firefox.html
+ * 参考日本語訳 http://mozilla.jp/legal/privacy/firefox/
 
 ## IEのプライバシーポリシー
 * Privacy Policy http://www.microsoft.com/japan/windows/internet-explorer/privacy.aspx
