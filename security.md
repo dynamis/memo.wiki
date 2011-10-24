@@ -89,3 +89,4 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
 * ShareMeNot https://addons.mozilla.org/ja/firefox/addon/sharemenot/ - Facebook の Like ボタンなどによるトラッキング対策
 * Privacy + https://addons.mozilla.org/ja/firefox/addon/privacy/ - Flash Cookie (Flash LSO) を簡単一括削除
 * BetterPrivacy https://addons.mozilla.org/ja/firefox/addon/betterprivacy/ - Flash Cookie (Flash LSO) を終了時に削除
+* Google Privacy https://addons.mozilla.org/ja/firefox/addon/google-privacy/ - Google 検索結果ページでのリンク URL 書き換えによるクリック追跡対策
