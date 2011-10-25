@@ -40,7 +40,7 @@
 * https://developer.mozilla.org/en/CSS/Privacy_and_the_%3avisited_selector
 * Demo http://www.whattheinternetknowsaboutyou.com/
 
-## 行動ターゲティング広告
+## 広告サービス関連の問題
 * 行動ターゲティング広告はどこまで許されるのか http://takagi-hiromitsu.jp/misc/it.nikkei.co.jp/20081016/
 * 楽天ad4U http://ja.wikipedia.org/wiki/%E6%A5%BD%E5%A4%A9ad4U
  * 隠しリンクでユーザの訪問サイトを勝手に分析 http://takagi-hiromitsu.jp/diary/20081211.html
