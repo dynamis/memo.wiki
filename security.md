@@ -95,7 +95,10 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
 
 
 ## プライバシー対策拡張機能
-* ShareMeNot https://addons.mozilla.org/ja/firefox/addon/sharemenot/ - Facebook の Like ボタンなどによるトラッキング対策
+* **ShareMeNot** https://addons.mozilla.org/ja/firefox/addon/sharemenot/ - Facebook の Like ボタンなどによるトラッキング対策
+* **Google Privacy** https://addons.mozilla.org/ja/firefox/addon/google-privacy/ - Google, Yahoo, Bing などの検索結果ページでのリンク URL 書き換えによるユーザ追跡対策
 * Privacy + https://addons.mozilla.org/ja/firefox/addon/privacy/ - Flash Cookie (Flash LSO) を簡単一括削除
 * BetterPrivacy https://addons.mozilla.org/ja/firefox/addon/betterprivacy/ - Flash Cookie (Flash LSO) を終了時に削除
-* Google Privacy https://addons.mozilla.org/ja/firefox/addon/google-privacy/ - Google, Yahoo, Bing などの検索結果ページでのリンク URL 書き換えによるユーザ追跡対策
+* TrackerBlock https://addons.mozilla.org/ja/firefox/addon/trackerblock/ - Cookie を選択ブロック、オプトアウト Cookie にも対応
+* Ghostery https://addons.mozilla.org/ja/firefox/addon/ghostery/ - サイトの利用しているトラッキングツールを表示、Flash/Silverlight Cookie 削除
+* Collusion https://secure.toolness.com/xpi/collusion.html - トラッキングのグラフ化(可視化) by Atul
