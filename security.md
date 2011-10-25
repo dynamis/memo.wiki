@@ -19,12 +19,6 @@
 * WebSockets - upgrade to ietf-07 https://bugzilla.mozilla.org/show_bug.cgi?id=640003
 * WebSocket: Implement new WebSocket protocol http://code.google.com/p/chromium/issues/detail?id=64470
 
-## CSS :visited
-* CSS の :visited に行われるプライバシー対策 https://dev.mozilla.jp/hacksmozillaorg/privacy-related-changes-coming-to-css-vistited/
-* https://bugzilla.mozilla.org/show_bug.cgi?id=147777
-* https://developer.mozilla.org/en/CSS/Privacy_and_the_%3avisited_selector
-* Demo http://www.whattheinternetknowsaboutyou.com/
-
 ## BrowserID
 * http://identity.mozilla.com/
 * BrowserIDの紹介：より良いサインインの手段 https://dev.mozilla.jp/2011/07/introducing-browserid-a-better-way-to-sign-in/
@@ -39,6 +33,19 @@
 * Firefox 5 でプライバシー設定の配下に移動、Android 版にも設定 UI 追加
  * Firefox は Android 版初の DNT 対応ブラウザ
 * Firefox 9 で JavaScript API (navigator.doNotTrack) 追加
+
+## CSS :visited
+* CSS の :visited に行われるプライバシー対策 https://dev.mozilla.jp/hacksmozillaorg/privacy-related-changes-coming-to-css-vistited/
+* https://bugzilla.mozilla.org/show_bug.cgi?id=147777
+* https://developer.mozilla.org/en/CSS/Privacy_and_the_%3avisited_selector
+* Demo http://www.whattheinternetknowsaboutyou.com/
+
+## 行動ターゲティング広告
+* 行動ターゲティング広告はどこまで許されるのか http://takagi-hiromitsu.jp/misc/it.nikkei.co.jp/20081016/
+* 楽天ad4U http://ja.wikipedia.org/wiki/%E6%A5%BD%E5%A4%A9ad4U
+ * 隠しリンクでユーザの訪問サイトを勝手に分析 http://takagi-hiromitsu.jp/diary/20081211.html
+ * Opt Out Cookie も当初は有効期限一ヶ月しかない。修正後も1年だけ。 http://d.hatena.ne.jp/xenoma/20081213/livedoor_ad4U
+* 楽天ぴたっとアド、サービス終了後すぐにドメイン放棄して勝手なスクリプト入れられる http://pitatto.rakuten.co.jp/
 
 ## DNSSEC
 * https://wiki.mozilla.org/Security/DNSSEC-TLS-details
