@@ -1,4 +1,7 @@
-Safari 5.1:
+## Safari on iOS5
+http://www.mobilexweb.com/blog/ios-5-iphone-and-ipad-html5
+
+## Safari 5.1:
 
 このアップデートには、以下の新機能が含まれています：
 
