@@ -60,7 +60,8 @@
 
 ホワイトリストに入っていないものはイントラネットでも何でもユーザのアクセス URL がユーザを一意に判別する情報その他と一緒に収集される。これを許さなければ SmartScreen フィルタが使えない ＝ 最低限のセキュリティが確保できない ＝ セキュリティかプライバシーかの択一を迫るブラウザ。
 
-## Chrome のプライバシーポリシー
+## Google & Chrome のプライバシーポリシー
+* http://www.google.com/intl/ja/privacy/privacy-policy.html
 * http://www.google.com/chrome/intl/ja/privacy.html
 
 ## Amazon Silk
