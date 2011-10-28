@@ -78,6 +78,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0
 * CSS: [3D Transform](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
 * WebDev: [mouseenter/leave イベント](https://bugzilla.mozilla.org/show_bug.cgi?id=432698)
 * WebGL: [アンチエイリアシング](https://bugzilla.mozilla.org/show_bug.cgi?id=615976)
+* Network: [Windows 再び network.http.max-connections=256?](https://bugzilla.mozilla.org/show_bug.cgi?id=692260)
 
 * Android: Reading モード？、Flash 対応？
 * Android Memory: [バックグラウンドタブの ThebesLayers 破棄](https://bugzilla.mozilla.org/show_bug.cgi?id=693930) - タブあたり12MB削減
@@ -137,6 +138,7 @@ https://developer.mozilla.org/en/Firefox/Updating_add-ons_for_Firefox_8
 * HTML5: **\<menu>要素**による[コンテキストメニュー](https://bugzilla.mozilla.org/show_bug.cgi?id=617528), [innerHTML より遙かに高速](http://jsperf.com/insertadjacenthtml)な [insertAdjacentHTML](https://developer.mozilla.org/en/DOM/Element.insertAdjacentHTML) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=613662)
 * Security: [HTMLImageElement](https://developer.mozilla.org/en/DOM/HTMLImageElement) で HTML5 の [crossdomain 属性サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=664299)
 * DevTools: [console.dir() サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=659907)
+* Network: [Windows だけ network.http.max-connections=48](https://bugzilla.mozilla.org/show_bug.cgi?id=696989)
 * other: [jsdbg2](https://bugzilla.mozilla.org/show_bug.cgi?id=672829)
 
 * Android: [**マスターパスワード**](https://bugzilla.mozilla.org/show_bug.cgi?id=592772),
