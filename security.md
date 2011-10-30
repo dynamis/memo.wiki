@@ -87,6 +87,9 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
  * http://www.itmedia.co.jp/news/articles/1105/18/news020.html
 * docomo メディアプレイヤーが単一固有識別子 IMEI を HTTP ヘッダに付加して送信する
  * http://www.narazaki.info/2011/10/androidimei.html
+* Dolphin ブラウザの Webzine 機能がユーザのアクセス URL をサーバに送信していた問題
+ * Webzine が URL を送信はしていたが保存はしていないと弁明の上で機能停止 http://blog.dolphin-browser.com/2011/10/27/webzine-does-not-store-user-data/
+ * Dolphin ブラウザ for Softbank http://mb.softbank.jp/mb/smartphone/service/dolphin_browser/
 
 ## iOS 関連
 * SIM カード固有の ICC-ID を使っていたため iPad ユーザのメールアドレス流出 http://www.itmedia.co.jp/enterprise/articles/1006/11/news034.html
