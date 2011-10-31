@@ -90,6 +90,8 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
 * Dolphin ブラウザの Webzine 機能がユーザのアクセス URL をサーバに送信していた問題
  * Webzine が URL を送信はしていたが保存はしていないと弁明の上で機能停止 http://blog.dolphin-browser.com/2011/10/27/webzine-does-not-store-user-data/
  * Dolphin ブラウザ for Softbank http://mb.softbank.jp/mb/smartphone/service/dolphin_browser/
+* アプリ起動時間や回数などを記録送信する AppLog http://digital.asahi.com/articles/NGY201110040051.html
+ * app.tv のサービス停止と、取得していた情報について http://milog.co.jp/news/2011/10/apptv-1.html
 
 ## iOS 関連
 * SIM カード固有の ICC-ID を使っていたため iPad ユーザのメールアドレス流出 http://www.itmedia.co.jp/enterprise/articles/1006/11/news034.html
