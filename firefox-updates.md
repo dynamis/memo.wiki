@@ -13,13 +13,17 @@
    [Panel Base Download Manager](https://wiki.mozilla.org/User:P.A./Panel-based_Download_Manager),   
 * Mobile https://wiki.mozilla.org/Features/Mobile
  * [Flash](https://wiki.mozilla.org/Fennec/Features/Plugins),
-   [Native UI](http://mozillalinks.org/2011/10/firefox-to-go-with-native-ui-on-android/),
    [Tablet UI](https://wiki.mozilla.org/Fennec/Features/TabletUI),
    [Readability](https://wiki.mozilla.org/Fennec/Features/readability),
    [App Tab, App Cache](https://wiki.mozilla.org/Fennec/Features/appcache),
    [Multi touch](https://wiki.mozilla.org/Fennec/Features/multitouch),
    [perf](https://wiki.mozilla.org/Fennec/Features/perf),
    [memory](https://wiki.mozilla.org/Fennec/Features/mem)   
+* Native UI https://wiki.mozilla.org/Fennec/NativeUI 
+ * [birch](http://hg.mozilla.org/projects/birch)
+ * [Tinderbox ビルド](https://ftp.mozilla.org/pub/mozilla.org/mobile/tinderbox-builds/birch-android/)
+ * [birch Nightly ビルド](http://ftp.mozilla.org/pub/mozilla.org/mobile/nightly/latest-birch-android/)
+
 * Firefox Widget https://wiki.mozilla.org/Features/Mobile/Android_Firefox_Widget
 * Platform https://wiki.mozilla.org/Features/Platform
  * [Mac Installer](https://wiki.mozilla.org/Improved_Mac_installer),
@@ -82,11 +86,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0
 * Network: [SPDY プロトコル対応(デフォルトオフ)](https://bugzilla.mozilla.org/show_bug.cgi?id=528288)？,
  [Windows 再び network.http.max-connections=256?](https://bugzilla.mozilla.org/show_bug.cgi?id=692260)
 
-* Android: Reading モード？、Flash 対応？
+* Android: Reading モード？
 * Android Memory: [バックグラウンドタブの ThebesLayers 破棄](https://bugzilla.mozilla.org/show_bug.cgi?id=693930) - タブあたり12MB削減
-
-* [Native UI](https://wiki.mozilla.org/Fennec/NativeUI): 10から [birch](http://hg.mozilla.org/projects/birch) に切り替え？多分まだ無理
- * [Tinderbox ビルド](https://ftp.mozilla.org/pub/mozilla.org/mobile/tinderbox-builds/birch-android/)でテスト可能
 
 ## <a id="firefox9"/> Firefox 9 (2011/12/20)
 https://developer.mozilla.org/en/Firefox_9_for_developers  
