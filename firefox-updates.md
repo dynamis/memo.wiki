@@ -79,7 +79,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0
 * CSS: [3D Transform](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
 * WebDev: [mouseenter/leave イベント](https://bugzilla.mozilla.org/show_bug.cgi?id=432698)
 * WebGL: [アンチエイリアシング](https://bugzilla.mozilla.org/show_bug.cgi?id=615976)
-* Network: [Windows 再び network.http.max-connections=256?](https://bugzilla.mozilla.org/show_bug.cgi?id=692260)
+* Network: [SPDY プロトコル対応(デフォルトオフ)](https://bugzilla.mozilla.org/show_bug.cgi?id=528288)？,
+ [Windows 再び network.http.max-connections=256?](https://bugzilla.mozilla.org/show_bug.cgi?id=692260)
 
 * Android: Reading モード？、Flash 対応？
 * Android Memory: [バックグラウンドタブの ThebesLayers 破棄](https://bugzilla.mozilla.org/show_bug.cgi?id=693930) - タブあたり12MB削減
