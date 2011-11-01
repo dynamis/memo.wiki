@@ -100,6 +100,10 @@
 ## Library for Documents
 * Tangle http://worrydream.com/Tangle/ - reactive documents 作成ライブラリ
 
+## Offline Applications
+* App Cache http://appcachefacts.info/
+ * [manifestR](http://westciv.com/tools/manifestR/) - manifest ファイル生成ブックマークレット
+
 ## Web App Framework
 * [Cappuccino](http://objective-j.org/)
 * [Sproutcore](http://www.sproutcore.com/)
