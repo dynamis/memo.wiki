@@ -104,6 +104,9 @@
 * App Cache http://appcachefacts.info/
  * [manifestR](http://westciv.com/tools/manifestR/) - manifest ファイル生成ブックマークレット
 
+## Template
+* [HTML5 Boilerplate](http://html5boilerplate.com/) - HTML5 サイトの定型文
+
 ## Web App Framework
 * [Cappuccino](http://objective-j.org/)
 * [Sproutcore](http://www.sproutcore.com/)
@@ -149,3 +152,7 @@
 
 ## Converter
 * [Google Swiffy](http://www.google.com/doubleclick/studio/swiffy/)
+
+## Links
+* 後方互換ライブラリリスト https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-Browser-Polyfills
+* JS ゲームエンジンリスト https://gist.github.com/768272
