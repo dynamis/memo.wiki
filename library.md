@@ -19,6 +19,7 @@
 * [GWT (Java)](http://code.google.com/intl/ja/webtoolkit/)
 * [JSIL (.net)](http://jsil.org/)
 * [pyjamas (Python)](http://pyjs.org/)
+* [dart](http://www.dartlang.org/)
 
 ## CSS
 * [CSS3 Patterns](http://leaverou.me/css3patterns/)
