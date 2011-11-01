@@ -8,6 +8,22 @@ New: Type Inference
 ## Firefox 7:
 New: Azure for Canvas
 
+## Firefox 7:
+New: Azure for Canvas
+
+Kraken 1.1: 7388.7ms http://bit.ly/u1W8Qc  
+Sunspider 0.9.1: 342.3ms http://bit.ly/rIjiYO  
+Sunspider 0.9.1 x50: 297.8ms http://bit.ly/u5iAdU  
+V8 Bench v6:  
+FishBowl:   
+SpeedReading:  
+WebVizBench:  
+Paintball:   
+Peacekeeper:  
+GUIMark2 -  
+GUIMark2 -  
+Asteroids:  
+JS Linux: http://bellard.org/jslinux/  
 
 ## Firefox 6:
 Kraken 1.1: http://krakenbenchmark.mozilla.org/  
@@ -62,3 +78,10 @@ FishIETank: 17~20fps@250, 8~10fps@500, 3fps@1000
 FishBowl: 11fps@10, 9fps@25, 8fps@50, 5fps@100, 3fps@250, 1fps@500  
 SpeedReading: 2132 seconds  
 WebVizBench: 2760 - 1.2fps  
+
+## Firefox 3.6
+## Firefox 3.5
+## Firefox 3
+## Firefox 2
+## Firefox 1.5
+## Firefox 1
