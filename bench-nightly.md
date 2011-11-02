@@ -6,7 +6,7 @@ SunSpider 0.9.1 x50: 252.6ms http://bit.ly/uAC6G6
 V8 Bench v6: 4246  
 Paintball: 11.50sec  
 WebVizBench: 4940 - 18.38fps  
-Peacekeeper:  
+Peacekeeper (newbeta): 1333 http://bit.ly/usolG3  
 JS Linux: 9.742sec  
 
 ## Nightly 9.0a1 (2011-09-01) with Type Inference
