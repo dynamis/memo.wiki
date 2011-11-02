@@ -29,7 +29,8 @@ SpeedReading: 13 seconds
 WebVizBench: 4810 / 20.84fps  
 Snata's Workshop:   
 Firefiles: 1133~1367 - 24~41fps  
-Peacekeeper: cannot run  
+Peacekeeper (newbeta): 1161 http://bit.ly/syTb0l  
+Peacekeeper (old): cannot run  
 GUIMark2 - Vector Charting: 15.27fps  
 GUIMark2 - Bitmap Gaming: 59.16fps (~=max60)  
 GUIMark2 - Text Colum: 36.16fps  
