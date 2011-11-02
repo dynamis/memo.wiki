@@ -7,6 +7,20 @@ New: Without Tracemonkey
 New: Type Inference
 
 ## Firefox 8:
+Kraken 1.1:    
+Sunspider 0.9.1:   
+Sunspider 0.9.1 x50:   
+V8 Bench v6:   
+FishBowl:   
+SpeedReading:   
+WebVizBench:   
+Paintball:   
+Peacekeeper (newbeta):    
+Peacekeeper (old):   
+GUIMark2 - Vector Charting:   
+GUIMark2 - Text Colum:   
+Asteroids:   
+JS Linux:   
 
 ## Firefox 7:
 New: Azure for Canvas  
@@ -23,7 +37,7 @@ Peacekeeper (newbeta): 1200 http://bit.ly/s7KNB9
 Peacekeeper (old): 4235 (3434, 3864, 13194, 5208, 3659, 5389) http://bit.ly/s5Fq13  
 GUIMark2 - Vector Charting: 15.84fps  
 GUIMark2 - Text Colum: 31.02fps  
-Asteroids: 1155 - 25fps  
+**Asteroids: 1155 - 25fps**  
 JS Linux: 3.904s  
 
 ## Firefox 6:
