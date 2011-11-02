@@ -1,20 +1,20 @@
 [ブラウザベンチマーク](wiki/bench) > Firefox, [Aurora](wiki/bench-aurora), [Nightly](wiki/bench-nightly) 
 
+## Firefox 10:
+New: Without Tracemonkey
+
 ## Firefox 9:
 New: Type Inference
 
 ## Firefox 8:
 
 ## Firefox 7:
-New: Azure for Canvas
-
-## Firefox 7:
-New: Azure for Canvas
+New: Azure for Canvas  
 
 Kraken 1.1: 7388.7ms http://bit.ly/u1W8Qc  
 Sunspider 0.9.1: 342.3ms http://bit.ly/rIjiYO  
 Sunspider 0.9.1 x50: 297.8ms http://bit.ly/u5iAdU  
-V8 Bench v6:  
+V8 Bench v6: 3105  
 FishBowl:   
 SpeedReading:  
 WebVizBench:  
@@ -23,7 +23,7 @@ Peacekeeper:
 GUIMark2 -  
 GUIMark2 -  
 Asteroids:  
-JS Linux: http://bellard.org/jslinux/  
+JS Linux: 3.904s  
 
 ## Firefox 6:
 Kraken 1.1: http://krakenbenchmark.mozilla.org/  
