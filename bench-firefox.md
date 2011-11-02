@@ -15,14 +15,15 @@ Kraken 1.1: 7388.7ms http://bit.ly/u1W8Qc
 Sunspider 0.9.1: 342.3ms http://bit.ly/rIjiYO  
 Sunspider 0.9.1 x50: 297.8ms http://bit.ly/u5iAdU  
 V8 Bench v6: 3105  
-FishBowl:   
-SpeedReading:  
-WebVizBench:  
-Paintball:   
-Peacekeeper:  
-GUIMark2 -  
-GUIMark2 -  
-Asteroids:  
+**FishBowl: 60fps@250, 34fps@500, 15fps@1000, 7fps@2000**  
+**SpeedReading: 7sec**  
+**WebVizBench: 5110 -19.8fps**  
+**Paintball: 11.63sec**  
+Peacekeeper (newbeta): 1200 http://bit.ly/s7KNB9  
+Peacekeeper (old): 4235 (3434, 3864, 13194, 5208, 3659, 5389) http://bit.ly/s5Fq13  
+GUIMark2 - Vector Charting: 15.84fps  
+GUIMark2 - Text Colum: 31.02fps  
+Asteroids: 1155 - 25fps  
 JS Linux: 3.904s  
 
 ## Firefox 6:
