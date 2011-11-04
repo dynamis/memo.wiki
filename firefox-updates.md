@@ -74,7 +74,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 * Memory: [JSObject の使用メモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=687788)？,
   [JSFunction のメモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697537)？,
 
-* JS Engine: [TraceMonkey よ永遠に](https://bugzilla.mozilla.org/show_bug.cgi?id=698201)
+* JS Engine: [TraceMonkey よ永遠に](https://bugzilla.mozilla.org/show_bug.cgi?id=698201) - JS エンジンのバイナリサイズが 0.5MB 小さくなった...
 
 ## <a id="firefox10"/> Firefox 10.0 = ESR 1? (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
