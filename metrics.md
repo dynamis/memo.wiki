@@ -7,6 +7,7 @@
  * Browser Version Market Share http://marketshare.hitslink.com/browser-market-share.aspx?spider=1&qprid=2
  * Top Browser Share Trend http://marketshare.hitslink.com/browser-market-share.aspx?spider=1&qprid=3
  * Firefox Market Share Worldview http://marketshare.hitslink.com/report.aspx?qprid=12&qpcustom=*2
+ * 2011/10 に IE のシェアが 50% を切る (Firefox 21.20%, Chrome 16.59%) http://thenextweb.com/microsoft/2011/11/03/for-the-first-time-microsofts-internet-explorer-falls-below-50-in-browser-market-share/
 
 * Browsers & Flash Adaption Rate http://www.netmagazine.com/node/1465
 
