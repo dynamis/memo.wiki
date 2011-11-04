@@ -72,7 +72,9 @@ https://developer.mozilla.org/en/Firefox_11_for_developers
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0  
 
 * Memory: [JSObject の使用メモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=687788)？,
- [JSFunction のメモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697537)？
+  [JSFunction のメモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697537)？,
+
+* JS Engine: [TraceMonkey よ永遠に](https://bugzilla.mozilla.org/show_bug.cgi?id=698201)
 
 ## <a id="firefox10"/> Firefox 10.0 = ESR 1? (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
@@ -82,7 +84,9 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0
 * Video: スクリーンキャプチャと[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
 * Memory: [jemalloc on Mac 10.6](https://bugzilla.mozilla.org/show_bug.cgi?id=414946),
   [正規表現遅延コンパイル](https://bugzilla.mozilla.org/show_bug.cgi?id=673188),
-  [nsTArray](https://developer.mozilla.org/en/XPCOM_array_guide#nsTArray.3CT.3E) を [nsAutoTArray にして malloc 削減](https://bugzilla.mozilla.org/show_bug.cgi?id=681755)
+  [nsTArray](https://developer.mozilla.org/en/XPCOM_array_guide#nsTArray.3CT.3E) を [nsAutoTArray にして malloc 削減](https://bugzilla.mozilla.org/show_bug.cgi?id=681755),
+  JS Shape 用メモリを [プロパティの少ないテーブルは作らない](https://bugzilla.mozilla.org/show_bug.cgi?id=697646)、[KidHashの削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697931)などによって 30~50% 削減,
+  Tracing を [Chrome でも無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=693815)、[ビルドもしない](https://bugzilla.mozilla.org/show_bug.cgi?id=697666)
 * Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025)
 * Startup: [終了時にアップデート](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)
 * SilentUpdate: [Windows で OS の確認ダイアログを無くす](https://wiki.mozilla.org/Silent_Update_OS_Dialogs)？
@@ -106,21 +110,21 @@ http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/
 * other: [タブをブックマークバーにドロップしてもブックマークしない](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/322ee2ffce987fe0) - タブの分離をやりやすくするため意図的変更。-> タブアニメーションと一緒にバックアウト
 * [Twitter検索プラグイン](https://bugzilla.mozilla.org/show_bug.cgi?id=671307)
 
-* Perf: Type Inference, [chunked XHR](https://bugzilla.mozilla.org/show_bug.cgi?id=687087),
+* Perf: **Type Inference** (同時に Tracing は Content で無効に), [chunked XHR](https://bugzilla.mozilla.org/show_bug.cgi?id=687087),
   [画像表示時のみデコード](https://bugzilla.mozilla.org/show_bug.cgi?id=573583)
 * Memory: [NSPR でのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=676457)
-* DevTools: Eclipse Orion の統合、[Style Inspector](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596)
+* DevTools: **Eclipse Orion の統合**、[**Style Inspector**](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596)
 * Multimedia: [Media Fragment URI](https://bugzilla.mozilla.org/show_bug.cgi?id=648595)
 
-* CSS: [font-stretch for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512)
-* WebDev: navigator.doNotTrack プロパティ,
+* CSS: [**font-stretch** for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512)
+* WebDev: **navigator.doNotTrack プロパティ**,
   [document.caretPositionFromPoint](https://bugzilla.mozilla.org/show_bug.cgi?id=654352),
   [Node.contains()](https://bugzilla.mozilla.org/show_bug.cgi?id=683852), [Node.parentElement](https://bugzilla.mozilla.org/show_bug.cgi?id=685798),
   [PNG フォーマット ICO](https://bugzilla.mozilla.org/show_bug.cgi?id=600556)
 
-* Android Tablet 用テーマ
-* Android: アプリとしてインストール(サイトアイコンから、位置情報、オフラインデータ、デスクトップ通知の許可も)
-* Android WebDev: [Camera Capture](http://jsbin.com/iwerow/27/),
+* Android **Tablet 用テーマ**
+* Android: **アプリとしてインストール** (サイトアイコンから、位置情報、オフラインデータ、デスクトップ通知の許可も)
+* Android WebDev: [**Camera Capture**](http://jsbin.com/iwerow/27/),
   [HTML5 Forms](http://lucasr.org/2011/09/20/html5-form-validation-in-firefox-mobile/) [Validation UI](https://bugzilla.mozilla.org/show_bug.cgi?id=605365)
 * Android Perf: 起動時の Java Native UI
 
