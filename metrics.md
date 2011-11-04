@@ -1,5 +1,6 @@
 ## Browser Share
 * StatCounter http://gs.statcounter.com/
+ * 2010/09 に IE のシェアが 50% を切る (Firefox は 31.5%) http://gs.statcounter.com/press/microsoft-internet-explorer-browser-falls-below-50-perc-of-worldwide-market-for-first-time
     
 * Net Applications http://marketshare.hitslink.com/
  * Browser Market Share http://marketshare.hitslink.com/browser-market-share.aspx?spider=1&qprid=0
