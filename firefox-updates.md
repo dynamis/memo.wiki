@@ -4,6 +4,7 @@
 * Inbox https://wiki.mozilla.org/Features/Inbox
 * Desktop https://wiki.mozilla.org/Features/Desktop
  * [Silent Update](https://wiki.mozilla.org/Silent_Update),
+   [Slient Update What's New](https://wiki.mozilla.org/Silent_Update_whatsnew),
    [Chrome Migration](https://wiki.mozilla.org/Firefox/Features/Chrome_migration),
    [Verified Email Client](https://wiki.mozilla.org/Identity/Features/Firefox-native_Verified_Email_Client),
    [New Tab Page](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page),
@@ -55,7 +56,7 @@
  * 初期提案: 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョンの間サポート
  * バージョンアップ前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 4*6=24 週間
 
-* Slient Update What's New: https://wiki.mozilla.org/Silent_Update_whatsnew
+* JS Engline [IonMonkey](https://bugzilla.mozilla.org/show_bug.cgi?id=650180)
 
 ## <a id="firefox15"/> Firefox 15.0 = ESR 2? (2012/08/28)
 ## <a id="firefox14"/> Firefox 14.0 (2012/07/17)
