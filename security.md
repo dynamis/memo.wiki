@@ -52,8 +52,8 @@
 
 ## 証明書と認証局
 * DigiNotar 社の認証局が不正侵入・不正利用されたが報告が適切に速やかにされなかったことから認証局証明書を削除 http://blog.mozilla.com/security/2011/08/29/fraudulent-google-com-certificate/ http://mozilla.jp/blog/category/security/
-** その後 DigiNotar は破産申請 http://www.vasco.com/company/press_room/news_archive/2011/news_vasco_announces_bankruptcy_filing_by_diginotar_bv.aspx
-** 親会社の損害額は $3.3 million to $4.8 million http://www.vasco.com/company/press_room/news_archive/2011/news_vasco_reports_range_of_estimated_losses_related_to_diginotar_bankruptcy_and_related_events.aspx
+ * その後 DigiNotar は破産申請 http://www.vasco.com/company/press_room/news_archive/2011/news_vasco_announces_bankruptcy_filing_by_diginotar_bv.aspx
+ * 親会社の損害額は $3.3 million to $4.8 million http://www.vasco.com/company/press_room/news_archive/2011/news_vasco_reports_range_of_estimated_losses_related_to_diginotar_bankruptcy_and_related_events.aspx
 
 * DigiCert Sdn. Bhd. 社の中間認証局の信頼取り消し http://mozilla.jp/blog/entry/7445/
 
