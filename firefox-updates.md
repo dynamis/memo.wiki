@@ -33,23 +33,26 @@
  * [Addon Sync](https://wiki.mozilla.org/Services/Sync/Addon_Sync)
  * [Sync UI Refresh](http://people.mozilla.com/~faaborg/files/projects/sync/usabilityProblems/#)
  * [他のマシンのタブを](https://bugzilla.mozilla.org/show_bug.cgi?id=652040) [Panorama に](https://bugzilla.mozilla.org/show_bug.cgi?id=589336)
+ * [Send Tab to Device](https://addons.mozilla.org/en-US/firefox/addon/send-tab-to-device/) - 他のマシンにタブを開く
  * [Firefox ボタンに Sync アカウント名を表示](https://bugzilla.mozilla.org/show_bug.cgi?id=592914)
 * Jetpack https://wiki.mozilla.org/Features/Jetpack
 * Firefox Home https://wiki.mozilla.org/Features/Firefox_Home
 * Devtools http://mozilla.github.com/devtools/status/
 
-* WebDev: [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
+* WebDev:
+ * [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
 
 * [Video](http://msujaws.wordpress.com/2011/10/07/enhancements-for-html5-videos-in-firefox/): ビデオコントロールにフルスクリーンボタン、自動再生でないビデオ中央に再生ボタン
-* Memory: 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189)
-* Memory: [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
-* [独自配布アドオンも含めてデフォルト互換に](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible) - バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
+* Memory: 
+ * 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189)
+ * [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
+ * [32bit で収まる要素だけの配列は 32bit 配列に](https://bugzilla.mozilla.org/show_bug.cgi?id=689745)
+* Addons: 
+ * [独自配布アドオンも含めてデフォルト互換に](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible) - バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
 
-* [Send Tab to Device](https://addons.mozilla.org/en-US/firefox/addon/send-tab-to-device/) - 他のマシンにタブを開く
-
 * [Extended Support Release](https://wiki.mozilla.org/Enterprise/Firefox/ExtendedSupport:Proposal)
- * 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョンの間サポート
+ * 初期提案: 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョンの間サポート
  * バージョンアップ前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 4*6=24 週間
 
 * Slient Update What's New: https://wiki.mozilla.org/Silent_Update_whatsnew
@@ -68,10 +71,14 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0
 https://developer.mozilla.org/en/Firefox_11_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0  
 
+* Memory: [JSObject の使用メモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=687788)？,
+ [JSFunction のメモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697537)？
+
 ## <a id="firefox10"/> Firefox 10.0 = ESR 1? (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 
+* UI: 進むボタンが[オフの時は非表示に](http://mozillalinks.org/2011/11/forward-button-to-become-optional-in-firefox/)
 * Video: スクリーンキャプチャと[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
 * Memory: [jemalloc on Mac 10.6](https://bugzilla.mozilla.org/show_bug.cgi?id=414946),
   [正規表現遅延コンパイル](https://bugzilla.mozilla.org/show_bug.cgi?id=673188),
