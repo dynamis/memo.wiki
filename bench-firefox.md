@@ -1,31 +1,32 @@
 [ブラウザベンチマーク](wiki/bench) > Firefox, [Aurora](wiki/bench-aurora), [Nightly](wiki/bench-nightly) 
 
 ## Firefox Next:
-Kraken 1.1:  
-Sunspider 0.9.1 x50:  
-V8 Bench v6:  
-FishBowl:   
-SpeedReading:  
-WebVizBench:  
-Paintball:  
-Peacekeeper (newbeta):  
-Peacekeeper (old):  
-GUIMark2 - Vector Charting:  
-GUIMark2 - Text Colum:  
-Asteroids:  
-JS Linux:  
+Kraken 1.1:   
+Sunspider 0.9.1 x50:   
+V8 Bench v6:   
+FishBowl:    
+SpeedReading:   
+WebVizBench:   
+Paintball:   
+Peacekeeper (newbeta):   
+Peacekeeper (old):   
+GUIMark2 - Vector Charting:   
+GUIMark2 - Text Colum:   
+Asteroids:   
+JS Linux:   
 
 ## Firefox 10:
 New: Without Tracemonkey
 
-## Firefox 9:
+## Firefox 9 (aurora 2011/11/06):
 New: Type Inference
 
-Kraken 1.1:  
-Sunspider 0.9.1 x50:  
-V8 Bench v6:  
+**Kraken 1.1: 5049.5ms http://bit.ly/snEcEf**  
+SunSpider 0.9.1: 336.9ms http://bit.ly/tIpyCX  
+**SunSpider 0.9.1 x50: 253.6ms http://bit.ly/ts0hPx**  
+**V8 Bench v6: 4234**  
 FishBowl:   
-SpeedReading:  
+SpeedReading: 7sec  
 WebVizBench:  
 Paintball:  
 Peacekeeper (newbeta):  
@@ -46,8 +47,8 @@ WebVizBench: 5110 19.29fps
 Paintball: 11.52sec  
 Peacekeeper (newbeta):  
 Peacekeeper (old):  
-GUIMark2 - Vector Charting:  
-GUIMark2 - Text Colum:  
+GUIMark2 - Vector Charting: 15.02fps  
+GUIMark2 - Text Colum: 27.17fps  
 Asteroids: 1136 - 24fps  
 JS Linux: 3.704sec  
 
@@ -59,7 +60,7 @@ Sunspider 0.9.1: 342.3ms http://bit.ly/rIjiYO
 Sunspider 0.9.1 x50: 297.8ms http://bit.ly/u5iAdU  
 V8 Bench v6: 3105  
 **FishBowl: 60fps@250, 34fps@500, 15fps@1000, 7fps@2000**  
-**SpeedReading: 7sec**  
+**SpeedReading: 8sec**  
 **WebVizBench: 5110 -19.8fps**  
 **Paintball: 11.63sec**  
 Peacekeeper (newbeta): 1200 http://bit.ly/s7KNB9  
