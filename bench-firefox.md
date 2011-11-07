@@ -27,14 +27,14 @@ SunSpider 0.9.1: 336.9ms http://bit.ly/tIpyCX
 **V8 Bench v6: 4234**  
 FishBowl:   
 SpeedReading: 7sec  
-WebVizBench:  
-Paintball:  
-Peacekeeper (newbeta):  
+WebVizBench: 4800 - 17.08fps 
+Paintball: 11.74sec   
+Peacekeeper (newbeta): 1126 http://bit.ly/vbKB9K   
 Peacekeeper (old):  
 GUIMark2 - Vector Charting:  
 GUIMark2 - Text Colum:  
-Asteroids:  
-JS Linux:  
+Asteroids: 1118- 24fps   
+JS Linux: 10.282  
 
 ## Firefox 8:
 Kraken 1.1: 7359.7ms http://bit.ly/uKvMXj  
