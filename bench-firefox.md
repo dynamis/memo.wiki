@@ -95,6 +95,22 @@ SpeedReading: 2132 seconds
 WebVizBench: 2760 - 1.2fps  
 
 ## Firefox 3.6
+Kraken 1.1: 22988ms http://bit.ly/sj9v0C  
+Sunspider 0.9.1: 1136.7ms http://bit.ly/ugOaSN  
+Sunspider 0.9.1 x50: 1046ms http://bit.ly/tDoQft  
+V8 Bench v6: 422  
+FishBowl: cannot run  
+FishIETank: 20~25fps@50, 10~11fps@100, 3fps@250
+SpeedReading:   
+WebVizBench: 2730 - 0.81fps  
+Paintball: cannot run  
+Peacekeeper (newbeta): 610 http://bit.ly/uPiHan  
+Peacekeeper (old): 2348 http://bit.ly/vuxksz  
+GUIMark2 - Vector Charting: 15.29fps  
+GUIMark2 - Text Colum: 24.37fps  
+Asteroids: 567 - 12fps  
+JS Linux: cannot run  
+
 ## Firefox 3.5
 ## Firefox 3
 ## Firefox 2
