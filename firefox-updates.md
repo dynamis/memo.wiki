@@ -110,7 +110,6 @@ http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/
 * UI: [Mac テーマの Lion 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=679708)
 * Video: [単独再生時ウィンドウ中央に表示](https://bugzilla.mozilla.org/show_bug.cgi?id=472942)
 * other: [タブをブックマークバーにドロップしてもブックマークしない](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/322ee2ffce987fe0) - タブの分離をやりやすくするため意図的変更。-> タブアニメーションと一緒にバックアウト
-* [Twitter検索プラグイン](https://bugzilla.mozilla.org/show_bug.cgi?id=671307)
 
 * Perf: **Type Inference** (同時に Tracing は Content で無効に), [chunked XHR](https://bugzilla.mozilla.org/show_bug.cgi?id=687087),
   [画像表示時のみデコード](https://bugzilla.mozilla.org/show_bug.cgi?id=573583)
@@ -142,10 +141,12 @@ https://developer.mozilla.org/en/Firefox/Updating_add-ons_for_Firefox_8
 * Add-on Manager: [**無断インストールアドオンの管理**](http://blog.mozilla.com/addons/2011/08/11/strengthening-user-control-of-add-ons/) -
   [デフォルト無効、ユーザがインストール確認](https://bugzilla.mozilla.org/show_bug.cgi?id=476430),
   [更新時に継続利用確認](https://bugzilla.mozilla.org/show_bug.cgi?id=596343),
+* [**Twitter検索プラグイン**](https://bugzilla.mozilla.org/show_bug.cgi?id=671307)
 * UI: デフォルトサイトアイコンがファイルアイコンから点線の四角に,
   Firefox ボタン色が[チャンネル別に](https://lh5.googleusercontent.com/-sfdSrOuKZ0C3BOSVZkQlbe8O8VuEWHradnCpWTbhRQqoDkhbf8hIXaeLKschp-3lHmgS84Lf8e4fd70JXzyLFrIM6t0yaroxcWPerYXeIhF1oGC3Qw)
 * Tab: タブの移動、並び替え、分離時のアニメーションを改善, [blank icon](https://bugzilla.mozilla.org/show_bug.cgi?id=648668) -> バックアウト。
 * Video: クリックで一時停止＆再生
+
 * Startup: [**復元したタブを選択するまで読み込まない設定**](https://bugzilla.mozilla.org/show_bug.cgi?id=648683)
 * Memory: \<video> & \<audio> のスレッド削減,
   [メモリ確保サイズ修正](http://blog.mozilla.com/nnethercote/2011/08/05/clownshoes-available-in-sizes-2101-and-up/) - [文字列連結時に 2^x+2](https://bugzilla.mozilla.org/show_bug.cgi?id=675132)
