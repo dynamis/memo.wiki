@@ -1,26 +1,55 @@
 [ブラウザベンチマーク](wiki/bench) > Firefox, [Aurora](wiki/bench-aurora), [Nightly](wiki/bench-nightly) 
 
+## Firefox Next:
+Kraken 1.1:  
+Sunspider 0.9.1 x50:  
+V8 Bench v6:  
+FishBowl:   
+SpeedReading:  
+WebVizBench:  
+Paintball:  
+Peacekeeper (newbeta):  
+Peacekeeper (old):  
+GUIMark2 - Vector Charting:  
+GUIMark2 - Text Colum:  
+Asteroids:  
+JS Linux:  
+
 ## Firefox 10:
 New: Without Tracemonkey
 
 ## Firefox 9:
 New: Type Inference
 
-## Firefox 8:
-Kraken 1.1:    
-Sunspider 0.9.1:   
-Sunspider 0.9.1 x50:   
-V8 Bench v6:   
+Kraken 1.1:  
+Sunspider 0.9.1 x50:  
+V8 Bench v6:  
 FishBowl:   
-SpeedReading:   
-WebVizBench:   
-Paintball:   
-Peacekeeper (newbeta):    
-Peacekeeper (old):   
-GUIMark2 - Vector Charting:   
-GUIMark2 - Text Colum:   
-Asteroids:   
-JS Linux:   
+SpeedReading:  
+WebVizBench:  
+Paintball:  
+Peacekeeper (newbeta):  
+Peacekeeper (old):  
+GUIMark2 - Vector Charting:  
+GUIMark2 - Text Colum:  
+Asteroids:  
+JS Linux:  
+
+## Firefox 8:
+Kraken 1.1: 7359.7ms http://bit.ly/uKvMXj  
+Sunspider 0.9.1: 354.1ms http://bit.ly/sacxmd  
+Sunspider 0.9.1 x50: 292.7ms http://bit.ly/u9apUG  
+V8 Bench v6: 3069  
+FishBowl:   
+SpeedReading: 8sec  
+WebVizBench: 5110 19.29fps  
+Paintball: 11.52sec  
+Peacekeeper (newbeta):  
+Peacekeeper (old):  
+GUIMark2 - Vector Charting:  
+GUIMark2 - Text Colum:  
+Asteroids: 1136 - 24fps  
+JS Linux: 3.704sec  
 
 ## Firefox 7:
 New: Azure for Canvas  
