@@ -12,10 +12,10 @@ WebGL: Google Inc. -- ANGLE -- OpenGL ES 2.0 (ANGLE 0.0.0.611)
 
 ## <a id="js">JavaScript Bench</a>
 Kraken 1.1: http://krakenbenchmark.mozilla.org/  
-SunSpider 0.9.1: http://www2.webkit.org/perf/sunspider/sunspider.html  
-SunSpider 0.9.1x50: http://sunspider-mod.googlecode.com/svn/data/hosted/sunspider.html  
-V8 Bench v6: http://v8.googlecode.com/svn/data/benchmarks/v6/run.html  
-Dromaeo: http://dromaeo.com/  
+SunSpider 0.9.1: http://www2.webkit.org/perf/sunspider/sunspider.html   
+SunSpider 0.9.1x50: http://sunspider-mod.googlecode.com/svn/data/hosted/sunspider.html   
+V8 Bench v6: http://v8.googlecode.com/svn/data/benchmarks/v6/run.html   
+Dromaeo: http://dromaeo.com/   
 
 ## <a id="ms">MS Demo</a>
 FishIETank: http://ie.microsoft.com/testdrive/Performance/FishIETank/Default.html  
