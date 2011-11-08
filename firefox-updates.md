@@ -91,6 +91,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0
 * Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025)
 * Startup: [終了時にアップデート](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)
 * SilentUpdate: [Windows で OS の確認ダイアログを無くす](https://wiki.mozilla.org/Silent_Update_OS_Dialogs)？
+* DevTools: [**Style Inspector**](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596)
 
 * CSS: [3D Transform](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
 * WebDev: [mouseenter/leave イベント](https://bugzilla.mozilla.org/show_bug.cgi?id=432698)
@@ -114,7 +115,7 @@ http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/
 * Perf: **Type Inference** (同時に Tracing は Content で無効に), [chunked XHR](https://bugzilla.mozilla.org/show_bug.cgi?id=687087),
   [画像表示時のみデコード](https://bugzilla.mozilla.org/show_bug.cgi?id=573583)
 * Memory: [NSPR でのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=676457)
-* DevTools: **Eclipse Orion の統合**、[**Style Inspector**](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596)
+* DevTools: **Eclipse Orion の統合**
 * Multimedia: [Media Fragment URI](https://bugzilla.mozilla.org/show_bug.cgi?id=648595)
 
 * CSS: [**font-stretch** for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512)
