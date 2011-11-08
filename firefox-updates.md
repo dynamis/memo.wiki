@@ -285,13 +285,13 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.6
 * JS API: File API, MozOrientation
 * JavaScript 1.8.2: Date.parse(YYYY-MM-DD)
 
-## <a id="firefox3.5"/> Firefox 3.5 (2009/06/30)
+## <a id="firefox3.5"/> Firefox 3.5 (2009/06/30) 
 https://developer.mozilla.org/ja/Firefox_3.5_for_developers  
 https://developer.mozilla.org/ja/New_in_JavaScript_1.8.1  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.5  
 
 * Feature: プライベートブラウジング、プライバシー情報の消去->最近の履歴を消去
-* Design: ロゴ変更、テーマ微調整, ICC Color Profile
+* Design: ロゴ変更、テーマ微調整
 * ステータスバー: SSLドメイン名表示廃止
 * Perf: TraceMonkey, DNS prefetch, Speculative parsing
 
@@ -299,6 +299,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.5
 * CSS: WebFont (@font-face), Media Queries, CSS Transforms, text-shadow, -moz-box-shadow, -moz-border-image,
 * JS API: localStorage, Web Workers, Geolocation
 * JavaScript 1.8.1: Object.getPrototypeOf(), JSON, String.trim()
+* WebDev: ICC Color Profile デフォルトオン ([qcms 導入](http://muizelaar.blogspot.com/2009/10/qcms-now-faster.html)、ICCv2まで)
 
 ## <a id="firefox3"/> Firefox 3 (2008/06/17)
 https://developer.mozilla.org/ja/Firefox_3_for_developers  
@@ -311,6 +312,8 @@ https://developer.mozilla.org/ja/New_in_JavaScript_1.8
 
 * \<script> タグはHTML仕様に従って閉じタグ必須となる
 * JavaScript 1.8: 式クロージャ、ジェネレータ式、Array.reduce(), Array.reduceRight()
+
+* WebDev: [ICC Color Profile 対応](http://bholley.wordpress.com/2008/09/12/so-many-colors/) (ICCv4 まで、ただし遅いのでデフォルトオフ)
 
 ## <a id="firefox2"/> Firefox 2 (2006/10/24)
 https://developer.mozilla.org/ja/Firefox_2_for_developers  
