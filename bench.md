@@ -37,9 +37,13 @@ GUIMark2 - Bitmap Gaming: http://www.craftymind.com/factory/guimark2/HTML5Gaming
 GUIMark2 - Text Colum: http://www.craftymind.com/factory/guimark2/HTML5TextTest.html  
 Asteroids: http://www.kevs3d.co.uk/dev/asteroidsbench/  
 JS Linux: http://bellard.org/jslinux/  
+enchart: http://www.4gamer.net/specials/enchant/bench/  
 
 ## <a id="memory">Memory Bench</a>
-MemBench http://gregor-wagner.com/tmp/mem
+MemBench: http://gregor-wagner.com/tmp/mem   
+Tools for MemShrink: https://bugzilla.mozilla.org/show_bug.cgi?id=640791   
+Membuster: http://m8y.org/tmp/membuster.html https://bugzilla.mozilla.org/show_bug.cgi?id=631705   
+
 
 ## <a id="browsers">ブラウザ比較</a>
 * 多数(150)のタブを開く場合のメモリと速度 Firefox vs Chrome http://gregor-wagner.com/?p=79
