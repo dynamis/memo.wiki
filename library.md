@@ -111,6 +111,7 @@
 ## Web App Framework
 * [Cappuccino](http://objective-j.org/)
 * [Sproutcore](http://www.sproutcore.com/)
+ * [Facebook が開発元の Strobe を買収](http://blog.strobecorp.com/?p=304)
 * [JavaScriptMVC](http://javascriptmvc.com/)
 * [Ample SDK](http://www.amplesdk.com/)
 
@@ -127,7 +128,8 @@
 
 ## Native App Framework
 * [Titanium Mobile](http://www.appcelerator.com/products/titanium-mobile- application-development/) - iOS/Android 専用
-* [PhoneGap](http://phonegap.com/) - iOS/Android 以外に BlackBerry なども - Adobe に買収された
+* [PhoneGap](http://phonegap.com/) - iOS/Android 以外に BlackBerry なども
+ * [Adobe が開発元 Nitobi を買収](http://www.adobe.com/jp/aboutadobe/pressroom/pressreleases/20111004_AdobeAquiresNitobi.html)
 
 ## Authoring Tools
 * [Adobe Edge](http://labs.adobe.com/technologies/edge/) - プレビュー版公開中の HTML5 オーサリングツール
