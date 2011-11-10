@@ -40,6 +40,7 @@ JS Linux: http://bellard.org/jslinux/
 enchart: http://www.4gamer.net/specials/enchant/bench/  
 
 ## <a id="memory">Memory Bench</a>
+Firefox のメモリ使用量は about:memory でチェック   
 MemBench: http://gregor-wagner.com/tmp/mem   
 Tools for MemShrink: https://bugzilla.mozilla.org/show_bug.cgi?id=640791   
 Membuster: http://m8y.org/tmp/membuster.html https://bugzilla.mozilla.org/show_bug.cgi?id=631705   
