@@ -109,6 +109,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0
 http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/
 
 * UI: [Mac テーマの Lion 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=679708)
+* Lion: 2 本指スワイプナビゲーション
 * Video: [単独再生時ウィンドウ中央に表示](https://bugzilla.mozilla.org/show_bug.cgi?id=472942)
 * other: [タブをブックマークバーにドロップしてもブックマークしない](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/322ee2ffce987fe0) - タブの分離をやりやすくするため意図的変更。-> タブアニメーションと一緒にバックアウト
 
