@@ -3,15 +3,17 @@
 * Release Tracking https://wiki.mozilla.org/Features/Release_Tracking
 * Inbox https://wiki.mozilla.org/Features/Inbox
 * Desktop https://wiki.mozilla.org/Features/Desktop
- * [Silent Update](https://wiki.mozilla.org/Silent_Update),
-   [Slient Update What's New](https://wiki.mozilla.org/Silent_Update_whatsnew),
-   [Chrome Migration](https://wiki.mozilla.org/Firefox/Features/Chrome_migration),
+ * [Chrome Migration](https://wiki.mozilla.org/Firefox/Features/Chrome_migration),
    [Verified Email Client](https://wiki.mozilla.org/Identity/Features/Firefox-native_Verified_Email_Client),
    [New Tab Page](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page),
    [Multi Search](https://wiki.mozilla.org/Features/Desktop/multi-Search),
    [Global App Tab](https://wiki.mozilla.org/Global_App_Tabs),
    [50ms Assert](https://wiki.mozilla.org/Firefox/Features/50ms_ASSERT),
    [Panel Base Download Manager](https://wiki.mozilla.org/User:P.A./Panel-based_Download_Manager),   
+* [Silent Update](https://wiki.mozilla.org/Silent_Update),
+  [Slient Update What's New](https://wiki.mozilla.org/Silent_Update_whatsnew),
+  [Windows で OS の確認ダイアログを無くす](https://wiki.mozilla.org/Silent_Update_OS_Dialogs),
+  [Ash プロジェクトテスト募集](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
 * Mobile https://wiki.mozilla.org/Features/Mobile
  * [Flash](https://wiki.mozilla.org/Fennec/Features/Plugins),
    [Tablet UI](https://wiki.mozilla.org/Fennec/Features/TabletUI),
@@ -90,7 +92,6 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0
   Tracing を [Chrome でも無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=693815)、[ビルドもしない](https://bugzilla.mozilla.org/show_bug.cgi?id=697666)
 * Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025)
 * Startup: [終了時にアップデート](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)
-* SilentUpdate: [Windows で OS の確認ダイアログを無くす](https://wiki.mozilla.org/Silent_Update_OS_Dialogs)？
 * DevTools: [**Style Inspector**](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596)
 
 * CSS: [3D Transform](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
