@@ -284,22 +284,39 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0
 https://developer.mozilla.org/ja/Firefox_3.6_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.6  
 
-* 軽量テーマ Personas
+* CodeName: Namoroka (3.6.4~ は Lorentz)
+* Startup: [Cold Startup 10%短縮](https://wiki.mozilla.org/Firefox/Projects/Startup_Time_Improvements), [フォーカスしているタブを先に読み込む](http://itsp.keio.ac.jp/lecture/detail/28)
+* Perf: TraceMonkey on Chrome, Places DB をアイドル時に VACCUM,
+  [ロケーションバーやセッションリストア処理の非同期化](https://wiki.mozilla.org/Firefox/Projects/Asynchronous_Location_Bar)
+* **軽量テーマ Personas**
+* Video: [フルスクリーン表示](http://design-noir.de/log/2009/10/firefox-3-6-plays-html5-videos-full-screen/),
+  [libtheora 1.1 でシーク速度 2 倍](http://hacks.mozilla.org/2009/09/theora-1-1-released/)
+* Security: プラグインアップデートの確認ページ
+* other: about:support 導入, 新規タブの開く位置を「一番右」から「右隣」へと変更, マウスホイールスクロール量増加＠Win/Mac, JS Alert で音が出るように
 
-* HTML: \<video poster>
-* CSS: WOFF, Gradient, multiple background, pointer-events, rem, 
-* JS API: File API, MozOrientation
-* JavaScript 1.8.2: Date.parse(YYYY-MM-DD)
+* HTML: \<video poster>, [初の HTML5 parser (デフォルトオフ)](http://blog.whatwg.org/test-html5-parsing),
+  \<input type=file multiple>, <checkbox checked=indeterminate>, 
+* CSS: **WOFF**, 
+  [Linear](https://developer.mozilla.org/ja/CSS/-moz-linear-gradient)/[Radial Gradient](https://developer.mozilla.org/ja/CSS/-moz-radial-gradient),
+  [multiple background](https://developer.mozilla.org/en/CSS/-moz-background-size),
+  [pointer-events](https://developer.mozilla.org/en/CSS/pointer-events),
+  rem, [classList](https://developer.mozilla.org/en/DOM/element.classList)
+* JS API: [File API](http://hacks.mozilla.org/2009/10/font_dragr-a-drag-and-drop-preview-tool-for-fonts/), **加速度センサー (MozOrientation)**
+* JavaScript 1.8.2: Date.parse(YYYY-MM-DD), js-ctypes
+* Platform: Maemo, WinCE サポート
+
+* Firefox 3.6.4 (Lorentz) で[プロセス分離を導入](http://mozlinks-jp.blogspot.com/2010/04/firefox-364-lorentz-beta.html)
 
 ## <a id="firefox3.5"/> Firefox 3.5 (2009/06/30) 
 https://developer.mozilla.org/ja/Firefox_3.5_for_developers  
 https://developer.mozilla.org/ja/New_in_JavaScript_1.8.1  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.5  
 
-* Feature: プライベートブラウジング、プライバシー情報の消去->最近の履歴を消去
-* Design: ロゴ変更、テーマ微調整
+* CodeName: Shiretoko
+* Feature: **プライベートブラウジング**、プライバシー情報の消去->最近の履歴を消去
+* Design: **ロゴ変更**、テーマ微調整
 * ステータスバー: SSLドメイン名表示廃止
-* Perf: TraceMonkey, DNS prefetch, Speculative parsing
+* Perf: **TraceMonkey**, **DNS prefetch**, **Speculative parsing**
 
 * HTML: \<audio>, \<video>, SVG Filter for HTML
 * CSS: WebFont (@font-face), Media Queries, CSS Transforms, text-shadow, -moz-box-shadow, -moz-border-image,
@@ -313,6 +330,7 @@ https://developer.mozilla.org/ja/Updating_web_applications_for_Firefox_3
 https://developer.mozilla.org/ja/Updating_extensions_for_Firefox_3  
 https://developer.mozilla.org/ja/New_in_JavaScript_1.8  
 
+* CodeName: Gran Paradiso
 * Design: テーマ刷新
 * ロケーションバー: 大きい戻るボタン, EVSSLで運営者表示
 
@@ -325,9 +343,14 @@ https://developer.mozilla.org/ja/New_in_JavaScript_1.8
 https://developer.mozilla.org/ja/Firefox_2_for_developers  
 https://developer.mozilla.org/ja/JavaScript/New_in_JavaScript/1.7  
 
+* CodeName: Bon Echo
 * JavaScript 1.7: ジェネレータ、イテレータ、配列内包、let、分割代入
 
 ## <a id="firefox1.5"/> Firefox 1.5 (2005/11/29)
 https://developer.mozilla.org/ja/Firefox_1.5_for_developers  
 
+CodeName: Deer Park
+
 ## <a id="firefox1"/> Firefox 1.0 (2004/11/09)
+
+CodeName: 1.0 以前は [Wikipedia 参照](http://en.wikipedia.org/wiki/Firefox#Version_release_table)
