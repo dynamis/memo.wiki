@@ -267,7 +267,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0
 * Feature: **Sync**
 * Design: **Firefoxボタン**, **Tab on Top**
 * ステータスバー: **ステータスバー廃止**、ステータスパネルとアドオンバーが残る
-* Perf: **JägerMonkey**
+* Perf: **JägerMonkey**, [omni.jar](https://developer.mozilla.org/en/About_omni.jar) & [omni.jsr](https://developer.mozilla.org/en/Theme_changes_in_Firefox_4)
 * DevTools: Web Console
 
 * HTML: **Parser**, sections, \<video preload>, \<video bufferd>
