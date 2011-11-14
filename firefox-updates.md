@@ -55,8 +55,10 @@
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
 
 * [Extended Support Release](https://wiki.mozilla.org/Enterprise/Firefox/ExtendedSupport:Proposal)
- * 初期提案: 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョンの間サポート
- * バージョンアップ前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 4*6=24 週間
+ * 初期提案: 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョン = 42 週間サポート
+ * 更新前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 (2+2)*6=24 週間
+ * 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
+ * 検証期間については初期提案と同じく最短で 24 週間
 
 * JS Engline [IonMonkey](https://bugzilla.mozilla.org/show_bug.cgi?id=650180)
 
