@@ -158,7 +158,7 @@ https://developer.mozilla.org/en/Firefox/Updating_add-ons_for_Firefox_8
 * Security: [HTMLImageElement](https://developer.mozilla.org/en/DOM/HTMLImageElement) で HTML5 の [crossdomain 属性サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=664299)
 * DevTools: [console.dir() サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=659907)
 * Network: [Windows だけ network.http.max-connections=48](https://bugzilla.mozilla.org/show_bug.cgi?id=696989)
-* other: [jsdbg2](https://bugzilla.mozilla.org/show_bug.cgi?id=672829), デフォルトオフで ICCv4 対応 (gfx.color_management.enablev4 で設定)
+* other: [jsdbg2](https://bugzilla.mozilla.org/show_bug.cgi?id=672829), デフォルトオフで [ICCv4 一部対応](http://benoitgirard.wordpress.com/2011/07/29/qcms-color-management-improvements/) (gfx.color_management.enablev4 で設定)
 
 * Android: [**マスターパスワード**](https://bugzilla.mozilla.org/show_bug.cgi?id=592772),
   **ホーム画面に追加**(ブックマークメニュー、URLへのショートカット),
