@@ -81,6 +81,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 
 * JS Engine: [TraceMonkey よ永遠に](https://bugzilla.mozilla.org/show_bug.cgi?id=698201) - JS エンジンのバイナリサイズが 0.5MB 小さくなった...
 
+* WebDev: [outerHTML サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=92264)
+
 ## <a id="firefox10"/> Firefox 10.0 = ESR 1? (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
