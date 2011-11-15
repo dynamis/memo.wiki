@@ -30,8 +30,7 @@
 * Firefox Widget https://wiki.mozilla.org/Features/Mobile/Android_Firefox_Widget
 * Platform https://wiki.mozilla.org/Features/Platform
  * [Mac Installer](https://wiki.mozilla.org/Improved_Mac_installer),
-   [Show PDF Inline](https://wiki.mozilla.org/Show_PDF_inline),
-   [Full Screen API](https://wiki.mozilla.org/Platform/Features/Full_Screen_APIs),
+   [Show PDF Inline](https://wiki.mozilla.org/Show_PDF_inline)
 * Services https://wiki.mozilla.org/Features/Services
  * [Addon Sync](https://wiki.mozilla.org/Services/Sync/Addon_Sync)
  * [Sync UI Refresh](http://people.mozilla.com/~faaborg/files/projects/sync/usabilityProblems/#)
@@ -86,6 +85,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 ## <a id="firefox10"/> Firefox 10.0 = ESR 1? (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
+http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/   
 
 * UI: 進むボタンが[オフの時は非表示に](http://mozillalinks.org/2011/11/forward-button-to-become-optional-in-firefox/)
 * Video: スクリーンキャプチャと[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
@@ -96,10 +96,14 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0
   Tracing を [Chrome でも無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=693815)、[ビルドもしない](https://bugzilla.mozilla.org/show_bug.cgi?id=697666)
 * Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025)
 * Startup: [終了時にアップデート](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)
-* DevTools: [**Style Inspector**](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596)
-
-* CSS: [3D Transform](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
-* WebDev: [mouseenter/leave イベント](https://bugzilla.mozilla.org/show_bug.cgi?id=432698)
+* DevTools: Inspect 機能の実装 - [Highlighter](https://wiki.mozilla.org/DevTools/Features/Highlighter) + [CSS Rules View](https://wiki.mozilla.org/DevTools/Features/RulesView) + [Style Inspector](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596),
+  [Code Editor](https://wiki.mozilla.org/DevTools/Features/CodeEditor),
+  [console.time & console.timeEnd](https://bugzilla.mozilla.org/show_bug.cgi?id=658368),
+* CSS: [**3D Transform**](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
+* WebDev: [mouseenter/leave イベント](https://bugzilla.mozilla.org/show_bug.cgi?id=432698),
+  [**Full Screen API**](https://wiki.mozilla.org/Platform/Features/Full_Screen_APIs),
+  [createProcessingInstruction](https://developer.mozilla.org/en/DOM/document.createProcessingInstruction), 
+  [HTML5 Visibility API](https://developer.mozilla.org/en/DOM/Using_the_Page_Visibility_API)
 * WebGL: [アンチエイリアシング](https://bugzilla.mozilla.org/show_bug.cgi?id=615976)
 * Network: [SPDY プロトコル対応(デフォルトオフ)](https://bugzilla.mozilla.org/show_bug.cgi?id=528288)？,
  [Windows 再び network.http.max-connections=256?](https://bugzilla.mozilla.org/show_bug.cgi?id=692260)
@@ -121,7 +125,8 @@ http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/
 * Perf: **Type Inference** (同時に Tracing は Content で無効に), [chunked XHR](https://bugzilla.mozilla.org/show_bug.cgi?id=687087),
   [画像表示時のみデコード](https://bugzilla.mozilla.org/show_bug.cgi?id=573583)
 * Memory: [NSPR でのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=676457)
-* DevTools: **Eclipse Orion の統合**
+* DevTools: **Eclipse Orion の統合**,
+  [console.group/groupEnd/groupCollapsed](https://bugzilla.mozilla.org/show_bug.cgi?id=664131)
 * Multimedia: [Media Fragment URI](https://bugzilla.mozilla.org/show_bug.cgi?id=648595)
 
 * CSS: [**font-stretch** for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512)
