@@ -116,6 +116,7 @@ http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/
 https://developer.mozilla.org/en/Firefox_9_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0  
 http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/
+http://hacks.mozilla.org/2011/09/introducing-aurora-9/   
 
 * UI: [Mac テーマの Lion 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=679708)
 * Lion: 2 本指スワイプナビゲーション
