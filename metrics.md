@@ -14,7 +14,23 @@
 
 ## Internet & Web Services
 * Internet Trends 2011 http://www.scribd.com/doc/69309864/KPCB-Internet-Trends-2011
+
+## Mobile
 * Out Mobile Planet http://www.ourmobileplanet.com/ - 世界各国のスマートフォン利用状況や用途などをグラフ化
+
+* 2010/12 State of the Mobile Web, December 2010 http://www.opera.com/smw/2010/12/
+* モバイル利用に関する包括調査データベース「モビレンズ」による最新傾向 http://www.comscore.com/jpn/Press_Events/Press_Releases/2011/2/Smartphone_Adoption_Continues_to_Grow_in_Japan
+ * スマートフォン群のシェアが、対9月データより1.3%上昇し、これまでの一般的携帯電話の利用傾向を覆しつつある
+ * 2010年6月、9月および12月におけるスマートフォン・プラットフォームに関するシェアをまとめた結果、iPhoneとandroid系端末が順当な伸びを見せ、特にandroid系端末の2010年12月における利用者数は、2010年6月のiPhone端末利用者数やMicrosoft系端末利用者数と匹敵する基準にまで急成長
+* 2011/11 企業のスマートフォン、タブレット端末利用状況調査 http://www.gfkjpn.co.jp/update_file/pdf/284.pdf
+ * スマートフォン導入済み企業は1年前から拡大し16%に達した
+ * 導入されたスマートフォンのOSは、Android OSが大幅に増加し、iOSを上回った
+ * タブレット型端末導入済企業は約1割。「導入予定/検討中/興味がある」と回答した企業は約6割を占めた
+* 2011/11 タブレット端末市場動向 http://www.gfkjpn.co.jp/update_file/pdf/283.pdf
+ * 2011年7~9月期のタブレット端末市場は、AndroidOS搭載モデルが牽引し、数量前年比62%増となった
+ * Wi-Fiモデルが構成比を拡大、販売台数全体の約8割を占めた
+
+* Flash Mobile Penetration http://www.adobe.com/products/flashplatformruntimes/statistics.displayTab2.html
 
 ## Add-ons
 * 統計ダッシュボード https://addons.mozilla.org/ja/statistics/
