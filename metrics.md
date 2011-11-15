@@ -48,3 +48,4 @@
 
 ## 調査会社のプレスリリース
 * Gartner http://www.gartner.com/it/section.jsp?type=press_releases
+* GfK Marketing Service Japan http://www.gfkjpn.co.jp/news/update/index.html
