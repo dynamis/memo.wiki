@@ -45,3 +45,6 @@
 
 ## Crash Report
 * Firefox Crash Data https://crash-stats.mozilla.com/products/Firefox
+
+## 調査会社のプレスリリース
+* Gartner http://www.gartner.com/it/section.jsp?type=press_releases
