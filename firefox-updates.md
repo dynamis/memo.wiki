@@ -100,11 +100,15 @@ http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/
   [Code Editor](https://wiki.mozilla.org/DevTools/Features/CodeEditor),
   [console.time & console.timeEnd](https://bugzilla.mozilla.org/show_bug.cgi?id=658368),
 * CSS: [**3D Transform**](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
+* Workers: [Worker(dataURL) が可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=699857) 
 * WebDev: [mouseenter/leave イベント](https://bugzilla.mozilla.org/show_bug.cgi?id=432698),
   [**Full Screen API**](https://wiki.mozilla.org/Platform/Features/Full_Screen_APIs),
   [createProcessingInstruction](https://developer.mozilla.org/en/DOM/document.createProcessingInstruction), 
-  [HTML5 Visibility API](https://developer.mozilla.org/en/DOM/Using_the_Page_Visibility_API)
+  [HTML5 Visibility API](https://developer.mozilla.org/en/DOM/Using_the_Page_Visibility_API),
+  HTML5 \<dbi> 要素と CSS unicode-bide: isolate サポート
+* Indexed DB: setVersion API 変更の他いろいろ更新、対応
 * WebGL: [アンチエイリアシング](https://bugzilla.mozilla.org/show_bug.cgi?id=615976)
+* WebAPI: [Battery Status Events](http://www.w3.org/TR/battery-status/) に[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=678694)
 * Network: [SPDY プロトコル対応(デフォルトオフ)](https://bugzilla.mozilla.org/show_bug.cgi?id=528288)？,
  [Windows 再び network.http.max-connections=256?](https://bugzilla.mozilla.org/show_bug.cgi?id=692260)
 
