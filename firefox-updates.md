@@ -102,7 +102,7 @@ http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/
 * CSS: [**3D Transform**](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
 * Workers: [Worker(dataURL) が可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=699857) 
 * WebDev: [mouseenter/leave イベント](https://bugzilla.mozilla.org/show_bug.cgi?id=432698),
-  [**Full Screen API**](https://wiki.mozilla.org/Platform/Features/Full_Screen_APIs),
+  [**Full Screen API**](http://blog.pearce.org.nz/2011/11/firefoxs-html-full-screen-api-enabled.html),
   [createProcessingInstruction](https://developer.mozilla.org/en/DOM/document.createProcessingInstruction), 
   [HTML5 Visibility API](https://developer.mozilla.org/en/DOM/Using_the_Page_Visibility_API),
   HTML5 \<dbi> 要素と CSS unicode-bide: isolate サポート
