@@ -47,7 +47,7 @@ MemBench: http://gregor-wagner.com/tmp/mem
 MemChrome: http://gregor-wagner.com/tmp/memChrome   
 
 ## Android
-* Vellamo Mobile Web Benchmark https://market.android.com/details?id=com.quicinc.vellamo
+* Vellamo Mobile Web Benchmark https://market.android.com/details?id=com.quicinc.vellamo 
 
 ## <a id="browsers">ブラウザ比較</a>
 * 多数(150)のタブを開く場合のメモリと速度 Firefox vs Chrome http://gregor-wagner.com/?p=79
