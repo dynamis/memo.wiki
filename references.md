@@ -30,6 +30,15 @@
 ## <a id="webgl">WebGL</a>
 * 
 
+## <a id="webapi">Web API</a>
+* Web API https://wiki.mozilla.org/WebAPI
+* Introducing Web API http://hacks.mozilla.org/2011/08/introducing-webapi/
+* Battery https://wiki.mozilla.org/WebAPI/BatteryAPI
+* Camera https://wiki.mozilla.org/WebAPI/CameraControl
+* Gamepad https://wiki.mozilla.org/GamepadAPI
+* Settings https://wiki.mozilla.org/WebAPI/SettingsAPI
+* SMS https://wiki.mozilla.org/WebAPI/WebSMS
+
 ## <a id="ecma5th">ECMAScript 5th</a>
 * ECMAScript 5th spec http://www.ecma-international.org/publications/standards/Ecma-262.htm
 
