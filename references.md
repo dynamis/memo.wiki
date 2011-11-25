@@ -80,6 +80,9 @@
  * Safari Technology Demos http://developer.apple.com/safaridemos/
  * IE Test Drive http://ie.microsoft.com/testdrive/
 
+* Graphic
+ * Parcycle - Canvas Particle System http://www.mrspeaker.net/dev/parcycle/
+
 * <a id="draw">お絵かき</a>
  * deviantART http://muro.deviantart.com/
  * Sketchpad http://mugtug.com/sketchpad/
