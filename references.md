@@ -1,4 +1,5 @@
-ブラウザ、Web 標準関連リファレンス集
+ブラウザ、Web 標準関連リファレンス集  
+ツールやライブラリについては[別のページ](https://github.com/dynamis/memo/wiki/library)を参照
 
 ## <a id="mozilla">Mozilla</a>
 * Mozilla Hacks Blog http://hacks.mozilla.org/
