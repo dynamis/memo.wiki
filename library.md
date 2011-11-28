@@ -140,6 +140,7 @@
 * [Titanium Mobile](http://www.appcelerator.com/products/titanium-mobile- application-development/) - iOS/Android 専用
 * [PhoneGap](http://phonegap.com/) - iOS/Android 以外に BlackBerry なども
  * [Adobe が開発元 Nitobi を買収](http://www.adobe.com/jp/aboutadobe/pressroom/pressreleases/20111004_AdobeAquiresNitobi.html)
+ * [Apache プロジェクトに](http://wiki.phonegap.com/w/page/46311152/apache-callback-proposal)
 
 ## Authoring Tools
 * [Adobe Edge](http://labs.adobe.com/technologies/edge/) - プレビュー版公開中の HTML5 オーサリングツール
@@ -149,6 +150,9 @@
 * [Maqetta](http://maqetta.org/) - ブラウザ上で動作する WYSIWYG エディタ
 * [Microsoft Expression Studio 4](http://www.microsoft.com/japan/products/expression/) ブラウザ比較が便利 (最新版対応は遅れ気味?) スーパープレビューだけの体験版もある
 * Adobe Dreamweaver CS5.5 or [CS5+html5pack](http://labs.adobe.com/technologies/html5pack/) - jQuery & jQuery Mobile, Phone Gap なども対応
+
+* [Open Source Flex SDK](http://opensource.adobe.com/wiki/display/flexsdk/Flex+SDK) - Adobe Flex SDK をオープンソースとして公開
+ * [2011/11 Apache プロジェクトにすると発表](http://blogs.adobe.com/flex/2011/11/your-questions-about-flex.html)
 
 ## Debug
 * [Firebug](http://getfirebug.com/)
@@ -164,7 +168,10 @@
 * [Socket Bug](http://socketbug.com/) - Mobile Web のデバッグ
 
 ## Converter
-* [Google Swiffy](http://www.google.com/doubleclick/studio/swiffy/)
+* Flash to HTML/CSS
+ * [Google Swiffy](http://www.google.com/doubleclick/studio/swiffy/) - SWF 8 と ActionScript 2.0 の一部を変換
+ * (Swiffy Extension for Flash Pro](http://www.google.com/doubleclick/studio/swiffy/extension.html)
+ * DeNA - [ExGame](http://developer.dena.jp/mbga/support/exgame.html) - Flash Lite 1.1 ベースの携帯向けゲームの SWF を iOS/Android 上で実行
 
 ## Links
 * 後方互換ライブラリリスト https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-Browser-Polyfills
