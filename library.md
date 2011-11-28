@@ -135,6 +135,9 @@
 * [Impact](http://impactjs.com/) - 高速を売りとしている商用フレームワーク ($99)
 * [Rocket Engine](http://rocketpack.fi/engine/) - Disney が開発元を買収したことで有名
 * [LimeJS](http://limejs.com/) - WebGL にも対応
+* [enchant.js](http://enchantjs.com/ja/) - [日本企業 UEI が開発元](http://www.uei.co.jp/info/press/press-2011/press-20110418/)
+ * [9leap](http://9leap.net/) - enchart.js 使ったアプリが公開されている
+
 
 ## Native App Framework
 * [Titanium Mobile](http://www.appcelerator.com/products/titanium-mobile- application-development/) - iOS/Android 専用
