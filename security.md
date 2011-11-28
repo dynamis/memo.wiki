@@ -33,6 +33,7 @@
 * Firefox 5 でプライバシー設定の配下に移動、Android 版にも設定 UI 追加
  * Firefox は Android 版初の DNT 対応ブラウザ
 * Firefox 9 で JavaScript API (navigator.doNotTrack) 追加
+* PC 向けの主要ブラウザでは Chrome だけが未対応  
 
 ## CSS :visited
 * CSS の :visited に行われるプライバシー対策 https://dev.mozilla.jp/hacksmozillaorg/privacy-related-changes-coming-to-css-vistited/
@@ -77,6 +78,9 @@
 ## Google & Chrome のプライバシーポリシー
 * http://www.google.com/intl/ja/privacy/privacy-policy.html
 * http://www.google.com/chrome/intl/ja/privacy.html
+
+* Chrome ブラウザ中に Chromebook の広告掲載開始 (2011/11/24)
+ * http://japan.cnet.com/news/service/35011016/
 
 ## Amazon Silk
 * [Help > Amazon Silk](http://www.amazon.com/gp/help/customer/display.html//ref=amb_link_357584342_3?ie=UTF8&nodeId=200775440&pf_rd_m=ATVPDKIKX0DER&pf_rd_s=center-21-0&pf_rd_r=1KFPCER73E2ZEW6GS26V&pf_rd_t=201&pf_rd_p=1321395082&pf_rd_i=B0051VVOB2)
