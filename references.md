@@ -16,7 +16,7 @@
 * その他仕様へのリンク集 http://platform.html5.org/
 
 ## <a id="html">HTML</a>
-* Dive Into HTML5 http://diveintohtml5.org/
+* Dive Into HTML5 http://diveintohtml5.info/
  * O'Reilly 入門 HTML5 http://www.oreilly.co.jp/books/9784873114828/
  * 結局どうすればいいの？ http://hail2u.net/documents/diveintohtml5-semantics.html
  * How Did We Get Here? http://dl.dropbox.com/u/130643/dih5ja/past.html
