@@ -171,9 +171,10 @@
 * Flash to HTML/CSS
  * [Google Swiffy](http://www.google.com/doubleclick/studio/swiffy/) - SWF 8 と ActionScript 2.0 の一部を変換、SVG 利用
  * (Swiffy Extension for Flash Pro](http://www.google.com/doubleclick/studio/swiffy/extension.html)
- * DeNA - [ExGame](http://developer.dena.jp/mbga/support/exgame.html) - Flash Lite 1.1 ベースの携帯向けゲームの SWF を iOS/Android 上で実行
- * [Adobe Wallaby](http://labs.adobe.com/technologies/wallaby/)
- * [Kayac FlashForward](http://tech.kayac.com/archive/swf_on_iphone_flashforward.html)
+ * [Adobe Wallaby](http://labs.adobe.com/technologies/wallaby/) - ActionScript には非対応
+ * [DeNA - ExGame](http://developer.dena.jp/mbga/support/exgame.html) - Flash Lite 1.1 ベースの携帯向けゲームの SWF を iOS/Android 上で実行
+ * Gree - Reel - 公開ドキュメントなし？
+ * [Kayac - FlashForward](http://tech.kayac.com/archive/swf_on_iphone_flashforward.html)
 
 * AI to Canvas
  * [Ai to Canvas](http://www.visitmix.com/labs/ai2canvas/) - Illustrator プラグイン
