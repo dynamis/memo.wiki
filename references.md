@@ -69,6 +69,7 @@ Web API 関連
 
 * Proxy
  * http://wiki.ecmascript.org/doku.php?id=harmony:proxies
+ * https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Proxy
  * mooz さんの解説 http://d.hatena.ne.jp/mooz/20101121/p1
 * Direct Proxies (Proxy の置き換え)
  * http://wiki.ecmascript.org/doku.php?id=harmony:direct_proxies
