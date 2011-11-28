@@ -86,6 +86,8 @@ Web API 関連
  * https://github.com/RiverTrail/RiverTrail
 
 ## <a id="debug">Debug</a>
+デバッグ周りのネタ
+
 * MDN - Debugging https://developer.mozilla.org/en/Debugging
  * https://developer.mozilla.org/en/Debugging_JavaScript
  * https://developer.mozilla.org/en/Tools
@@ -93,6 +95,8 @@ Web API 関連
 * Modern Debugging Tips and Tricks http://www.alistapart.com/articles/modern-debugging-tips-and-tricks/
 
 ## <a id="performance">Performance</a>
+パフォーマンス関連ネタ
+
 * Mozilla Hacks http://hacks.mozilla.org/category/performance/
 * Canvas の細かな速度比較と Tips http://dt.deviantart.com/blog/38471599/
 * Canvas の基本的な高速化テクニック http://www.html5rocks.com/en/tutorials/canvas/performance/
@@ -103,6 +107,8 @@ Web API 関連
 * Optimizing Animations on Canvas - 基本から実例含めて分かり易く http://impresariodigital.com/pub/jqcon-canvas/deck.html
 
 ## <a id="sites">Sites</a>
+HTML5 採用サイトなど
+
 * http://html5gallery.com/
 * YouTube HTML5 動画プレイヤー http://www.youtube.com/html5
 * Nike Better World (HTML5) http://www.nikebetterworld.com/
@@ -111,6 +117,8 @@ Web API 関連
 * コンテンツ社のサイト http://www.contents.ne.jp/
 
 ## <a id="demos">Demos</a>
+デモサイトなど
+
 * Browser Vendors
  * Mozilla's Web O'(pen) Wonder https://demos.mozilla.org/ja/
  * HTML5 Rocks http://www.html5rocks.com/
