@@ -179,6 +179,9 @@
 * AI to Canvas
  * [Ai to Canvas](http://www.visitmix.com/labs/ai2canvas/) - Illustrator プラグイン
 
+* Emulator
+ * [Orto - Java MIDP on HTML5 and Flash](http://blog.orto-app.com/) - 携帯向け Java ゲームを Web で  
+
 ## Links
 * 後方互換ライブラリリスト https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-Browser-Polyfills
 * JS ゲームエンジンリスト https://gist.github.com/768272
