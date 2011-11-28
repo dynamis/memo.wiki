@@ -191,6 +191,7 @@ Web 標準を何かしらサポートするオーサリングツール
 ## Debug
 デバッグ関連ツールとか
 
+* [まとめ記事＠Hacks](http://hacks.mozilla.org/2011/11/firefox-tons-of-tools-for-web-developers/)
 * [Firebug](http://getfirebug.com/)
  * [Firebug Extensions](http://getfirebug.com/wiki/index.php/Firebug_Extensions)
  * [ChromeBug](http://getfirebug.com/wiki/index.php/Chromebug) - 拡張機能デバッグ
