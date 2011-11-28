@@ -1,22 +1,33 @@
-ブラウザ、Web 標準関連リファレンス集(個人的な気まぐれメモ)  
-[ツールやライブラリ](https://github.com/dynamis/memo/wiki/library)、[セキュリティやプライバシー](https://github.com/dynamis/memo/wiki/security)についてはそれぞれ個別のページを参照  
-間違いの指摘などは [Twitter](https://twitter.com/#!/dynamitter) や [Facebook](https://www.facebook.com/dynamis) などでお願いします
+ブラウザ、Web 標準関連リファレンス集(個人的な気まぐれメモ)です。  
+
+[dynamis](http://dynamis.jp/) の過去のプレゼンスライドは [Slideshare](http://www.slideshare.net/dynamis/presentations) をご覧ください。  
+[ツールやライブラリ](https://github.com/dynamis/memo/wiki/library)、[セキュリティやプライバシー](https://github.com/dynamis/memo/wiki/security)についてはそれぞれ個別のページを参照してください。
+
+間違いの指摘などは [Twitter](https://twitter.com/#!/dynamitter) や [Facebook](https://www.facebook.com/dynamis) などでお願いします。m(_ _)m
 
 ## <a id="mozilla">Mozilla</a>
+Mozilla 系の情報源
+
 * Mozilla Hacks Blog http://hacks.mozilla.org/
  * 翻訳 https://dev.mozilla.jp/hacksmozillaorg/
 * Mozilla Developer Network https://developer.mozilla.org/
 
 ## <a id="support">ブラウザサポート状況</a>
+各ブラウザのバージョン別 Web 技術サポート状況やブラウザ間の比較
+
 * When I can use... http://caniuse.com/
  * http://caniuse.com/#cats=HTML5&statuses=rec,pr,cr,wd,ietf
 
 ## <a id="spec">Spec</a>
+仕様書。
+
 * WHATWG HTML5 http://whatwg.org/html5
 * Web Applications 1.0 http://whatwg.org/c
 * その他仕様へのリンク集 http://platform.html5.org/
 
 ## <a id="html">HTML</a>
+HTML について
+
 * Dive Into HTML5 http://diveintohtml5.info/
  * O'Reilly 入門 HTML5 http://www.oreilly.co.jp/books/9784873114828/
  * 結局どうすればいいの？ http://hail2u.net/documents/diveintohtml5-semantics.html
@@ -27,12 +38,20 @@
 * HTML5 についてのおさらい http://w3g.jp/blog/studies/html5report
 
 ## <a id="css">CSS</a>
-* ウェブフォントの未来 http://people.mozilla.org/~jdaggett/webfontsfuture.pdf
+CSS 周りで注目の参照情報
+
+* ベンダー接頭辞
+ * ベンダー接頭辞は使ってもいいか http://standards.mitsue.co.jp/archives/001469.html
+ * ベンダー接頭辞は有害か http://standards.mitsue.co.jp/archives/001532.html
+* WebFonts
+ * ウェブフォントの未来 http://people.mozilla.org/~jdaggett/webfontsfuture.pdf
 
 ## <a id="webgl">WebGL</a>
-* 
+* 3 次元プラットフォーム(有用性の議論) https://dev.mozilla.jp/2011/06/a-three-dimensional-platform/
 
 ## <a id="webapi">Web API</a>
+Web API 関連
+
 * Web API https://wiki.mozilla.org/WebAPI
 * Introducing Web API http://hacks.mozilla.org/2011/08/introducing-webapi/
 * Battery https://wiki.mozilla.org/WebAPI/BatteryAPI
@@ -41,14 +60,30 @@
 * Settings https://wiki.mozilla.org/WebAPI/SettingsAPI
 * SMS https://wiki.mozilla.org/WebAPI/WebSMS
 
-## <a id="ecma5th">ECMAScript 5th</a>
-* ECMAScript 5th spec http://www.ecma-international.org/publications/standards/Ecma-262.htm
+## <a id="jsnext">JS.Next</a>
+次世代 JavaScript 仕様について
 
-## <a id="ecma6th">ECMAScript 6th</a>
-* ECMAScript 6th Draft Spec http://wiki.ecmascript.org/doku.php?id=harmony:specification_drafts&s=6th
+* ECMAScript 5th (現行仕様) http://www.ecma-international.org/publications/standards/Ecma-262.htm
+* ECMAScript 6th Draft http://wiki.ecmascript.org/doku.php?id=harmony:specification_drafts&s=6th
+* ECMA Harmoney http://wiki.ecmascript.org/doku.php?id=harmony:harmony
 
-## <a id="ecmaharmony">ECMA Harmony</a>
+* Proxy
+ * http://wiki.ecmascript.org/doku.php?id=harmony:proxies
+ * mooz さんの解説 http://d.hatena.ne.jp/mooz/20101121/p1
+* Direct Proxies (Proxy の置き換え)
+ * http://wiki.ecmascript.org/doku.php?id=harmony:direct_proxies
+* Weakmap
+ * http://wiki.ecmascript.org/doku.php?id=harmony:weak_maps
+ * https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/WeakMap
+ * mooz さんの解説 http://d.hatena.ne.jp/mooz/20111002/p1
 
+* WebCL
+ * http://webcl.nokiaresearch.com/
+ * http://gfx.parapluie.org/2011/webcl-in-firefox-first-results
+* River Trail
+ * Multicore & GPU
+ * http://blogs.intel.com/research/2011/09/pjs.php
+ * https://github.com/RiverTrail/RiverTrail
 
 ## <a id="debug">Debug</a>
 * MDN - Debugging https://developer.mozilla.org/en/Debugging
