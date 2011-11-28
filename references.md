@@ -1,5 +1,6 @@
 ブラウザ、Web 標準関連リファレンス集  
-[ツールやライブラリ](https://github.com/dynamis/memo/wiki/library)、[セキュリティやプライバシー](https://github.com/dynamis/memo/wiki/security)についてはそれぞれ個別のページを参照
+[ツールやライブラリ](https://github.com/dynamis/memo/wiki/library)、[セキュリティやプライバシー](https://github.com/dynamis/memo/wiki/security)についてはそれぞれ個別のページを参照  
+間違いの指摘などは [Twitter](https://twitter.com/#!/dynamitter) や [Facebook](https://www.facebook.com/dynamis) などでお願いします
 
 ## <a id="mozilla">Mozilla</a>
 * Mozilla Hacks Blog http://hacks.mozilla.org/
