@@ -1,6 +1,8 @@
 ライブラリやツールのリスト  
 
 ## basic
+取りあえず標準的なライブラリなど
+
 * [jQuery](http://jquery.com/) - 何はともあれ互換対応の業界標準
  * [Extending Your jQuery App with AmplifyJS](http://elijahmanor.github.com/talks/amplifyjs/#title-slide)
 * [Modernizr](http://modernizr.com/) - ブラウザのサポートする機能を CSS/JS から検出しやすく。たまに正しくないのは要注意。
@@ -10,6 +12,8 @@
 * [selectivizr](http://selectivizr.com/) - IE てでも CSS3 の疑似セレクタ
 
 ## Compilers
+別言語で書いたものを JavaScript に変換して実行
+
 * [CoffeeScript](http://jashkenas.github.com/coffee-script/)
  * [CoffeeScript and You](http://www.slideshare.net/markykang/coffeescript-and-you-9510745) - 機能紹介
 * [GWT (Java)](http://code.google.com/intl/ja/webtoolkit/)
@@ -18,6 +22,8 @@
 * [dart](http://www.dartlang.org/)
 
 ## CSS
+CSS 周りのツールとか(膨大にありすぎるので適当...)
+
 * [CSS3 Patterns](http://leaverou.me/css3patterns/)
 * [CSS3 Generator.com](http://www.css3generator.com/)
 * [CSS Button Maker](http://css-tricks.com/examples/ButtonMaker/)
@@ -30,7 +36,8 @@
 * [Background Maker](http://ie.microsoft.com/testdrive/Graphics/CSSGradientBackgroundMaker/Default.html)
 
 ## CSS Meta Language
-* CSS をメンテナンスしやすくするためのメタ言語とライブラリ
+CSS をメンテナンスしやすくするためのメタ言語とライブラリ
+
 * [LESS](http://lesscss.org/) - CSS に近い記法でシンプルな拡張、オススメ
  * [Less.app for Mac OS X](http://incident57.com/less/) - GUI で使いやすい
  * [LESS CSS Plugin for Coda](http://incident57.com/coda/index2.php)
@@ -38,6 +45,7 @@
 * [Sass](http://sass-lang.com/) - LESS より少し複雑だが多機能
 
 ## WebFonts
+Web フォント周りのサービスやツール
 
 * 商用フォントサービス
  * [TypeKit](http://typekit.com/) - 欧米フォントの最有力サービス - [2011/10 Adobe が買収](http://blog.typekit.com/2011/10/03/adobe-acquires-typekit/)
@@ -49,14 +57,20 @@
 * [Google Web Fonts API](http://code.google.com/webfonts)
 * [@font-face kit generator](http://www.fontsquirrel.com/fontface/generator) - EOT や WOFF に変換
 
-## Network  
+## Network
+ネットワーク周り
+
 * [Socket.io](http://socket.io/) - WebSocket と代替技術を共通 API で操作する双方向通信サポート API
 
-## Crypt  
+## Crypt
+暗号化関連
+
 * [Stanford Javascript Crypto Library](http://bitwiseshiftleft.github.com/sjcl/)   
 * [GPG4Browser](http://gpg4browsers.recurity.com/) - PGP の JS 実装
 
 ## Multimedia
+画像、音声、動画などのツールやライブラリ
+
 * [DD_belatedPNG](http://www.dillerdesign.com/experiment/DD_belatedPNG/) - IE 6 でも透過 PNG を (repeat にも対応)
 * [uupaa.js](http://d.hatena.ne.jp/uupaa/searchdiary?word=*%5Buupaa.js%5D) - Canvas なとどいろいろ対応
  * [uuCanvas](http://uupaa-js-spinoff.googlecode.com/svn/trunk/uuCanvas.js/README.htm) - Canvas 対応のみ版
@@ -67,6 +81,8 @@
  * [demo](http://mbebenita.github.com/Broadway/broadway.html) - Broardway.js のデモ
 
 ## JS Animation
+JavaScript アニメーションを書きやすくするライブラリなど
+
 * [GX](http://gx.riccardodegni.net/) - jQuery と一緒に使う軽量ライブラリ
 * [Glimmer](http://visitmix.com/work/glimmer/) - jQueryと組み合わせて使う。基本的なバナーアニメーションなどに使えるGUIのAuthoring Toolもあり
 * [script.aculo.us](http://script.aculo.us/) - Prototype.jsベースでアニメーションやドラッグ＆ドロップなどの機能を含む
@@ -81,6 +97,8 @@
  * gist: https://gist.github.com/1002116
 
 ## Canvas
+Canvas を使っていろいろ描く
+
 * [Processing.js](http://processingjs.org/) - Canvas/WebGL で Processing 言語
 * [cake.js](http://code.google.com/p/cakejs/) - Canvas Animation ライブラリ
 * [Algorithm Ink](http://azarask.in/projects/algorithm-ink/)
@@ -89,6 +107,8 @@
 * [JavaScript InfoVis Toolkit](http://thejit.org/) - データの可視化
 
 ## SVG
+SVG を使っていろいろ描く
+
 * [Raphaël](http://raphaeljs.com/) - JavaScript から簡単に SVG を生成
  * [gRaphaël](http://g.raphaeljs.com/) - グラフ描画機能を追加
  * ex: [Nissan Leaf](http://www.nissanusa.com/leaf-electric-car/)
@@ -96,6 +116,8 @@
 * [Highcharts.js](www.highcharts.com) - インタラクティブグラフを生成
 
 ## WebGL
+WebGL を使っていろいろ描く
+
 * [SceneJS](http://scenejs.org/) - JSON ベースの API で 3D 操作 使いやすい
 * [GLGE](http://www.glge.org/) - WebGL の Wrapper API かなり高機能な模様
 * [Three.js](https://github.com/mrdoob/three.js) - Canvas2D でも WebGL でも
@@ -119,6 +141,8 @@
 * [HTML5 Boilerplate](http://html5boilerplate.com/) - HTML5 サイトの定型文
 
 ## Web App Framework
+Web アプリケーション開発用のフレームワーク
+
 * [Cappuccino](http://objective-j.org/)
 * [Sproutcore](http://www.sproutcore.com/)
  * [Facebook が開発元の Strobe を買収](http://blog.strobecorp.com/?p=304)
@@ -126,11 +150,15 @@
 * [Ample SDK](http://www.amplesdk.com/)
 
 ## Mobile App Framework
+モバイルサイトやモバイルアプリケーション開発用のフレームワーク
+
 * [jQuery Mobile](http://jquerymobile.com/)
 * [Sencha Touch](http://www.sencha.com/products/touch/)
 * [jQTouch](http://www.jqtouch.com/)
 
 ## Game Framework
+Web ゲーム開発に特化したフレームワーク
+
 * [Aves Game Engine](http://www.dextrose.com/en/projects/aves-engine) - Social ゲームエンジン
 * [Impact](http://impactjs.com/) - 高速を売りとしている商用フレームワーク ($99)
 * [Rocket Engine](http://rocketpack.fi/engine/) - Disney が開発元を買収したことで有名
@@ -138,14 +166,17 @@
 * [enchant.js](http://enchantjs.com/ja/) - [日本企業 UEI が開発元](http://www.uei.co.jp/info/press/press-2011/press-20110418/)
  * [9leap](http://9leap.net/) - enchart.js 使ったアプリが公開されている
 
-
 ## Native App Framework
+iOS や Android などのモバイル向けネイティブアプリを開発するツール
+
 * [Titanium Mobile](http://www.appcelerator.com/products/titanium-mobile- application-development/) - iOS/Android 専用
 * [PhoneGap](http://phonegap.com/) - iOS/Android 以外に BlackBerry なども
  * [Adobe が開発元 Nitobi を買収](http://www.adobe.com/jp/aboutadobe/pressroom/pressreleases/20111004_AdobeAquiresNitobi.html)
  * [Apache プロジェクトに](http://wiki.phonegap.com/w/page/46311152/apache-callback-proposal)
 
 ## Authoring Tools
+Web 標準を何かしらサポートするオーサリングツール
+
 * [Adobe Edge](http://labs.adobe.com/technologies/edge/) - プレビュー版公開中の HTML5 オーサリングツール
  * [公開前の紹介ビデオ](http://tv.adobe.com/watch/adc-presents/preview-of-the- edge-prototype-tool-for-html5-/)
 * [Google Web Toolkit](http://code.google.com/intl/ja/webtoolkit/) and [Incubator](http://code.google.com/p/google-web-toolkit-incubator/) 
@@ -158,6 +189,8 @@
  * [2011/11 Apache プロジェクトにすると発表](http://blogs.adobe.com/flex/2011/11/your-questions-about-flex.html)
 
 ## Debug
+デバッグ関連ツールとか
+
 * [Firebug](http://getfirebug.com/)
  * [Firebug Extensions](http://getfirebug.com/wiki/index.php/Firebug_Extensions)
  * [ChromeBug](http://getfirebug.com/wiki/index.php/Chromebug) - 拡張機能デバッグ
@@ -171,6 +204,8 @@
 * [Socket Bug](http://socketbug.com/) - Mobile Web のデバッグ
 
 ## Converter
+非 Web 標準から Web 標準に変換するツール
+
 * Flash to HTML/CSS
  * [Google Swiffy](http://www.google.com/doubleclick/studio/swiffy/) - SWF 8 と ActionScript 2.0 の一部を変換、SVG 利用
  * (Swiffy Extension for Flash Pro](http://www.google.com/doubleclick/studio/swiffy/extension.html)
@@ -186,5 +221,7 @@
  * [Orto - Java MIDP on HTML5 and Flash](http://blog.orto-app.com/) - 携帯向け Java ゲームを Web で  
 
 ## Links
+ライブラリリンク集とか
+
 * 後方互換ライブラリリスト https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-Browser-Polyfills
 * JS ゲームエンジンリスト https://gist.github.com/768272
