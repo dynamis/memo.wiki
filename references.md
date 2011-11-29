@@ -1,7 +1,7 @@
 ブラウザ、Web 標準関連リファレンス集(個人的な気まぐれメモ)です。  
 
 [dynamis](http://dynamis.jp/) の過去のプレゼンスライドは [Slideshare](http://www.slideshare.net/dynamis/presentations) をご覧ください。  
-[ツールやライブラリ](https://github.com/dynamis/memo/wiki/library)、[セキュリティやプライバシー](https://github.com/dynamis/memo/wiki/security)についてはそれぞれ個別のページを参照してください。
+[ツールやライブラリ](https://github.com/dynamis/memo/wiki/library)、[セキュリティやプライバシー](https://github.com/dynamis/memo/wiki/security)、[業界の歴史](https://github.com/dynamis/memo/wiki/history) についてはそれぞれ個別のページを参照してください。
 
 間違いの指摘などは [Twitter](https://twitter.com/#!/dynamitter) や [Facebook](https://www.facebook.com/dynamis) などでお願いします。m(_ _)m
 
