@@ -16,17 +16,11 @@
   [Ash プロジェクトテスト募集](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
 * Mobile https://wiki.mozilla.org/Features/Mobile
  * [Flash](https://wiki.mozilla.org/Fennec/Features/Plugins),
-   [Tablet UI](https://wiki.mozilla.org/Fennec/Features/TabletUI),
    [Readability](https://wiki.mozilla.org/Fennec/Features/readability),
    [App Tab, App Cache](https://wiki.mozilla.org/Fennec/Features/appcache),
    [Multi touch](https://wiki.mozilla.org/Fennec/Features/multitouch),
    [perf](https://wiki.mozilla.org/Fennec/Features/perf),
    [memory](https://wiki.mozilla.org/Fennec/Features/mem)   
-* Native UI https://wiki.mozilla.org/Fennec/NativeUI 
- * [birch](http://hg.mozilla.org/projects/birch)
- * [Tinderbox ビルド](https://ftp.mozilla.org/pub/mozilla.org/mobile/tinderbox-builds/birch-android/)
- * [birch Nightly ビルド](http://ftp.mozilla.org/pub/mozilla.org/mobile/nightly/latest-birch-android/)
-
 * Firefox Widget https://wiki.mozilla.org/Features/Mobile/Android_Firefox_Widget
 * Platform https://wiki.mozilla.org/Features/Platform
  * [Mac Installer](https://wiki.mozilla.org/Improved_Mac_installer),
@@ -43,6 +37,7 @@
 
 * WebDev:
  * [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
+ * [PC 版カメラ UI モック](http://people.mozilla.com/~jboriss/specs/first_spec.png)
 
 * [Video](http://msujaws.wordpress.com/2011/10/07/enhancements-for-html5-videos-in-firefox/): ビデオコントロールにフルスクリーンボタン、自動再生でないビデオ中央に再生ボタン
 * Memory: 
@@ -75,11 +70,15 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0
 https://developer.mozilla.org/en/Firefox_11_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0  
 
+* [Native UI](https://wiki.mozilla.org/Fennec/NativeUI) - [birch ブランチ](http://hg.mozilla.org/projects/birch) 導入と UI 刷新
+ * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html)
+
 * Memory: [JSObject の使用メモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=687788)？,
   [JSFunction のメモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697537)？
 * JS Engine: [TraceMonkey よ永遠に](https://bugzilla.mozilla.org/show_bug.cgi?id=698201) - JS エンジンのバイナリサイズが 0.5MB 小さくなった...
 * Devtools: [Style Editor の同梱](https://bugzilla.mozilla.org/show_bug.cgi?id=583041)
 * WebDev: [outerHTML サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=92264)
+* WebAPI: [Vibrator API](https://bugzilla.mozilla.org/show_bug.cgi?id=679966) - [demo](http://people.mozilla.org/~jhammink/webapi_test_pages/VibratorAPIdemo.html)
 
 ## <a id="firefox10"/> Firefox 10.0 = ESR 1? (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
@@ -108,7 +107,7 @@ http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/
   HTML5 \<dbi> 要素と CSS unicode-bide: isolate サポート
 * Indexed DB: setVersion API 変更の他いろいろ更新、対応
 * WebGL: [アンチエイリアシング](https://bugzilla.mozilla.org/show_bug.cgi?id=615976)
-* WebAPI: [Battery Status Events](http://www.w3.org/TR/battery-status/) に[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=678694)
+* WebAPI: [Battery Status Events](http://www.w3.org/TR/battery-status/) に[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=678694) - [demo](http://people.mozilla.org/~jhammink/webapi_test_pages/BatteryAPIdemo.html)
 * Network: [SPDY プロトコル対応(デフォルトオフ)](https://bugzilla.mozilla.org/show_bug.cgi?id=528288)？,
  [Windows 再び network.http.max-connections=256?](https://bugzilla.mozilla.org/show_bug.cgi?id=692260)
 
