@@ -52,6 +52,8 @@
 * Firesheep - 公衆無線 LAN でセッションハイジャックするツールをアドオン形式で配布
  * http://codebutler.github.com/firesheep/
  * Mozilla のコメント http://mozilla.jp/blog/entry/6036/ [原文](http://blog.mozilla.com/security/2010/10/27/cooling-down-the-firesheep/)
+ * 対策はサイト側がちゃんと HSTS を使うこと、
+ * Firefox 3.6 では ForceTLS なども https://addons.mozilla.org/ja/firefox/addon/force-tls/
 
 ## DNSSEC
 * https://wiki.mozilla.org/Security/DNSSEC-TLS-details
