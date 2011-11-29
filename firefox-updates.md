@@ -75,6 +75,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 * WebDev: [outerHTML サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=92264)
 * WebAPI: [Vibrator API](https://bugzilla.mozilla.org/show_bug.cgi?id=679966) - [demo](http://people.mozilla.org/~jhammink/webapi_test_pages/VibratorAPIdemo.html)
 
+* other: [hang-detector](https://bugzilla.mozilla.org/show_bug.cgi?id=429592)
+
 ## <a id="firefox10"/> Firefox 10.0 = ESR 1? (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
@@ -86,7 +88,7 @@ http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/
  * 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
  * 検証期間については初期提案と同じく最短で 24 週間
 
-* [**Silent Update**](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)？
+* Silent Update: [Windows の UAC ダイアログを無くす](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)、[更新の進捗ダイアログ無くす](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
 * Addons: [**アドオンがデフォルト互換に**](http://theunfocused.net/2011/11/19/solving-firefoxs-add-on-compatibility-problem/) - 現在設定で無効化されてるが問題なければ有効化される
 * UI: **進むボタンが[オフの時は非表示に](http://mozillalinks.org/2011/11/forward-button-to-become-optional-in-firefox/)**
 * Sync: [セットアップ UI の改善](https://bugzilla.mozilla.org/show_bug.cgi?id=589980)
