@@ -48,6 +48,11 @@
  * Opt Out Cookie も当初は有効期限一ヶ月しかない。修正後も1年だけ。 http://d.hatena.ne.jp/xenoma/20081213/livedoor_ad4U
 * 楽天ぴたっとアド、サービス終了後すぐにドメイン放棄して勝手なスクリプト入れられる http://pitatto.rakuten.co.jp/
 
+## WiFi Network
+* Firesheep - 公衆無線 LAN でセッションハイジャックするツールをアドオン形式で配布
+ * http://codebutler.github.com/firesheep/
+ * Mozilla のコメント http://mozilla.jp/blog/entry/6036/ [原文](http://blog.mozilla.com/security/2010/10/27/cooling-down-the-firesheep/)
+
 ## DNSSEC
 * https://wiki.mozilla.org/Security/DNSSEC-TLS-details
 
