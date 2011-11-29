@@ -101,6 +101,7 @@ Canvas を使っていろいろ描く
 
 * [Processing.js](http://processingjs.org/) - Canvas/WebGL で Processing 言語
 * [cake.js](http://code.google.com/p/cakejs/) - Canvas Animation ライブラリ
+* [EaselJS](http://easeljs.com/) - Canvas ライブラリ。アニメーションその他
 * [Algorithm Ink](http://azarask.in/projects/algorithm-ink/)
  * [ContextFree.js](http://code.google.com/p/contextfree/source/browse/trunk/contextfree.js)
 * [graph.tk](http://graph.tk/) - 数式を Canvas に描画する
