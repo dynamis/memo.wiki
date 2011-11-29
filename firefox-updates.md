@@ -147,6 +147,7 @@ http://hacks.mozilla.org/2011/09/introducing-aurora-9/
 * Android WebDev: [**Camera Capture**](http://jsbin.com/iwerow/27/),
   [HTML5 Forms](http://lucasr.org/2011/09/20/html5-form-validation-in-firefox-mobile/) [Validation UI](https://bugzilla.mozilla.org/show_bug.cgi?id=605365)
 * Android Perf: 起動時の Java Native UI
+* [Amazon App Store](http://www.amazon.com/mobile-apps/b?ie=UTF8&node=2350149011) でも提供予定？
 
 ## <a id="firefox8"/> Firefox 8 (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
