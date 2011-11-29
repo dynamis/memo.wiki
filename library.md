@@ -75,6 +75,7 @@ Web フォント周りのサービスやツール
 * [uupaa.js](http://d.hatena.ne.jp/uupaa/searchdiary?word=*%5Buupaa.js%5D) - Canvas なとどいろいろ対応
  * [uuCanvas](http://uupaa-js-spinoff.googlecode.com/svn/trunk/uuCanvas.js/README.htm) - Canvas 対応のみ版
 * [Popcorn.js](http://popcornjs.org/) - ビデオと他のコンテンツを連携させるのに便利なライブラリ
+ * [Popcorn Maker](http://mozillapopcorn.org/maker/) - Popcorn ビデオ編集環境
 * [jsmad](https://github.com/nddrylliog/jsmad) - MP3 Decoder
  * [jsmad.org](http://jsmad.org/) - jsmad のデモサイト
 * [Broadway.js](https://github.com/mbebenita/Broadway) - H.264 Decoder
