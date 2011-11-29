@@ -16,6 +16,7 @@ SunSpider 0.9.1: http://www2.webkit.org/perf/sunspider/sunspider.html
 SunSpider 0.9.1x50: http://sunspider-mod.googlecode.com/svn/data/hosted/sunspider.html   
 V8 Bench v6: http://v8.googlecode.com/svn/data/benchmarks/v6/run.html   
 Dromaeo: http://dromaeo.com/   
+Spinning Balls: http://v8.googlecode.com/svn/branches/bleeding_edge/benchmarks/spinning-balls/index.html
 
 ## <a id="ms">MS Demo</a>
 FishIETank: http://ie.microsoft.com/testdrive/Performance/FishIETank/Default.html  
