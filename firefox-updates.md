@@ -11,8 +11,6 @@
    [50ms Assert](https://wiki.mozilla.org/Firefox/Features/50ms_ASSERT),
    [Panel Base Download Manager](https://wiki.mozilla.org/User:P.A./Panel-based_Download_Manager),   
 * [Silent Update](https://wiki.mozilla.org/Silent_Update),
-  [Slient Update What's New](https://wiki.mozilla.org/Silent_Update_whatsnew),
-  [Windows で OS の確認ダイアログを無くす](https://wiki.mozilla.org/Silent_Update_OS_Dialogs),
   [Ash プロジェクトテスト募集](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
 * Mobile https://wiki.mozilla.org/Features/Mobile
  * [Flash](https://wiki.mozilla.org/Fennec/Features/Plugins),
@@ -88,6 +86,8 @@ http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/
  * 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
  * 検証期間については初期提案と同じく最短で 24 週間
 
+* [**Silent Update**](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)？
+* Addons: [**アドオンがデフォルト互換に**](http://theunfocused.net/2011/11/19/solving-firefoxs-add-on-compatibility-problem/) - 現在設定で無効化されてるが問題なければ有効化される
 * UI: **進むボタンが[オフの時は非表示に](http://mozillalinks.org/2011/11/forward-button-to-become-optional-in-firefox/)**
 * Sync: [セットアップ UI の改善](https://bugzilla.mozilla.org/show_bug.cgi?id=589980)
 * Video: **スクリーンキャプチャ**と[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
