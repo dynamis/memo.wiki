@@ -40,19 +40,15 @@
  * [PC 版カメラ UI モック](http://people.mozilla.com/~jboriss/specs/first_spec.png)
 
 * [Video](http://msujaws.wordpress.com/2011/10/07/enhancements-for-html5-videos-in-firefox/): ビデオコントロールにフルスクリーンボタン、自動再生でないビデオ中央に再生ボタン
-* Memory: 
+* Memory (Memshrink Project): 
  * 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189)
  * [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
  * [32bit で収まる要素だけの配列は 32bit 配列に](https://bugzilla.mozilla.org/show_bug.cgi?id=689745)
+* Responsiveness ([Snappy Project](https://wiki.mozilla.org/Performance/Snappy)):
+ * ...
 * Addons: 
  * [独自配布アドオンも含めてデフォルト互換に](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible) - バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
-
-* [Extended Support Release](https://wiki.mozilla.org/Enterprise/Firefox/ExtendedSupport:Proposal)
- * 初期提案: 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョン = 42 週間サポート
- * 更新前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 (2+2)*6=24 週間
- * 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
- * 検証期間については初期提案と同じく最短で 24 週間
 
 * JS Engline [IonMonkey](https://bugzilla.mozilla.org/show_bug.cgi?id=650180)
 
@@ -84,6 +80,12 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/   
+
+* [Extended Support Release](https://wiki.mozilla.org/Enterprise/Firefox/ExtendedSupport:Proposal)
+ * 初期提案: 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョン = 42 週間サポート
+ * 更新前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 (2+2)*6=24 週間
+ * 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
+ * 検証期間については初期提案と同じく最短で 24 週間
 
 * UI: 進むボタンが[オフの時は非表示に](http://mozillalinks.org/2011/11/forward-button-to-become-optional-in-firefox/)
 * Sync: [セットアップ UI の改善](https://bugzilla.mozilla.org/show_bug.cgi?id=589980)
