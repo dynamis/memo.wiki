@@ -35,9 +35,10 @@
 * Firefox Home https://wiki.mozilla.org/Features/Firefox_Home
 * Devtools http://mozilla.github.com/devtools/status/
 
-* WebDev:
+* WebDev & Web API:
  * [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
  * [PC 版カメラ UI モック](http://people.mozilla.com/~jboriss/specs/first_spec.png)
+ * [11 月時点の Web API 対応まとめ](http://johnhammink.blogspot.com/2011/11/lets-have-look-at-some-recently-landed.html)
 
 * [Video](http://msujaws.wordpress.com/2011/10/07/enhancements-for-html5-videos-in-firefox/): ビデオコントロールにフルスクリーンボタン、自動再生でないビデオ中央に再生ボタン
 * Memory (Memshrink Project): 
