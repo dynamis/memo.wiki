@@ -85,5 +85,55 @@ W3C 側が互換性を捨てた再出発は無理だと認める。この頃に�
 ### 2010
 ### 2011
 * W3C HTML5最終草案を予定
+* jQuery Standards Team 発足 http://blog.jquery.com/2011/10/24/announcing-the-jquery-standards-team/
 
+***
+## jQuery History
+### 2006
+* 2006/01/14	jQuery 発表 http://ejohn.org/blog/bar-camp-nyc/ http://barcamp.org/BarCampNYC  
+* 2006/06/30	jQuery 1.0a http://blog.jquery.com/2006/06/30/jquery-10-alpha-release/  
+ * 当初から API Docs があった。(Dojo/Prototypeには2007までない)
+* 2006/08/26	jQuery 1.0 http://blog.jquery.com/2006/08/26/jquery-10/
 
+### 2007
+* 2007/01/14	jQuery 1.1 http://blog.jquery.com/2007/01/14/jquery-birthday-11-new-site-new-docs/
+* 2007/09/10	jQuery 1.2 http://blog.jquery.com/2007/09/10/jquery-12-jqueryextendawesome/ http://docs.jquery.com/Release:jQuery_1.2
+* 2007/09/17	jQuery UI 発表 http://blog.jquery.com/2007/09/17/jquery-ui-interactions-and-widgets/
+* 2007/11	GoogleがGoogle Codeのデザイン刷新時にjQueryを採用 http://blog.jquery.com/2007/11/02/google-using-jquery/ 
+
+### 2008
+* 2008/09/28	MS が Visual Studio に IntelliSense サポートを表明 http://weblogs.asp.net/scottgu/archive/2008/09/28/jquery-and-microsoft.aspx
+ * MS & NokiaのjQueryサポート http://blog.jquery.com/2008/09/28/jquery-microsoft-nokia/
+
+### 2009
+* 2009/01/14	jQuery 1.3 http://docs.jquery.com/Release:jQuery_1.3
+* 2009/01/21	jQuery 1.3.1 http://docs.jquery.com/Release:jQuery_1.3.1
+* 2009/02/20	http://docs.jquery.com/Release:jQuery_1.3.2
+
+### 2010
+* 2010/03	MS が jQuery を primary technology にすると MIX にて表明 http://stephenwalther.com/blog/archive/2010/03/16/microsoft-jquery-and-templating.aspx
+* 2010/01/14	jQuery 1.4 http://jquery14.com/day-01/jquery-14
+ * faster .css() .attr()
+* 2010/05/19	AdobeがGoogle I/0にてHTML5サポートを表明
+* 2010/08/11	jQuery Mobile Project Announce http://jquerymobile.com/blog/2010/08/11/announcing-the-jquery-mobile-project/
+* 2010/10/16	jQuery Mobile Alpha 1 http://jquerymobile.com/blog/2010/10/16/jquery-mobile-alpha-1-released/
+* 2010/10/25	Adobe が HTML5+CSS3+jQuery オーサリングツール Edge のプロトタイプを Adobe Max で披露、jQuery Mobile 対応も表明
+
+### 2011
+* 2011/01/31	jQuery 1.5 http://blog.jquery.com/2011/01/31/jquery-15-released/
+ * .ajax rewrite, Deferred, .sub(), faster traversal .children() .prev() .next(), UglifyJS 採用
+* 2011/04	Dreamweaver CS 5.5 で jQuery Mobile に対応 (PhoneGapも)
+* 2011/05/03	jQuery 1.6 http://blog.jquery.com/2011/05/03/jquery-16-released/
+* 2011/05/13	jQuery 1.6.1 http://blog.jquery.com/2011/05/12/jquery-1-6-1-released/
+ * .prop(), .attr() 挙動変更
+* 2011/06/20	jQuery Mobile Beta 1 http://jquerymobile.com/blog/2011/06/20/jquery-mobile-beta-1-released/
+* 2011/06/30	jQuery 1.6.2 http://blog.jquery.com/2011/06/30/jquery-162-released/
+* 2011/08/03	jQuery Mobile Beta 2 http://jquerymobile.com/blog/2011/08/03/jquery-mobile-beta-2-released/
+* 2011/09/01	jQuery 1.6.3 http://blog.jquery.com/2011/09/01/jquery-1-6-3-released/
+* 2011/09/08	jQuery Mobile Beta 3 http://jquerymobile.com/blog/2011/09/08/jquery-mobile-beta-3-released/
+* 2011/09/12	jQuery 1.6.4 http://blog.jquery.com/2011/09/12/jquery-1-6-4-released/
+* 2011/09/28	jQuery 1.7b1 http://blog.jquery.com/2011/09/28/jquery-1-7-beta-1-released/
+ * .on(), .off() 追加 - bind(), live(), delegate() などに別れていたのを統一APIで扱えるようになって楽。Nodeとも類似API
+* 2011/09/29	jQuery Mobile 1.0 RC1 http://jquerymobile.com/blog/2011/09/29/jquery-mobile-1-0rc1-released/
+* 2011/10/13	jQuery 1.7b2 http://blog.jquery.com/2011/10/13/jquery-1-7-beta-2-released/
+* 2011/10/19	jQuery Mobile 1.0 RC2 http://jquerymobile.com/blog/2011/10/19/jquery-mobile-1-0rc2-released/
