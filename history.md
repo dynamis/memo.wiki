@@ -1,5 +1,5 @@
-## HTML5 History Memo
-### 参照:
+## HTML5 History
+### 参考ドキュメント:
 * [Dive Into HTML5](http://diveintohtml5.info/past.html)
 * [Interview with Ian Hickson](http://www.webstandards.org/2009/05/13/interview-with-ian-hickson-editor-of-the-html-5-specification/)
 * [HTML WG Wiki - History](http://www.w3.org/html/wg/wiki/History)
