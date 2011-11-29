@@ -81,15 +81,15 @@ https://developer.mozilla.org/en/Firefox_10_for_developers
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/   
 
-* [Extended Support Release](https://wiki.mozilla.org/Enterprise/Firefox/ExtendedSupport:Proposal)
+* [**Extended Support Release**](https://wiki.mozilla.org/Enterprise/Firefox/ExtendedSupport:Proposal)
  * 初期提案: 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョン = 42 週間サポート
  * 更新前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 (2+2)*6=24 週間
  * 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
  * 検証期間については初期提案と同じく最短で 24 週間
 
-* UI: 進むボタンが[オフの時は非表示に](http://mozillalinks.org/2011/11/forward-button-to-become-optional-in-firefox/)
+* UI: **進むボタンが[オフの時は非表示に](http://mozillalinks.org/2011/11/forward-button-to-become-optional-in-firefox/)**
 * Sync: [セットアップ UI の改善](https://bugzilla.mozilla.org/show_bug.cgi?id=589980)
-* Video: スクリーンキャプチャと[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
+* Video: **スクリーンキャプチャ**と[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
 * Memory: [jemalloc on Mac 10.6](https://bugzilla.mozilla.org/show_bug.cgi?id=414946),
   [正規表現遅延コンパイル](https://bugzilla.mozilla.org/show_bug.cgi?id=673188),
   [nsTArray](https://developer.mozilla.org/en/XPCOM_array_guide#nsTArray.3CT.3E) を [nsAutoTArray にして malloc 削減](https://bugzilla.mozilla.org/show_bug.cgi?id=681755),
@@ -97,16 +97,17 @@ http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/
   Tracing を [Chrome でも無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=693815)、[ビルドもしない](https://bugzilla.mozilla.org/show_bug.cgi?id=697666)
 * Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025)
 * Startup: [終了時にアップデート](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)
-* DevTools: Inspect 機能の実装 - [Highlighter](https://wiki.mozilla.org/DevTools/Features/Highlighter) + [CSS Rules View](https://wiki.mozilla.org/DevTools/Features/RulesView) + [Style Inspector](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596),
+* DevTools: **Inspect** 機能の実装 - [Highlighter](https://wiki.mozilla.org/DevTools/Features/Highlighter) + [CSS Rules View](https://wiki.mozilla.org/DevTools/Features/RulesView) + [Style Inspector](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596),
   [Code Editor](https://wiki.mozilla.org/DevTools/Features/CodeEditor),
   [console.time & console.timeEnd](https://bugzilla.mozilla.org/show_bug.cgi?id=658368),
 * CSS: [**3D Transform**](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
-* Workers: [Worker(dataURL) が可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=699857) 
-* WebDev: [mouseenter/leave イベント](https://bugzilla.mozilla.org/show_bug.cgi?id=432698),
+* Workers: [**Worker(dataURL)** が可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=699857) 
+* WebDev: [**mouseenter/leave イベント**](https://bugzilla.mozilla.org/show_bug.cgi?id=432698),
   [**Full Screen API**](http://blog.pearce.org.nz/2011/11/firefoxs-html-full-screen-api-enabled.html),
   [createProcessingInstruction](https://developer.mozilla.org/en/DOM/document.createProcessingInstruction), 
   [HTML5 Visibility API](https://developer.mozilla.org/en/DOM/Using_the_Page_Visibility_API),
   HTML5 \<dbi> 要素と CSS unicode-bide: isolate サポート
+* DevTools: **Eclipse Orion の統合**
 * Indexed DB: setVersion API 変更の他いろいろ更新、対応
 * WebGL: [アンチエイリアシング](https://bugzilla.mozilla.org/show_bug.cgi?id=615976)
 * WebAPI: [Battery Status Events](http://www.w3.org/TR/battery-status/) に[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=678694) - [demo](http://people.mozilla.org/~jhammink/webapi_test_pages/BatteryAPIdemo.html)
@@ -131,8 +132,7 @@ http://hacks.mozilla.org/2011/09/introducing-aurora-9/
 * Perf: **Type Inference** (同時に Tracing は Content で無効に), [chunked XHR](https://bugzilla.mozilla.org/show_bug.cgi?id=687087),
   [画像表示時のみデコード](https://bugzilla.mozilla.org/show_bug.cgi?id=573583)
 * Memory: [NSPR でのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=676457)
-* DevTools: **Eclipse Orion の統合**,
-  [console.group/groupEnd/groupCollapsed](https://bugzilla.mozilla.org/show_bug.cgi?id=664131)
+* DevTools: [console.group/groupEnd/groupCollapsed](https://bugzilla.mozilla.org/show_bug.cgi?id=664131)
 * Multimedia: [Media Fragment URI](https://bugzilla.mozilla.org/show_bug.cgi?id=648595)
 
 * CSS: [**font-stretch** for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512)
