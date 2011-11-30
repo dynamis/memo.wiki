@@ -32,6 +32,12 @@
 
 * Flash Mobile Penetration http://www.adobe.com/products/flashplatformruntimes/statistics.displayTab2.html
 
+## Library Usage
+* JavaScript ライブラリ使用率 http://w3techs.com/technologies/history_overview/javascript_library/all
+* JavaScript ライブラリのシェア http://w3techs.com/technologies/history_overview/javascript_library
+* jQuery 使用率 http://trends.builtwith.com/javascript/jQuery
+* Web の統計いろいろ。Flash 利用率含む http://httparchive.org/interesting.php
+
 ## ユーザインターフェイス
 * Firefox Heatmap https://heatmap.mozillalabs.com/
  * Firefox 3.6 - Main Window http://blog.mozilla.com/metrics/2010/07/01/firefox-main-window-study-a-heatmap-visualization/ https://heatmap.mozillalabs.com/mozmetrics/
