@@ -21,6 +21,11 @@
 * [pyjamas (Python)](http://pyjs.org/)
 * [dart](http://www.dartlang.org/)
 
+* [emscripten](https://github.com/kripken/emscripten/wiki) - LLVM-to-JavaScript コンパイラ
+ * [Lua Interpreter](http://syntensity.com/static/lua.html)
+ * [speak.js](http://syntensity.com/static/espeak.html)
+* [llvm-js-backend](https://github.com/dmlap/llvm-js-backend) - もう一つの LLVM-to-JavaScript
+
 ## CSS
 CSS 周りのツールとか(膨大にありすぎるので適当...)
 
