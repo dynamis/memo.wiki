@@ -215,7 +215,7 @@ GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07
 * Web Console: コンソールを開く前の console.log() も記録され開いたときに表示
 
 * CSS: **text-overflow: ellipsis**
-* JS: [Navigation Timing](https://bugzilla.mozilla.org/show_bug.cgi?id=570341) (Web Timing, window.performance.timing) - IE9/Chrome 実装済み
+* JS: [Navigation Timing](http://www.w3.org/TR/navigation-timing/) (Web Timing, window.performance.timing) に[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=570341) - IE9/Chrome 実装済み
 * WebSocket: [ietf-10](https://bugzilla.mozilla.org/show_bug.cgi?id=663871) (MozWebSocket, 08~10 互換)
 * File: [FileReader.readAsArrayBuffer()](https://bugzilla.mozilla.org/show_bug.cgi?id=632255)
 * IPv6: [happy eyeballs](https://bugzilla.mozilla.org/show_bug.cgi?id=621558) (IPv6/IPv4 dual stackでの長時間タイムアウト防止) -> 問題あり[デフォルト無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=679090)
