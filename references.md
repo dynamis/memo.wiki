@@ -77,6 +77,13 @@ Web API 関連
  * http://wiki.ecmascript.org/doku.php?id=harmony:weak_maps
  * https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/WeakMap
  * mooz さんの解説 http://d.hatena.ne.jp/mooz/20111002/p1
+* Declaration
+ * http://d.hatena.ne.jp/Constellation/20111201/1322678350
+
+* 構文
+ * ECMAScript 6th の構文をまとめてみた http://d.hatena.ne.jp/teramako/20111004/p1
+ * ECMAScript 6th 2011-11-07 Draft http://d.hatena.ne.jp/teramako/20111110/p1
+ * js.next parser http://constellation.github.com/iv/js/es.next.html
 
 * WebCL
  * http://webcl.nokiaresearch.com/
