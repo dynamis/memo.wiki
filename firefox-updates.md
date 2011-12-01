@@ -288,7 +288,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0
 
 * HTML: **Parser**, sections, \<video preload>, \<video bufferd>
 * Forms: :invalid, :valid, :required, :optional 
-* CSS: **Transitions**, -moz-calc(), -moz-element(), :-moz-any
+* CSS: *OpenType Features* ([-moz-font-features-settings](https://dev.mozilla.jp/hacksmozillaorg/firefox-4-font-feature-support/)), **Transitions**, -moz-calc(), -moz-element(), :-moz-any
 * Multimedia: **WebGL**, **WebM**
 * WebSocket hixie-86 (default off)
 * Security: **CSP**,
