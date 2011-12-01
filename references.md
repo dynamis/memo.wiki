@@ -77,7 +77,7 @@ Web API 関連
  * http://wiki.ecmascript.org/doku.php?id=harmony:weak_maps
  * https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/WeakMap
  * mooz さんの解説 http://d.hatena.ne.jp/mooz/20111002/p1
-* Declaration
+* Declaration & Const
  * http://d.hatena.ne.jp/Constellation/20111201/1322678350
 
 * 構文
