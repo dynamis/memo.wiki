@@ -138,7 +138,8 @@ http://hacks.mozilla.org/2011/09/introducing-aurora-9/
 * DevTools: [console.group/groupEnd/groupCollapsed](https://bugzilla.mozilla.org/show_bug.cgi?id=664131)
 * Multimedia: [Media Fragment URI](https://bugzilla.mozilla.org/show_bug.cgi?id=648595)
 
-* CSS: [**font-stretch** for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512)
+* CSS: [**font-stretch** for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512),
+  [text-overflow](https://developer.mozilla.org/en/CSS/text-overflow) の Two Value Syntax と Custom String
 * WebDev: **navigator.doNotTrack プロパティ**,
   [document.caretPositionFromPoint](https://bugzilla.mozilla.org/show_bug.cgi?id=654352),
   [Node.contains()](https://bugzilla.mozilla.org/show_bug.cgi?id=683852), [Node.parentElement](https://bugzilla.mozilla.org/show_bug.cgi?id=685798),
