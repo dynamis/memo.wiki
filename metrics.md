@@ -12,6 +12,16 @@
 
 * Browsers & Flash Adaption Rate http://www.netmagazine.com/node/1465
 
+## Mail Share
+* 2008 ITpro「電子メールの受信方法に関する調査」 http://itpro.nikkeibp.co.jp/article/Research/20080910/314471/
+ * Outlook Express 22.0, Outlook 21.5, Thunderbird 11.5, Becky 11.3, Web 7.0 ... 1781人
+* 2011 ビジネスメール実態調査 (Webアンケート) http://www.sc-p.jp/news/11/000723.html
+ * Gmail 33.0, Outlook Express 26.7, Outlook 22.9, Thunderbird 11.8, Becky 9.5 ... 1000人
+* 2009 (CLUB BBQの会員) http://release.center.jp/2009/02/1902.html
+ * Outlook Express / Windows Mail 40.1, Outlook 20.0, Becky 16.0, Thunderbird 13.9 ... 458人
+
+* 日本は 4 番目に Thunderbird ユーザが多い http://blog.mozilla.com/thunderbird/2011/11/30/thunderbird-survey-results/
+
 ## Internet & Web Services
 * Internet Trends 2011 http://www.scribd.com/doc/69309864/KPCB-Internet-Trends-2011
 
