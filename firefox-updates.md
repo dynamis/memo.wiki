@@ -65,8 +65,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0
 https://developer.mozilla.org/en/Firefox_11_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0  
 
-* [Native UI](https://wiki.mozilla.org/Fennec/NativeUI) - [birch ブランチ](http://hg.mozilla.org/projects/birch) 導入と UI 刷新
- * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html)
+* [Chrome データインポート](https://bugzilla.mozilla.org/show_bug.cgi?id=505192)
 
 * Memory: [JSObject の使用メモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=687788)？,
   [JSFunction のメモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697537)？
@@ -74,10 +73,11 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 * Devtools: [Style Editor の同梱](https://bugzilla.mozilla.org/show_bug.cgi?id=583041)
 * WebDev: [outerHTML サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=92264)
 * WebAPI: [Vibrator API](https://bugzilla.mozilla.org/show_bug.cgi?id=679966) - [demo](http://people.mozilla.org/~jhammink/webapi_test_pages/VibratorAPIdemo.html)
-
 * Network: [SPDY プロトコル対応(デフォルトオフ)](https://bugzilla.mozilla.org/show_bug.cgi?id=528288) network.http.spdy.enabled=true で有効化
-
 * other: [hang-detector](https://bugzilla.mozilla.org/show_bug.cgi?id=429592)
+
+* Android: [Native UI](https://wiki.mozilla.org/Fennec/NativeUI) - [birch ブランチ](http://hg.mozilla.org/projects/birch) 導入と UI 刷新
+ * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html)
 
 ## <a id="firefox10"/> Firefox 10.0 = ESR 1? (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
