@@ -67,11 +67,14 @@ Web フォント周りのサービスやツール
 
 * [Socket.io](http://socket.io/) - WebSocket と代替技術を共通 API で操作する双方向通信サポート API
 
-## Crypt
+## Security, Crypt
 暗号化関連
 
 * [Stanford Javascript Crypto Library](http://bitwiseshiftleft.github.com/sjcl/)   
 * [GPG4Browser](http://gpg4browsers.recurity.com/) - PGP の JS 実装
+
+* [reCAPTCHA](http://www.google.com/recaptcha)
+ * [reCAPTCHA の無茶ぶりとその理由](http://d.hatena.ne.jp/mashabow/20110930/1317400512)
 
 ## Multimedia
 画像、音声、動画などのツールやライブラリ
