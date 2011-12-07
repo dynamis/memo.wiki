@@ -76,7 +76,7 @@ Web フォント周りのサービスやツール
 * [reCAPTCHA](http://www.google.com/recaptcha)
  * [reCAPTCHA の無茶ぶりとその理由](http://d.hatena.ne.jp/mashabow/20110930/1317400512)
 
-* [allow any origin](http://allow-any-origin.appspot.com/) - 任意コンテンツに Access-Control-Allow-Origin: * 付与
+* [allow any origin](http://allow-any-origin.appspot.com/) - XHRv2 Public Proxy. 任意コンテンツに Access-Control-Allow-Origin: * 付与
 
 ## Multimedia
 画像、音声、動画などのツールやライブラリ
