@@ -91,6 +91,10 @@ Web フォント周りのサービスやツール
 * [Broadway.js](https://github.com/mbebenita/Broadway) - H.264 Decoder
  * [demo](http://mbebenita.github.com/Broadway/broadway.html) - Broardway.js のデモ
 
+* [ffmpeg](http://www.ffmpeg.org/)
+ * ffmpeg -i video.avi -f webm -vcodec libvpx -acodec libvorbis -aq 90 -ac 2 video.webm
+* [Miro Video Converter](http://www.mirovideoconverter.com/) - ffmpeg 内蔵の簡易ビデオ変換ツール
+
 ## JS Animation
 JavaScript アニメーションを書きやすくするライブラリなど
 
