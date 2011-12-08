@@ -19,6 +19,7 @@ Mozilla 系の情報源
  * http://caniuse.com/#cats=HTML5&statuses=rec,pr,cr,wd,ietf
 
 サポート機能の確認 (正確とは限らない)
+
 * The HTML5 Test http://html5test.com/
  * 最新開発版 http://beta.html5test.com/
 * findmebyIP.com http://fmbip.com/
