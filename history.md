@@ -4,8 +4,24 @@
 * [Interview with Ian Hickson](http://www.webstandards.org/2009/05/13/interview-with-ian-hickson-editor-of-the-html-5-specification/)
 * [HTML WG Wiki - History](http://www.w3.org/html/wg/wiki/History)
 
+### 1989
+* Tim Berners-Leeが後の HTML となる仕様の提案 http://www.w3.org/History/1989/proposal.html
+
+### 1990
+* Tim Berners-Lee が初の Web ブラウザ兼エディタ World Wide Web を開発 
+
+### 1994
+* Tim Berners-Lee らにより W3C 発足
+
+### 1995
+* HTML 2.0 を RFC1866 として標準化 http://www.ring.gr.jp/pub/doc/RFC/rfc1866
+
+### 1996
+* CSS1 勧告 http://www.w3.org/TR/REC-CSS1-961217
+
 ### 1997
-* HTML4 勧告 http://www.w3.org/TR/REC-html40-971218/
+* 1月に HTML3.2 勧告 http://www.w3.org/TR/REC-html32
+* 12月には HTML4 勧告 http://www.w3.org/TR/REC-html40-971218/
 
 ### 1998
 * XML1.0 勧告 http://www.w3.org/TR/1998/REC-xml-19980210
