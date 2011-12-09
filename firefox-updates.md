@@ -68,7 +68,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 * [Chrome データインポート](https://bugzilla.mozilla.org/show_bug.cgi?id=505192)
 
 * Memory: [ObjShrink](http://blog.mozilla.com/nnethercote/2011/11/01/spidermonkey-is-on-a-diet/) ([JSObject の使用メモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=687788)),
-  [JSFunction のメモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697537)？
+  [JSFunction のメモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697537)
  * [マイナビの比較記事](http://news.mynavi.jp/news/2011/12/09/019/index.html) では 10 に比べてブラウザ全体で 12%, タブ単体で19% 削減 
 * JS Engine: [TraceMonkey よ永遠に](https://bugzilla.mozilla.org/show_bug.cgi?id=698201) - JS エンジンのバイナリサイズが 0.5MB 小さくなった...
 * Devtools: [Style Editor の同梱](https://bugzilla.mozilla.org/show_bug.cgi?id=583041)
