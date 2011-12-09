@@ -365,12 +365,15 @@ https://developer.mozilla.org/ja/Firefox_2_for_developers
 https://developer.mozilla.org/ja/JavaScript/New_in_JavaScript/1.7  
 
 * CodeName: Bon Echo
-* JavaScript 1.7: ジェネレータ、イテレータ、配列内包、let、分割代入
+* JavaScript 1.7: ジェネレータ、イテレータ、配列内包、let、分割代入  
 
 ## <a id="firefox1.5"/> Firefox 1.5 (2005/11/29)
 https://developer.mozilla.org/ja/Firefox_1.5_for_developers  
 
-CodeName: Deer Park
+* CodeName: Deer Park
+* SVG+XHTML
+* \<canvas>
+* [CSS3 Columns](https://developer.mozilla.org/ja/CSS3_Columns)
 
 ## <a id="firefox1"/> Firefox 1.0 (2004/11/09)
 
