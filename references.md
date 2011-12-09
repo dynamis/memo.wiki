@@ -86,6 +86,8 @@ Web API 関連
  * mooz さんの解説 http://d.hatena.ne.jp/mooz/20111002/p1
 * Declaration & Const
  * http://d.hatena.ne.jp/Constellation/20111201/1322678350
+* ECMA3rd での OOP のいろいろな記法確認の後、Class, <| 演算子, class 演算子, trait 宣言をまとめて紹介
+ * http://d.hatena.ne.jp/oogatta/20111204/1322982897
 
 * 構文
  * ECMAScript 6th の構文をまとめてみた http://d.hatena.ne.jp/teramako/20111004/p1
