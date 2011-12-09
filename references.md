@@ -174,6 +174,7 @@ HTML5 採用サイトなど
  * Papar Toy を作る http://pepetz.com/
  * Book Shelf http://workshop.chromeexperiments.com/bookcase
  * Nokia Maps WebGL http://maps3d.svc.nokia.com/webgl/
+ * Voxels Liquid http://mrdoob.com/lab/javascript/webgl/voxels_liquid/
 
 * <a id="websocket">WebSocket</a>
  * IE10 demo - https://websockets.interop.msftlabs.com/flipbook/
