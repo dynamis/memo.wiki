@@ -1,6 +1,6 @@
 ライブラリやツールのリスト  
 
-## <a id="basic">basic</a>
+## basic
 取りあえず標準的なライブラリなど
 
 * [jQuery](http://jquery.com/) - 何はともあれ互換対応の業界標準
@@ -11,7 +11,7 @@
 * [PIE](https://github.com/lojjic/PIE) - IE でも CSS に1行追記して角丸や影など
 * [selectivizr](http://selectivizr.com/) - IE てでも CSS3 の疑似セレクタ
 
-## <a id="compilers">Compilers</a>
+## Compilers
 別言語で書いたものを JavaScript に変換して実行
 
 * [CoffeeScript](http://jashkenas.github.com/coffee-script/)
@@ -26,7 +26,7 @@
  * [speak.js](http://syntensity.com/static/espeak.html)
 * [llvm-js-backend](https://github.com/dmlap/llvm-js-backend) - もう一つの LLVM-to-JavaScript
 
-## <a id="css">CSS</a>
+## CSS
 CSS 周りのツールとか(膨大にありすぎるので適当...)
 
 * [CSS3 Patterns](http://leaverou.me/css3patterns/)
@@ -40,7 +40,7 @@ CSS 周りのツールとか(膨大にありすぎるので適当...)
 * [CSS Pattern Generator](http://www.patternify.com/)
 * [Background Maker](http://ie.microsoft.com/testdrive/Graphics/CSSGradientBackgroundMaker/Default.html)
 
-## <a id="cssmetalang">CSS Meta Language</a>
+## CSS Meta Language
 CSS をメンテナンスしやすくするためのメタ言語とライブラリ
 
 * [LESS](http://lesscss.org/) - CSS に近い記法でシンプルな拡張、オススメ
@@ -49,7 +49,7 @@ CSS をメンテナンスしやすくするためのメタ言語とライブラ�
 
 * [Sass](http://sass-lang.com/) - LESS より少し複雑だが多機能
 
-## <a id="webfonts">WebFonts</a>
+## WebFonts
 Web フォント周りのサービスやツール
 
 * 商用フォントサービス
@@ -62,12 +62,12 @@ Web フォント周りのサービスやツール
 * [Google Web Fonts API](http://code.google.com/webfonts)
 * [@font-face kit generator](http://www.fontsquirrel.com/fontface/generator) - EOT や WOFF に変換
 
-## <a id="network">Network</a>
+## Network
 ネットワーク周り
 
 * [Socket.io](http://socket.io/) - WebSocket と代替技術を共通 API で操作する双方向通信サポート API
 
-## <a id="security">Security, Crypt</a>
+## Security, Crypt
 セキュリティや暗号化関連
 
 * [Stanford Javascript Crypto Library](http://bitwiseshiftleft.github.com/sjcl/)   
@@ -78,7 +78,7 @@ Web フォント周りのサービスやツール
 
 * [allow any origin](http://allow-any-origin.appspot.com/) - XHRv2 Public Proxy. 任意コンテンツに Access-Control-Allow-Origin: * 付与
 
-## <a id="multimedia">Multimedia</a>
+## Multimedia
 画像、音声、動画などのツールやライブラリ
 
 * [DD_belatedPNG](http://www.dillerdesign.com/experiment/DD_belatedPNG/) - IE 6 でも透過 PNG を (repeat にも対応)
@@ -95,7 +95,7 @@ Web フォント周りのサービスやツール
  * ffmpeg -i video.avi -f webm -vcodec libvpx -acodec libvorbis -aq 90 -ac 2 video.webm
 * [Miro Video Converter](http://www.mirovideoconverter.com/) - ffmpeg 内蔵の簡易ビデオ変換ツール
 
-## <a id="jsanimation">JS Animation</a>
+## JS Animation
 JavaScript アニメーションを書きやすくするライブラリなど
 
 * [GX](http://gx.riccardodegni.net/) - jQuery と一緒に使う軽量ライブラリ
@@ -111,7 +111,7 @@ JavaScript アニメーションを書きやすくするライブラリなど
 * [requestTimeout/Interval](http://blog.joelambert.co.uk/2011/06/01/a-better-settimeoutsetinterval/) - setTimeout/Interval と単純置き換えで requestAnimationFrame を使う
  * gist: https://gist.github.com/1002116
 
-## <a id="canvas">Canvas</a>
+## Canvas
 Canvas を使っていろいろ描く
 
 * [Processing.js](http://processingjs.org/) - Canvas/WebGL で Processing 言語
@@ -122,7 +122,7 @@ Canvas を使っていろいろ描く
 * [graph.tk](http://graph.tk/) - 数式を Canvas に描画する
 * [JavaScript InfoVis Toolkit](http://thejit.org/) - データの可視化
 
-## <a id="svg">SVG</a>
+## SVG
 SVG を使っていろいろ描く
 
 * [Raphaël](http://raphaeljs.com/) - JavaScript から簡単に SVG を生成
@@ -131,7 +131,7 @@ SVG を使っていろいろ描く
 * [d3.js](http://mbostock.github.com/d3/) - SVG でデータ可視化に
 * [Highcharts.js](www.highcharts.com) - インタラクティブグラフを生成
 
-## <a id="webgl">WebGL</a>
+## WebGL
 WebGL を使っていろいろ描く
 
 * [SceneJS](http://scenejs.org/) - JSON ベースの API で 3D 操作 使いやすい
@@ -146,17 +146,17 @@ WebGL を使っていろいろ描く
  * [webgl-compat](https://github.com/sinisterchipmunk/webgl-compat) - Canvas で描画
  * [cwebgl](http://code.google.com/p/cwebgl/) - Canvas で描画
 
-## <a id="documents">Library for Documents</a>
+## Library for Documents
 * Tangle http://worrydream.com/Tangle/ - reactive documents 作成ライブラリ
 
-## <a id="offline">Offline Applications</a>
+## Offline Applications
 * App Cache http://appcachefacts.info/
  * [manifestR](http://westciv.com/tools/manifestR/) - manifest ファイル生成ブックマークレット
 
-## <a id="template">Template</a>
+## Template
 * [HTML5 Boilerplate](http://html5boilerplate.com/) - HTML5 サイトの定型文
 
-## <a id="webappframework">Web App Framework</a>
+## Web App Framework
 Web アプリケーション開発用のフレームワーク
 
 * [Cappuccino](http://objective-j.org/)
@@ -165,14 +165,14 @@ Web アプリケーション開発用のフレームワーク
 * [JavaScriptMVC](http://javascriptmvc.com/)
 * [Ample SDK](http://www.amplesdk.com/)
 
-## <a id="mobileappframework">Mobile App Framework</a>
+## Mobile App Framework
 モバイルサイトやモバイルアプリケーション開発用のフレームワーク
 
 * [jQuery Mobile](http://jquerymobile.com/)
 * [Sencha Touch](http://www.sencha.com/products/touch/)
 * [jQTouch](http://www.jqtouch.com/)
 
-## <a id="gameframework">Game Framework</a>
+## Game Framework
 Web ゲーム開発に特化したフレームワーク
 
 * [Aves Game Engine](http://www.dextrose.com/en/projects/aves-engine) - Social ゲームエンジン
@@ -182,7 +182,7 @@ Web ゲーム開発に特化したフレームワーク
 * [enchant.js](http://enchantjs.com/ja/) - [日本企業 UEI が開発元](http://www.uei.co.jp/info/press/press-2011/press-20110418/)
  * [9leap](http://9leap.net/) - enchart.js 使ったアプリが公開されている
 
-## <a id="nativeappframework">Native App Framework</a>
+## Native App Framework
 iOS や Android などのモバイル向けネイティブアプリを開発するツール
 
 * [Titanium Mobile](http://www.appcelerator.com/products/titanium-mobile- application-development/) - iOS/Android 専用
@@ -190,7 +190,7 @@ iOS や Android などのモバイル向けネイティブアプリを開発す�
  * [Adobe が開発元 Nitobi を買収](http://www.adobe.com/jp/aboutadobe/pressroom/pressreleases/20111004_AdobeAquiresNitobi.html)
  * [Apache プロジェクトに](http://wiki.phonegap.com/w/page/46311152/apache-callback-proposal)
 
-## <a id="authoring">Authoring Tools</a>
+## Authoring Tools
 Web 標準を何かしらサポートするオーサリングツール
 
 * [Adobe Edge](http://labs.adobe.com/technologies/edge/) - プレビュー版公開中の HTML5 オーサリングツール
@@ -204,7 +204,7 @@ Web 標準を何かしらサポートするオーサリングツール
 * [Open Source Flex SDK](http://opensource.adobe.com/wiki/display/flexsdk/Flex+SDK) - Adobe Flex SDK をオープンソースとして公開
  * [2011/11 Apache プロジェクトにすると発表](http://blogs.adobe.com/flex/2011/11/your-questions-about-flex.html)
 
-## <a id="debug">Debug</a>
+## Debug
 デバッグ関連ツールとか
 
 * [まとめ記事＠Hacks](http://hacks.mozilla.org/2011/11/firefox-tons-of-tools-for-web-developers/)
@@ -220,7 +220,7 @@ Web 標準を何かしらサポートするオーサリングツール
  * [FirePath](http://code.google.com/p/firepath/) - XPath や CSS3 セレクターを取得
 * [Socket Bug](http://socketbug.com/) - Mobile Web のデバッグ
 
-## <a id="converter">Converter</a>
+## Converter
 非 Web 標準から Web 標準に変換するツール
 
 * Flash to HTML/CSS
@@ -237,7 +237,7 @@ Web 標準を何かしらサポートするオーサリングツール
 * Emulator
  * [Orto - Java MIDP on HTML5 and Flash](http://blog.orto-app.com/) - 携帯向け Java ゲームを Web で  
 
-## <a id="links">Links</a>
+## Links
 ライブラリリンク集とか
 
 * 後方互換ライブラリリスト https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-Browser-Polyfills
