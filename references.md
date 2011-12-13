@@ -30,6 +30,8 @@ Mozilla 系の情報源
 * findmebyIP.com http://fmbip.com/
  * Android 標準ブラウザ各バージョンの結果 http://www.adakoda.com/adakoda/2011/12/android-androidhtml5css3.html
 
+* IE9 の PC 版と Windows Phone 版の違い http://blogs.msdn.com/b/aonishi/archive/2011/07/04/10182765.aspx
+
 ## <a id="spec">Spec</a>
 仕様書。
 
