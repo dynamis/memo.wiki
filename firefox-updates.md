@@ -1,7 +1,7 @@
 ## 関連リンク
 * [リリース予定日カレンダー](https://wiki.mozilla.org/RapidRelease/Calendar)
 
-## <a id="notyet" name="notyet"/>Firefox not yet
+## <a name="notyet"/>Firefox not yet
 
 * Features https://wiki.mozilla.org/Features
 * Release Tracking https://wiki.mozilla.org/Features/Release_Tracking
@@ -51,19 +51,19 @@
 
 * JS Engline [IonMonkey](https://bugzilla.mozilla.org/show_bug.cgi?id=650180)
 
-## <a id="firefox17"/> Firefox 17 = ESR 17 (2012/xx/xx)
-## <a id="firefox16"/> Firefox 16 (2012/xx/xx)
-## <a id="firefox15"/> Firefox 15 (2012/08/28)
-## <a id="firefox14"/> Firefox 14 (2012/07/17)
-## <a id="firefox13"/> Firefox 13 (2012/06/05)
+## <a name="firefox17"/> Firefox 17 = ESR 17 (2012/xx/xx)
+## <a name="firefox16"/> Firefox 16 (2012/xx/xx)
+## <a name="firefox15"/> Firefox 15 (2012/08/28)
+## <a name="firefox14"/> Firefox 14 (2012/07/17)
+## <a name="firefox13"/> Firefox 13 (2012/06/05)
 https://developer.mozilla.org/en/Firefox_13_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0  
 
-## <a id="firefox12"/> Firefox 12 (2012/04/24)
+## <a name="firefox12"/> Firefox 12 (2012/04/24)
 https://developer.mozilla.org/en/Firefox_12_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0  
 
-## <a id="firefox11"/> Firefox 11 (2012/03/13)
+## <a name="firefox11"/> Firefox 11 (2012/03/13)
 https://developer.mozilla.org/en/Firefox_11_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0  
 
@@ -84,7 +84,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 * Android: [Native UI](https://wiki.mozilla.org/Fennec/NativeUI) - [birch ブランチ](http://hg.mozilla.org/projects/birch) 導入と UI 刷新
  * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html)
 
-## <a id="firefox10"/> Firefox 10 = ESR 10 (2012/01/31)
+## <a name="firefox10"/> Firefox 10 = ESR 10 (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/   
@@ -127,7 +127,7 @@ http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/
 * Android Memory: [バックグラウンドタブの ThebesLayers 破棄](https://bugzilla.mozilla.org/show_bug.cgi?id=693930) - タブあたり12MB削減
   [リモートオフスクリーン Viewport で透明レイヤを使用しない](https://bugzilla.mozilla.org/show_bug.cgi?id=693938) - アクティブタブで 5MB 削減
 
-## <a id="firefox9"/> Firefox 9 (2011/12/20)
+## <a name="firefox9"/> Firefox 9 (2011/12/20)
 https://developer.mozilla.org/en/Firefox_9_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0  
 http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/
@@ -159,7 +159,7 @@ http://hacks.mozilla.org/2011/09/introducing-aurora-9/
 * Android Perf: 起動時の Java Native UI
 * [Amazon App Store](http://www.amazon.com/mobile-apps/b?ie=UTF8&node=2350149011) でも提供予定？
 
-## <a id="firefox8"/> Firefox 8 (2011/11/08)
+## <a name="firefox8"/> Firefox 8 (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
 http://blog.mozilla.com/futurereleases/2011/09/30/firefoxbeta8/  
 http://hacks.mozilla.org/2011/08/aurora8/  
@@ -194,7 +194,7 @@ https://developer.mozilla.org/en/Firefox/Updating_add-ons_for_Firefox_8
   モバイル用のネットワークエラーページ
 
 
-## <a id="firefox7"/> Firefox 7 (2011/09/27)
+## <a name="firefox7"/> Firefox 7 (2011/09/27)
 https://dev.mozilla.jp/2011/08/firefox7/  
 http://blog.mozilla.com/futurereleases/2011/07/07/firefoxaurora7/  
 http://blog.mozilla.com/futurereleases/2011/08/18/firefoxbeta7/  
@@ -233,7 +233,7 @@ GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07
 * Android WebDev: [WebSocket (e10s対応)](https://bugzilla.mozilla.org/show_bug.cgi?id=537787)
 
 
-## <a id="firefox6"/> Firefox 6 (2011/08/16)
+## <a name="firefox6"/> Firefox 6 (2011/08/16)
 http://blog.mozilla.com/futurereleases/2011/07/08/firefoxbeta6-0-2/  
 http://blog.mozilla.com/futurereleases/2011/05/27/firefoxaurora/  
 https://developer.mozilla.org/ja/Firefox_6_for_developers  
@@ -266,7 +266,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/6.0
 * Addons: [Preferences API](https://developer.mozilla.org/en/Preferences/Using_preferences_from_application_code)
 
 
-## <a id="firefox5"/> Firefox 5 (2011/06/21)
+## <a name="firefox5"/> Firefox 5 (2011/06/21)
 http://blog.mozilla.com/futurereleases/2011/05/20/firefoxbeta/  
 https://developer.mozilla.org/ja/Firefox_5_for_developers  
 https://dev.mozilla.jp/2011/06/firefox5-backward-compatibility/  
@@ -283,7 +283,7 @@ https://dev.mozilla.jp/2011/06/making-compatible-with-firefox-5-and-6/
 * Android: DoNotTrack, WOFF
 
 
-## <a id="firefox4"/> Firefox 4 (2011/03/22)
+## <a name="firefox4"/> Firefox 4 (2011/03/22)
 https://developer.mozilla.org/ja/Firefox_4_for_developers  
 https://developer.mozilla.org/en/New_in_JavaScript_1.8.5  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0  
@@ -305,7 +305,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0
 * JS 1.8.5: [Proxy](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Proxy), Object.create(), Object.defineProperty(), Object.seal(), Object.freeze() etc...
 * JS: [requestAnimationFrame](http://hacks.mozilla.org/2011/08/animating-with-javascript-from-setinterval-to-requestanimationframe/)
 
-## <a id="firefox3.6"/> Firefox 3.6 (2010-01-21)
+## <a name="firefox3.6"/> Firefox 3.6 (2010-01-21)
 https://developer.mozilla.org/ja/Firefox_3.6_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.6  
 
@@ -332,7 +332,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.6
 
 * Firefox 3.6.4 (Lorentz) で[プロセス分離を導入](http://mozlinks-jp.blogspot.com/2010/04/firefox-364-lorentz-beta.html)
 
-## <a id="firefox3.5"/> Firefox 3.5 (2009/06/30) 
+## <a name="firefox3.5"/> Firefox 3.5 (2009/06/30) 
 https://developer.mozilla.org/ja/Firefox_3.5_for_developers  
 https://developer.mozilla.org/ja/New_in_JavaScript_1.8.1  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.5  
@@ -349,7 +349,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.5
 * JavaScript 1.8.1: Object.getPrototypeOf(), JSON, String.trim()
 * WebDev: ICC Color Profile デフォルトオン ([qcms 導入](http://muizelaar.blogspot.com/2009/10/qcms-now-faster.html)、ICCv2まで)
 
-## <a id="firefox3"/> Firefox 3 (2008/06/17)
+## <a name="firefox3"/> Firefox 3 (2008/06/17)
 https://developer.mozilla.org/ja/Firefox_3_for_developers  
 https://developer.mozilla.org/ja/Updating_web_applications_for_Firefox_3  
 https://developer.mozilla.org/ja/Updating_extensions_for_Firefox_3  
@@ -364,14 +364,14 @@ https://developer.mozilla.org/ja/New_in_JavaScript_1.8
 
 * WebDev: [ICC Color Profile 対応](http://bholley.wordpress.com/2008/09/12/so-many-colors/) (ICCv4 まで、ただし遅いのでデフォルトオフ)
 
-## <a id="firefox2"/> Firefox 2 (2006/10/24)
+## <a name="firefox2"/> Firefox 2 (2006/10/24)
 https://developer.mozilla.org/ja/Firefox_2_for_developers  
 https://developer.mozilla.org/ja/JavaScript/New_in_JavaScript/1.7  
 
 * CodeName: Bon Echo
 * JavaScript 1.7: ジェネレータ、イテレータ、配列内包、let、分割代入  
 
-## <a id="firefox1.5"/> Firefox 1.5 (2005/11/29)
+## <a name="firefox1.5"/> Firefox 1.5 (2005/11/29)
 https://developer.mozilla.org/ja/Firefox_1.5_for_developers  
 
 * CodeName: Deer Park
@@ -379,6 +379,6 @@ https://developer.mozilla.org/ja/Firefox_1.5_for_developers
 * \<canvas>
 * [CSS3 Columns](https://developer.mozilla.org/ja/CSS3_Columns)
 
-## <a id="firefox1"/> Firefox 1.0 (2004/11/09)
+## <a name="firefox1"/> Firefox 1.0 (2004/11/09)
 
 CodeName: 1.0 以前は [Wikipedia 参照](http://en.wikipedia.org/wiki/Firefox#Version_release_table)
