@@ -117,6 +117,13 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
 * SIM カード固有の ICC-ID を使っていたため iPad ユーザのメールアドレス流出 http://www.itmedia.co.jp/enterprise/articles/1006/11/news034.html
 * iOS5 からは UDID 利用禁止 http://techcrunch.com/2011/08/19/apple-ios-5-phasing-out-udid/
 
+## プラグイン関連
+* Flash
+* Java
+* SilverLight
+ * Trusted Applications (フルファイルアクセスなども可) http://msdn.microsoft.com/en-us/library/ee721083%28v=vs.95%29.aspx
+ * How to: Enable Trusted Applications to Run Inside the Browser http://msdn.microsoft.com/en-us/library/gg192793%28v=vs.95%29.aspx
+
 ## SNS 関連
 * mixi 足あと機能でログ
  * http://internet.kill.jp/wiki/index.php?%B5%BB%BD%D1%2Fmixi%C2%AD%A4%A2%A4%C8%A5%ED%A5%B0%CC%E4%C2%EA%A4%DE%A4%C8%A4%E1%A5%B5%A5%A4%A5%C8 
