@@ -17,6 +17,11 @@ Mozilla 系の情報源
 
 * When I can use... http://caniuse.com/
  * http://caniuse.com/#cats=HTML5&statuses=rec,pr,cr,wd,ietf
+* ECMAScript 5 compatibility table  http://kangax.github.com/es5-compat-table/
+* ECMAScript extensions compatibility table  http://kangax.github.com/es5-compat-table/non-standard/
+* test by robertnyman
+ * CSS3 http://robertnyman.com/css3/
+ * JavaScript http://robertnyman.com/javascript/
 
 サポート機能の確認 (正確とは限らない)
 
