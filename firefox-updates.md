@@ -1,4 +1,8 @@
-## <a id="notyet"/>Firefox not yet
+## 関連リンク
+* [リリース予定日カレンダー](https://wiki.mozilla.org/RapidRelease/Calendar)
+
+## <a id="notyet" name="notyet"/>Firefox not yet
+
 * Features https://wiki.mozilla.org/Features
 * Release Tracking https://wiki.mozilla.org/Features/Release_Tracking
 * Inbox https://wiki.mozilla.org/Features/Inbox
@@ -31,7 +35,6 @@
  * [Firefox ボタンに Sync アカウント名を表示](https://bugzilla.mozilla.org/show_bug.cgi?id=592914)
 * Jetpack https://wiki.mozilla.org/Features/Jetpack
 * Firefox Home https://wiki.mozilla.org/Features/Firefox_Home
-* Devtools http://mozilla.github.com/devtools/status/
 
 * WebDev & Web API:
  * [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
@@ -44,28 +47,29 @@
  * [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
  * [32bit で収まる要素だけの配列は 32bit 配列に](https://bugzilla.mozilla.org/show_bug.cgi?id=689745)
 * Responsiveness ([Snappy Project](https://wiki.mozilla.org/Performance/Snappy)):
- * ...
-* Addons: 
- * [独自配布アドオンも含めてデフォルト互換に](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible) - バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
 
 * JS Engline [IonMonkey](https://bugzilla.mozilla.org/show_bug.cgi?id=650180)
 
-## <a id="firefox15"/> Firefox 15.0 = ESR 2? (2012/08/28)
-## <a id="firefox14"/> Firefox 14.0 (2012/07/17)
-## <a id="firefox13"/> Firefox 13.0 (2012/06/05)
+## <a id="firefox17"/> Firefox 17 = ESR 17 (2012/xx/xx)
+## <a id="firefox16"/> Firefox 16 (2012/xx/xx)
+## <a id="firefox15"/> Firefox 15 (2012/08/28)
+## <a id="firefox14"/> Firefox 14 (2012/07/17)
+## <a id="firefox13"/> Firefox 13 (2012/06/05)
 https://developer.mozilla.org/en/Firefox_13_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0  
 
-## <a id="firefox12"/> Firefox 12.0 (2012/04/24)
+## <a id="firefox12"/> Firefox 12 (2012/04/24)
 https://developer.mozilla.org/en/Firefox_12_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0  
 
-## <a id="firefox11"/> Firefox 11.0 (2012/03/13)
+## <a id="firefox11"/> Firefox 11 (2012/03/13)
 https://developer.mozilla.org/en/Firefox_11_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0  
 
 * [Chrome データインポート](https://bugzilla.mozilla.org/show_bug.cgi?id=505192)
+* Addons: [独自配布アドオンも含めてデフォルト互換に](http://theunfocused.net/2011/11/19/solving-firefoxs-add-on-compatibility-problem/) - [プロジェクトページ](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible), [メインバグ](https://bugzilla.mozilla.org/show_bug.cgi?id=692664)
+ * バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
 
 * Memory: [ObjShrink](http://blog.mozilla.com/nnethercote/2011/11/01/spidermonkey-is-on-a-diet/) ([JSObject の使用メモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=687788)),
   [JSFunction のメモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697537)
@@ -80,7 +84,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 * Android: [Native UI](https://wiki.mozilla.org/Fennec/NativeUI) - [birch ブランチ](http://hg.mozilla.org/projects/birch) 導入と UI 刷新
  * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html)
 
-## <a id="firefox10"/> Firefox 10.0 = ESR 1? (2012/01/31)
+## <a id="firefox10"/> Firefox 10 = ESR 10 (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/   
