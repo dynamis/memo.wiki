@@ -111,6 +111,7 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
 * アプリ起動時間や回数などを記録送信する AppLog http://digital.asahi.com/articles/NGY201110040051.html
  * app.tv のサービス停止と、取得していた情報について http://milog.co.jp/news/2011/10/apptv-1.html
 * Android スマートフォン購入時に Google アカウントとパスワードを記入させてアプリをインストールするトンデモ契約 http://rdp.blog52.fc2.com/blog-entry-4085.html
+* Premium Rate SMS Trojans in Google's Android Market http://www.f-secure.com/weblog/archives/00002280.html
 
 ## iOS 関連
 * SIM カード固有の ICC-ID を使っていたため iPad ユーザのメールアドレス流出 http://www.itmedia.co.jp/enterprise/articles/1006/11/news034.html
