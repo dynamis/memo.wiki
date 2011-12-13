@@ -22,8 +22,11 @@
 * [dart](http://www.dartlang.org/)
 
 * [emscripten](https://github.com/kripken/emscripten/wiki) - LLVM-to-JavaScript コンパイラ
+ * [Emscripten Updates 2011/11](http://syntensity.blogspot.com/2011/11/emscripten-updates.html)
  * [Lua Interpreter](http://syntensity.com/static/lua.html)
  * [speak.js](http://syntensity.com/static/espeak.html)
+ * [j2k.js](https://github.com/kripken/j2k.js) - OpenJPEG の port, JPEG2000 にも対応
+ * [Broadway.js](https://github.com/mbebenita/Broadway) - H.264 Decoder
 * [llvm-js-backend](https://github.com/dmlap/llvm-js-backend) - もう一つの LLVM-to-JavaScript
 
 ## CSS
