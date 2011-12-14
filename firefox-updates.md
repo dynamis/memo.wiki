@@ -82,7 +82,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 * other: [hang-detector](https://bugzilla.mozilla.org/show_bug.cgi?id=429592)
 
 * Android: [Native UI](https://wiki.mozilla.org/Fennec/NativeUI) - [birch ブランチ](http://hg.mozilla.org/projects/birch) 導入と UI 刷新
- * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html)
+ * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html), [Nightly 切り替え時の案内](http://starkravingfinkle.org/blog/2011/11/firefox-for-android-nightly-channel-switches-to-native-ui-builds/)
+ * [エラーコンソールはシステムログに](http://starkravingfinkle.org/blog/2011/12/firefox-for-android-wheres-the-error-console/)
 
 ## <a name="firefox10"/> Firefox 10 = ESR 10 (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  

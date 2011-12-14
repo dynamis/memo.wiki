@@ -11,7 +11,7 @@ Paintball:
 Peacekeeper (newbeta):   
 Peacekeeper (old):   
 GUIMark2 - Vector Charting:   
-GUIMark2 - Text Colum:   
+GUIMark2 - Text Column:   
 Asteroids:   
 JS Linux:   
 
@@ -32,7 +32,7 @@ Paintball: 11.74sec
 Peacekeeper (newbeta): 1126 http://bit.ly/vbKB9K   
 Peacekeeper (old):  
 GUIMark2 - Vector Charting:  
-GUIMark2 - Text Colum:  
+GUIMark2 - Text Column:  
 Asteroids: 1118- 24fps   
 JS Linux: 10.282  
 
@@ -48,7 +48,7 @@ Paintball: 11.52sec
 Peacekeeper (newbeta):  
 Peacekeeper (old):  
 GUIMark2 - Vector Charting: 15.02fps  
-GUIMark2 - Text Colum: 27.17fps  
+GUIMark2 - Text Column: 27.17fps  
 Asteroids: 1136 - 24fps  
 JS Linux: 3.704sec  
 
@@ -66,7 +66,7 @@ V8 Bench v6: 3105
 Peacekeeper (newbeta): 1200 http://bit.ly/s7KNB9  
 Peacekeeper (old): 4235 (3434, 3864, 13194, 5208, 3659, 5389) http://bit.ly/s5Fq13  
 GUIMark2 - Vector Charting: 15.84fps  
-GUIMark2 - Text Colum: 31.02fps  
+GUIMark2 - Text Column: 31.02fps  
 **Asteroids: 1155 - 25fps**  
 JS Linux: 3.904s  
 
@@ -80,7 +80,7 @@ WebVizBench: 3510 - 7.8fps
 Paintball : 31.29sec  
 Peacekeeper: http://clients.futuremark.com/peacekeeper/index.action  
 GUIMark2 - Vector Charting: 15.9fps  
-GUIMark2 - Text Colum: 31.62fps  
+GUIMark2 - Text Column: 31.62fps  
 Asteroids: 634 - 14fps  
 
 ## Firefox 5:
@@ -99,7 +99,7 @@ Firefiles: cannot run
 Peacekeeper: 3944 (3563, 3975, 10929, 4966, 3315, 4361) http://bit.ly/pLIhSc  
 GUIMark2 - Vector Charting: 16.07fps  
 **GUIMark2 - Bitmap Gaming: 58.48fps (~=max60)**  
-GUIMark2 - Text Colum: 31.22fps  
+GUIMark2 - Text Column: 31.22fps  
 Asteroids: 557 - 12fps  
 
 ## Firefox 4:
@@ -115,7 +115,7 @@ FishBowl: 60fps@50, 41~43fps@100, 13fps@250, 6fps@500
 **WebVizBench: 3500 - 7.8fps, 3490 - 7.9fps**  
 GUIMark2 - Vector Charting: 15.73fps  
 GUIMark2 - Bitmap Gaming: 49.66fps  
-GUIMark2 - Text Colum: 28.37fps  
+GUIMark2 - Text Column: 28.37fps  
 
 ##  Firefox 4 (no gpu acceleration):
 
@@ -137,7 +137,7 @@ Paintball: cannot run
 Peacekeeper (newbeta): 610 http://bit.ly/uPiHan  
 Peacekeeper (old): 2348 http://bit.ly/vuxksz  
 GUIMark2 - Vector Charting: 15.29fps  
-GUIMark2 - Text Colum: 24.37fps  
+GUIMark2 - Text Column: 24.37fps  
 Asteroids: 567 - 12fps  
 JS Linux: cannot run  
 
