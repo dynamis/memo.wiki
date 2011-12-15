@@ -14,8 +14,6 @@
    [Global App Tab](https://wiki.mozilla.org/Global_App_Tabs),
    [50ms Assert](https://wiki.mozilla.org/Firefox/Features/50ms_ASSERT),
    [Panel Base Download Manager](https://wiki.mozilla.org/User:P.A./Panel-based_Download_Manager),   
-* [Silent Update](https://wiki.mozilla.org/Silent_Update),
-  [Ash プロジェクトテスト募集](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
 * Mobile https://wiki.mozilla.org/Features/Mobile
  * [Flash](https://wiki.mozilla.org/Fennec/Features/Plugins),
    [Readability](https://wiki.mozilla.org/Fennec/Features/readability),
@@ -50,6 +48,7 @@
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
 
 * JS Engline [IonMonkey](https://bugzilla.mozilla.org/show_bug.cgi?id=650180)
+* [JIT Hardenig](https://bugzilla.mozilla.org/show_bug.cgi?id=677272)
 
 ## <a name="firefox17"/> Firefox 17 = ESR 17 (2012/xx/xx)
 ## <a name="firefox16"/> Firefox 16 (2012/xx/xx)
@@ -59,20 +58,25 @@
 https://developer.mozilla.org/en/Firefox_13_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0  
 
+* [Mac OS 10.5 サポート終了？](groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a)
+
 ## <a name="firefox12"/> Firefox 12 (2012/04/24)
 https://developer.mozilla.org/en/Firefox_12_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0  
+
+* Silent Update: background update?
 
 ## <a name="firefox11"/> Firefox 11 (2012/03/13)
 https://developer.mozilla.org/en/Firefox_11_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0  
 
 * [Chrome データインポート](https://bugzilla.mozilla.org/show_bug.cgi?id=505192)
-* Addons: [独自配布アドオンも含めてデフォルト互換に](http://theunfocused.net/2011/11/19/solving-firefoxs-add-on-compatibility-problem/) - [プロジェクトページ](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible), [メインバグ](https://bugzilla.mozilla.org/show_bug.cgi?id=692664)
- * バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
+* Silent Update: [Windows の UAC ダイアログを無くす](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)
+* Sync: [Favicon Sync](https://wiki.mozilla.org/Services/Sync/FxSync/FaviconSync)
 
 * Memory: [ObjShrink](http://blog.mozilla.com/nnethercote/2011/11/01/spidermonkey-is-on-a-diet/) ([JSObject の使用メモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=687788)),
   [JSFunction のメモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697537)
+ * [JS多いページでは17%, 全体でも 5% 削減](http://blog.mozilla.com/dmandelin/2011/12/06/mozilla-js-development-newsletter-1130-1206/)
  * [マイナビの比較記事](http://news.mynavi.jp/news/2011/12/09/019/index.html) では 10 に比べてブラウザ全体で 12%, タブ単体で19% 削減 
 * JS Engine: [TraceMonkey よ永遠に](https://bugzilla.mozilla.org/show_bug.cgi?id=698201) - JS エンジンのバイナリサイズが 0.5MB 小さくなった...
 * Devtools: [Style Editor の同梱](https://bugzilla.mozilla.org/show_bug.cgi?id=583041)
@@ -81,8 +85,9 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 * Network: [SPDY プロトコル対応(デフォルトオフ)](https://bugzilla.mozilla.org/show_bug.cgi?id=528288) network.http.spdy.enabled=true で有効化
 * other: [hang-detector](https://bugzilla.mozilla.org/show_bug.cgi?id=429592)
 
-* Android: [Native UI](https://wiki.mozilla.org/Fennec/NativeUI) - [birch ブランチ](http://hg.mozilla.org/projects/birch) 導入と UI 刷新
- * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html), [Nightly 切り替え時の案内](http://starkravingfinkle.org/blog/2011/11/firefox-for-android-nightly-channel-switches-to-native-ui-builds/)
+* Android: [Native UI](https://wiki.mozilla.org/Fennec/NativeUI)
+ 
+* [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html), [Nightly 切り替え時の案内](http://starkravingfinkle.org/blog/2011/11/firefox-for-android-nightly-channel-switches-to-native-ui-builds/)
  * [エラーコンソールはシステムログに](http://starkravingfinkle.org/blog/2011/12/firefox-for-android-wheres-the-error-console/)
 
 ## <a name="firefox10"/> Firefox 10 = ESR 10 (2012/01/31)
@@ -96,8 +101,11 @@ http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/
  * 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
  * 検証期間については初期提案と同じく最短で 24 週間
 
-* Silent Update: [Windows の UAC ダイアログを無くす](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)、[更新の進捗ダイアログ無くす](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
-* Addons: [**アドオンがデフォルト互換に**](http://theunfocused.net/2011/11/19/solving-firefoxs-add-on-compatibility-problem/) - 現在設定で無効化されてるが問題なければ有効化される
+* Silent Update: [更新の進捗ダイアログ無くす](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
+* Addons: [**アドオンがデフォルト互換に**](http://theunfocused.net/2011/11/19/solving-firefoxs-add-on-compatibility-problem/) - 現在設定で無効化されてるが問題なければ有効化される → 有効化された
+ * [プロジェクトページ](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible), [メインバグ](https://bugzilla.mozilla.org/show_bug.cgi?id=692664)
+ * バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
+
 * UI: **進むボタンが[オフの時は非表示に](http://mozillalinks.org/2011/11/forward-button-to-become-optional-in-firefox/)**
 * Sync: [セットアップ UI の改善](https://bugzilla.mozilla.org/show_bug.cgi?id=589980)
 * Video: **スクリーンキャプチャ**と[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
@@ -139,10 +147,13 @@ http://hacks.mozilla.org/2011/09/introducing-aurora-9/
 * Video: [単独再生時ウィンドウ中央に表示](https://bugzilla.mozilla.org/show_bug.cgi?id=472942)
 * other: [タブをブックマークバーにドロップしてもブックマークしない](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/322ee2ffce987fe0) - タブの分離をやりやすくするため意図的変更。-> タブアニメーションと一緒にバックアウト
 
-* Perf: **Type Inference** (同時に Tracing は Content で無効に), [chunked XHR](https://bugzilla.mozilla.org/show_bug.cgi?id=687087),
-  [画像表示時のみデコード](https://bugzilla.mozilla.org/show_bug.cgi?id=573583)
+* Perf: **Type Inference** (同時に Tracing は Content で無効に),
+  [chunked XHR](https://bugzilla.mozilla.org/show_bug.cgi?id=687087),
+  [画像表示時のみデコード](https://bugzilla.mozilla.org/show_bug.cgi?id=573583),
+  [履歴削除時の応答性改善](https://bugzilla.mozilla.org/show_bug.cgi?id=681420)
 * Memory: [NSPR でのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=676457)
-* DevTools: [console.group/groupEnd/groupCollapsed](https://bugzilla.mozilla.org/show_bug.cgi?id=664131)
+* DevTools: [console.group/groupEnd/groupCollapsed](https://bugzilla.mozilla.org/show_bug.cgi?id=664131),
+  Style Inspector - デフォルト無効、しかも呼び出し側の UI がないので inspectstyle(document.body) などで呼び出す。
 * Multimedia: [Media Fragment URI](https://bugzilla.mozilla.org/show_bug.cgi?id=648595)
 
 * CSS: [**font-stretch** for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512),
@@ -150,7 +161,8 @@ http://hacks.mozilla.org/2011/09/introducing-aurora-9/
   [columns ショートハンド](https://developer.mozilla.org/en/CSS/columns) (<column-count> || <column-width>)
 * WebDev: **navigator.doNotTrack プロパティ**,
   [document.caretPositionFromPoint](https://bugzilla.mozilla.org/show_bug.cgi?id=654352),
-  [Node.contains()](https://bugzilla.mozilla.org/show_bug.cgi?id=683852), [Node.parentElement](https://bugzilla.mozilla.org/show_bug.cgi?id=685798),
+  [Node.contains()](https://bugzilla.mozilla.org/show_bug.cgi?id=683852),
+  [Node.parentElement](https://bugzilla.mozilla.org/show_bug.cgi?id=685798),
   [PNG フォーマット ICO](https://bugzilla.mozilla.org/show_bug.cgi?id=600556)
 
 * Android **Tablet 用テーマ**
@@ -175,7 +187,8 @@ https://developer.mozilla.org/en/Firefox/Updating_add-ons_for_Firefox_8
 * [**Twitter検索プラグイン**](https://bugzilla.mozilla.org/show_bug.cgi?id=671307)
 * UI: デフォルトサイトアイコンがファイルアイコンから点線の四角に,
   Firefox ボタン色が[チャンネル別に](https://lh5.googleusercontent.com/-sfdSrOuKZ0C3BOSVZkQlbe8O8VuEWHradnCpWTbhRQqoDkhbf8hIXaeLKschp-3lHmgS84Lf8e4fd70JXzyLFrIM6t0yaroxcWPerYXeIhF1oGC3Qw)
-* Tab: タブの移動、並び替え、分離時のアニメーションを改善, [blank icon](https://bugzilla.mozilla.org/show_bug.cgi?id=648668) -> バックアウト。
+* Tab: タブの移動、並び替え、分離時のアニメーションを改善,
+  [blank icon](https://bugzilla.mozilla.org/show_bug.cgi?id=648668) -> バックアウト。
 * Video: クリックで一時停止＆再生
 
 * Startup: [**復元したタブを選択するまで読み込まない設定**](https://bugzilla.mozilla.org/show_bug.cgi?id=648683)
@@ -207,9 +220,11 @@ https://dev.mozilla.jp/2011/07/firefox-7-compat-looking-to-8/
 
 * UI: ロケーションバー **http:// 省略 (ftp.* は除く)**、ルートの時は末尾の / も省略してドメイン名のみ
 * Tab: タブの分離時にドロップ位置に新規ウィンドウを表示
-* Perf: [Azure 導入](http://www.basschouten.com/blog1.php/releasing-azure) - **[Azuru for Canvas](http://www.basschouten.com/blog1.php/comparing-performance-azure-vs-cairo)**,
-GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07/01/faster-javascript-parsing/)
-* Startup: [**起動時間短縮**](http://glandium.org/blog/?p=2105) win/linux は dll preload で20~50%短縮、[supercache](http://forums.overclockers.com.au/showthread.php?t=640296) ありの Vista/7 はほぼ変化なし
+* Azure: [Azure 導入](http://www.basschouten.com/blog1.php/releasing-azure)
+ * **[Azuru for Canvas](http://www.basschouten.com/blog1.php/comparing-performance-azure-vs-cairo)**
+* Perf: GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07/01/faster-javascript-parsing/)
+* Startup: [**起動時間短縮**](http://glandium.org/blog/?p=2105) win/linux は dll preload で20~50%短縮,
+ [supercache](http://forums.overclockers.com.au/showthread.php?t=640296) ありの Vista/7 はほぼ変化なし
 * Memory: **[20~30%, max 50% の使用メモリ削減](http://blog.mozilla.com/nnethercote/2011/08/09/firefox-7-is-lean-and-fast-2/)** -
   [時間ベース GC トリガ](http://blog.mozilla.com/nnethercote/2011/06/22/memshrink-progress-week-1/),
   [メモリ細分化防止](http://gregor-wagner.com/?p=36), 
@@ -301,7 +316,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0
 * Multimedia: **WebGL**, **WebM**, SVG Animations
 * WebSocket hixie-86 (default off)
 * WebDev: Indexed DB
-* Security: **CSP**,
+* Security: **CSP**, [クレジットカード番号記憶しない](https://bugzilla.mozilla.org/show_bug.cgi?id=188285)
 * Privacy: **CSS Visited**, **DoNotTrack**
 * JS 1.8.5: [Proxy](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Proxy), Object.create(), Object.defineProperty(), Object.seal(), Object.freeze() etc...
 * JS: [requestAnimationFrame](http://hacks.mozilla.org/2011/08/animating-with-javascript-from-setinterval-to-requestanimationframe/)

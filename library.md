@@ -27,6 +27,7 @@
  * [speak.js](http://syntensity.com/static/espeak.html)
  * [j2k.js](https://github.com/kripken/j2k.js) - OpenJPEG の port, JPEG2000 にも対応
  * [Broadway.js](https://github.com/mbebenita/Broadway) - H.264 Decoder
+ * [ammo.js](https://github.com/kripken/ammo.js) -  Bullet physics engine の port
 * [llvm-js-backend](https://github.com/dmlap/llvm-js-backend) - もう一つの LLVM-to-JavaScript
 
 ## CSS
@@ -158,6 +159,12 @@ WebGL を使っていろいろ描く
 
 ## Template
 * [HTML5 Boilerplate](http://html5boilerplate.com/) - HTML5 サイトの定型文
+
+## MVC Framework
+* [Backbone.js](http://documentcloud.github.com/backbone/)
+* [AGILITY.JS](http://agilityjs.com/)
+* [ActiveJS](http://www.activejs.org/)
+* [Shipyard](https://github.com/seanmonstar/Shipyard) - Addon Builder でも採用予定？
 
 ## Web App Framework
 Web アプリケーション開発用のフレームワーク
