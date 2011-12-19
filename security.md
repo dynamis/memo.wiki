@@ -25,6 +25,7 @@
 * How BrowserID Works http://lloyd.io/how-browserid-works
 * Privacy and BrowserID http://identity.mozilla.com/post/7899984443/privacy-and-browserid
 * How BrowserID differs from OpenID http://identity.mozilla.com/post/7669886219/how-browserid-differs-from-openid
+ * OpenID との違いまとめ http://news.ycombinator.com/item?id=3360006
 * BrowserID PHP Library https://github.com/Falco20019/php-browseridlib
 * WordPress Plugin http://wordpress.org/extend/plugins/browserid/
 

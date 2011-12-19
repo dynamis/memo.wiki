@@ -39,6 +39,8 @@
  * [PC 版カメラ UI モック](http://people.mozilla.com/~jboriss/specs/first_spec.png)
  * [11 月時点の Web API 対応まとめ](http://johnhammink.blogspot.com/2011/11/lets-have-look-at-some-recently-landed.html)
 
+* DevTools: Tilt - integrate/fx-team に入った
+
 * [Video](http://msujaws.wordpress.com/2011/10/07/enhancements-for-html5-videos-in-firefox/): ビデオコントロールにフルスクリーンボタン、自動再生でないビデオ中央に再生ボタン
 * Memory (Memshrink Project): 
  * 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189)
@@ -95,13 +97,13 @@ https://developer.mozilla.org/en/Firefox_10_for_developers
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/   
 
-* [**Extended Support Release**](https://wiki.mozilla.org/Enterprise/Firefox/ExtendedSupport:Proposal)
+* [**Extended Support Release**](https://wiki.mozilla.org/Enterprise/Firefox/ExtendedSupport:Proposal)**
  * 初期提案: 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョン = 42 週間サポート
  * 更新前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 (2+2)*6=24 週間
  * 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
  * 検証期間については初期提案と同じく最短で 24 週間
 
-* Silent Update: [更新の進捗ダイアログ無くす](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
+* Silent Update: [**z更新の進捗ダイアログ無くす**](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
 * Addons: [**アドオンがデフォルト互換に**](http://theunfocused.net/2011/11/19/solving-firefoxs-add-on-compatibility-problem/) - 現在設定で無効化されてるが問題なければ有効化される → 有効化された
  * [プロジェクトページ](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible), [メインバグ](https://bugzilla.mozilla.org/show_bug.cgi?id=692664)
  * バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
@@ -116,10 +118,13 @@ http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/
   Tracing を [Chrome でも無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=693815)、[ビルドもしない](https://bugzilla.mozilla.org/show_bug.cgi?id=697666)
 * Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025)
 * Startup: [終了時にアップデート](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)
+* Snappy: [応答性プロファイラ導入](https://developer.mozilla.org/en/Performance/Profiling_with_the_Built-in_Profiler)
+
 * DevTools: **Inspect** 機能の実装 - [Highlighter](https://wiki.mozilla.org/DevTools/Features/Highlighter) + [CSS Rules View](https://wiki.mozilla.org/DevTools/Features/RulesView) + [Style Inspector](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596),
   [Code Editor](https://wiki.mozilla.org/DevTools/Features/CodeEditor),
   [console.time & console.timeEnd](https://bugzilla.mozilla.org/show_bug.cgi?id=658368),
 * CSS: [**3D Transform**](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
+* Design: [Graphite2 サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=631479)
 * Workers: [**Worker(dataURL)** が可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=699857) 
 * WebDev: [**mouseenter/leave イベント**](https://bugzilla.mozilla.org/show_bug.cgi?id=432698),
   [**Full Screen API**](http://blog.pearce.org.nz/2011/11/firefoxs-html-full-screen-api-enabled.html),
@@ -130,7 +135,8 @@ http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/
 * Indexed DB: setVersion API 変更の他いろいろ更新、対応
 * WebGL: [アンチエイリアシング](https://bugzilla.mozilla.org/show_bug.cgi?id=615976)
 * WebAPI: [Battery Status Events](http://www.w3.org/TR/battery-status/) に[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=678694) - [demo](http://people.mozilla.org/~jhammink/webapi_test_pages/BatteryAPIdemo.html)
-* Network: [Windows 再び network.http.max-connections=256?](https://bugzilla.mozilla.org/show_bug.cgi?id=692260)
+* Network: [Windows 再び network.http.max-connections=256?](https://bugzilla.mozilla.org/show_bug.cgi?id=692260),
+   [Accept-Charset ヘッダ送信中止](https://bugzilla.mozilla.org/show_bug.cgi?id=572652)？
 
 * Android: Reading モード？
 * Android Memory: [バックグラウンドタブの ThebesLayers 破棄](https://bugzilla.mozilla.org/show_bug.cgi?id=693930) - タブあたり12MB削減
