@@ -60,6 +60,11 @@ CSS 周りで注目の参照情報
 * WebFonts
  * ウェブフォントの未来 http://people.mozilla.org/~jdaggett/webfontsfuture.pdf
 
+## <a id="svg">SVG</a>
+SVG 関連
+* 
+* http://www.openstreetmap.org/
+
 ## <a id="webgl">WebGL</a>
 * 3 次元プラットフォーム(有用性の議論) https://dev.mozilla.jp/2011/06/a-three-dimensional-platform/
 

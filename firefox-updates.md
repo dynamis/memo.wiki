@@ -7,45 +7,44 @@
 * Release Tracking https://wiki.mozilla.org/Features/Release_Tracking
 * Inbox https://wiki.mozilla.org/Features/Inbox
 * Desktop https://wiki.mozilla.org/Features/Desktop
- * [Chrome Migration](https://wiki.mozilla.org/Firefox/Features/Chrome_migration),
-   [Verified Email Client](https://wiki.mozilla.org/Identity/Features/Firefox-native_Verified_Email_Client),
-   [New Tab Page](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page),
-   [Multi Search](https://wiki.mozilla.org/Features/Desktop/multi-Search),
-   [Global App Tab](https://wiki.mozilla.org/Global_App_Tabs),
-   [50ms Assert](https://wiki.mozilla.org/Firefox/Features/50ms_ASSERT),
-   [Panel Base Download Manager](https://wiki.mozilla.org/User:P.A./Panel-based_Download_Manager),   
+   * [Chrome Migration](https://wiki.mozilla.org/Firefox/Features/Chrome_migration),
+     [Verified Email Client](https://wiki.mozilla.org/Identity/Features/Firefox-native_Verified_Email_Client),
+     [New Tab Page](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page),
+     [Multi Search](https://wiki.mozilla.org/Features/Desktop/multi-Search),
+     [Global App Tab](https://wiki.mozilla.org/Global_App_Tabs),
+     [50ms Assert](https://wiki.mozilla.org/Firefox/Features/50ms_ASSERT),
+     [Panel Base Download Manager](https://wiki.mozilla.org/User:P.A./Panel-based_Download_Manager),   
 * Mobile https://wiki.mozilla.org/Features/Mobile
- * [Flash](https://wiki.mozilla.org/Fennec/Features/Plugins),
-   [Readability](https://wiki.mozilla.org/Fennec/Features/readability),
-   [App Tab, App Cache](https://wiki.mozilla.org/Fennec/Features/appcache),
-   [Multi touch](https://wiki.mozilla.org/Fennec/Features/multitouch),
-   [perf](https://wiki.mozilla.org/Fennec/Features/perf),
-   [memory](https://wiki.mozilla.org/Fennec/Features/mem)   
+   * [Flash](https://wiki.mozilla.org/Fennec/Features/Plugins),
+     [App Tab, App Cache](https://wiki.mozilla.org/Fennec/Features/appcache),
+     [Multi touch](https://wiki.mozilla.org/Fennec/Features/multitouch),
+     [perf](https://wiki.mozilla.org/Fennec/Features/perf),
+     [memory](https://wiki.mozilla.org/Fennec/Features/mem)   
 * Firefox Widget https://wiki.mozilla.org/Features/Mobile/Android_Firefox_Widget
 * Platform https://wiki.mozilla.org/Features/Platform
- * [Mac Installer](https://wiki.mozilla.org/Improved_Mac_installer),
-   [Show PDF Inline](https://wiki.mozilla.org/Show_PDF_inline)
+  * [Mac Installer](https://wiki.mozilla.org/Improved_Mac_installer),
+     [Show PDF Inline](https://wiki.mozilla.org/Show_PDF_inline)
 * Services https://wiki.mozilla.org/Features/Services
- * [Addon Sync](https://wiki.mozilla.org/Services/Sync/Addon_Sync)
- * [Sync UI Refresh](http://people.mozilla.com/~faaborg/files/projects/sync/usabilityProblems/#)
- * [他のマシンのタブを](https://bugzilla.mozilla.org/show_bug.cgi?id=652040) [Panorama に](https://bugzilla.mozilla.org/show_bug.cgi?id=589336)
- * [Send Tab to Device](https://addons.mozilla.org/en-US/firefox/addon/send-tab-to-device/) - 他のマシンにタブを開く
- * [Firefox ボタンに Sync アカウント名を表示](https://bugzilla.mozilla.org/show_bug.cgi?id=592914)
+  * [Addon Sync](https://wiki.mozilla.org/Services/Sync/Addon_Sync)
+  * [Sync UI Refresh](http://people.mozilla.com/~faaborg/files/projects/sync/usabilityProblems/#)
+  * [他のマシンのタブを](https://bugzilla.mozilla.org/show_bug.cgi?id=652040) [Panorama に](https://bugzilla.mozilla.org/show_bug.cgi?id=589336)
+  * [Send Tab to Device](https://addons.mozilla.org/en-US/firefox/addon/send-tab-to-device/) - 他のマシンにタブを開く
+  * [Firefox ボタンに Sync アカウント名を表示](https://bugzilla.mozilla.org/show_bug.cgi?id=592914)
 * Jetpack https://wiki.mozilla.org/Features/Jetpack
 * Firefox Home https://wiki.mozilla.org/Features/Firefox_Home
 
 * WebDev & Web API:
- * [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
- * [PC 版カメラ UI モック](http://people.mozilla.com/~jboriss/specs/first_spec.png)
- * [11 月時点の Web API 対応まとめ](http://johnhammink.blogspot.com/2011/11/lets-have-look-at-some-recently-landed.html)
+  * [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
+  * [PC 版カメラ UI モック](http://people.mozilla.com/~jboriss/specs/first_spec.png)
+  * [11 月時点の Web API 対応まとめ](http://johnhammink.blogspot.com/2011/11/lets-have-look-at-some-recently-landed.html)
 
 * DevTools: Tilt - integrate/fx-team に入った
 
 * [Video](http://msujaws.wordpress.com/2011/10/07/enhancements-for-html5-videos-in-firefox/): ビデオコントロールにフルスクリーンボタン、自動再生でないビデオ中央に再生ボタン
 * Memory (Memshrink Project): 
- * 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189)
- * [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
- * [32bit で収まる要素だけの配列は 32bit 配列に](https://bugzilla.mozilla.org/show_bug.cgi?id=689745)
+  * 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189)
+  * [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
+  * [32bit で収まる要素だけの配列は 32bit 配列に](https://bugzilla.mozilla.org/show_bug.cgi?id=689745)
 * Responsiveness ([Snappy Project](https://wiki.mozilla.org/Performance/Snappy)):
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
 
@@ -78,8 +77,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 
 * Memory: [ObjShrink](http://blog.mozilla.com/nnethercote/2011/11/01/spidermonkey-is-on-a-diet/) ([JSObject の使用メモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=687788)),
   [JSFunction のメモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697537)
- * [JS多いページでは17%, 全体でも 5% 削減](http://blog.mozilla.com/dmandelin/2011/12/06/mozilla-js-development-newsletter-1130-1206/)
- * [マイナビの比較記事](http://news.mynavi.jp/news/2011/12/09/019/index.html) では 10 に比べてブラウザ全体で 12%, タブ単体で19% 削減 
+  * [JS多いページでは17%, 全体でも 5% 削減](http://blog.mozilla.com/dmandelin/2011/12/06/mozilla-js-development-newsletter-1130-1206/)
+  * [マイナビの比較記事](http://news.mynavi.jp/news/2011/12/09/019/index.html) では 10 に比べてブラウザ全体で 12%, タブ単体で19% 削減 
 * JS Engine: [TraceMonkey よ永遠に](https://bugzilla.mozilla.org/show_bug.cgi?id=698201) - JS エンジンのバイナリサイズが 0.5MB 小さくなった...
 * Devtools: [Style Editor の同梱](https://bugzilla.mozilla.org/show_bug.cgi?id=583041),
    [Tilt 標準搭載](https://bugzilla.mozilla.org/show_bug.cgi?id=689920)
@@ -97,12 +96,13 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 https://developer.mozilla.org/en/Firefox_10_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
 http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/   
+http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/
 
 * [**Extended Support Release**](https://wiki.mozilla.org/Enterprise/Firefox/ExtendedSupport:Proposal)**
- * 初期提案: 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョン = 42 週間サポート
- * 更新前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 (2+2)*6=24 週間
- * 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
- * 検証期間については初期提案と同じく最短で 24 週間
+  * 初期提案: 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョン = 42 週間サポート
+  * 更新前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 (2+2)*6=24 週間
+  * 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
+  * 検証期間については初期提案と同じく最短で 24 週間
 
 * Silent Update: [**z更新の進捗ダイアログ無くす**](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
 * Addons: [**アドオンがデフォルト互換に**](http://theunfocused.net/2011/11/19/solving-firefoxs-add-on-compatibility-problem/) - 現在設定で無効化されてるが問題なければ有効化される → 有効化された
@@ -139,7 +139,7 @@ http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/
 * Network: [Windows 再び network.http.max-connections=256?](https://bugzilla.mozilla.org/show_bug.cgi?id=692260),
    [Accept-Charset ヘッダ送信中止](https://bugzilla.mozilla.org/show_bug.cgi?id=572652)？
 
-* Android: Reading モード？
+* Android: Reading モード？ [Readability](https://wiki.mozilla.org/Fennec/Features/readability)
 * Android Memory: [バックグラウンドタブの ThebesLayers 破棄](https://bugzilla.mozilla.org/show_bug.cgi?id=693930) - タブあたり12MB削減
   [リモートオフスクリーン Viewport で透明レイヤを使用しない](https://bugzilla.mozilla.org/show_bug.cgi?id=693938) - アクティブタブで 5MB 削減
 
@@ -150,7 +150,7 @@ http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/
 http://hacks.mozilla.org/2011/09/introducing-aurora-9/   
 
 * UI: [Mac テーマの Lion 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=679708)
-* Lion: 2 本指スワイプナビゲーション
+* Lion: **2 本指スワイプナビゲーション**
 * Video: [単独再生時ウィンドウ中央に表示](https://bugzilla.mozilla.org/show_bug.cgi?id=472942)
 * other: [タブをブックマークバーにドロップしてもブックマークしない](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/322ee2ffce987fe0) - タブの分離をやりやすくするため意図的変更。-> タブアニメーションと一緒にバックアウト
 
@@ -160,7 +160,7 @@ http://hacks.mozilla.org/2011/09/introducing-aurora-9/
   [履歴削除時の応答性改善](https://bugzilla.mozilla.org/show_bug.cgi?id=681420)
 * Memory: [NSPR でのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=676457)
 * DevTools: [console.group/groupEnd/groupCollapsed](https://bugzilla.mozilla.org/show_bug.cgi?id=664131),
-  Style Inspector - デフォルト無効、しかも呼び出し側の UI がないので inspectstyle(document.body) などで呼び出す。
+   Style Inspector - デフォルト無効、しかも呼び出し側の UI がないので inspectstyle(document.body) などで呼び出す。
 * Multimedia: [Media Fragment URI](https://bugzilla.mozilla.org/show_bug.cgi?id=648595)
 
 * CSS: [**font-stretch** for pdf.js](https://bugzilla.mozilla.org/show_bug.cgi?id=3512),
