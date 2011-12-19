@@ -81,7 +81,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
  * [JS多いページでは17%, 全体でも 5% 削減](http://blog.mozilla.com/dmandelin/2011/12/06/mozilla-js-development-newsletter-1130-1206/)
  * [マイナビの比較記事](http://news.mynavi.jp/news/2011/12/09/019/index.html) では 10 に比べてブラウザ全体で 12%, タブ単体で19% 削減 
 * JS Engine: [TraceMonkey よ永遠に](https://bugzilla.mozilla.org/show_bug.cgi?id=698201) - JS エンジンのバイナリサイズが 0.5MB 小さくなった...
-* Devtools: [Style Editor の同梱](https://bugzilla.mozilla.org/show_bug.cgi?id=583041)
+* Devtools: [Style Editor の同梱](https://bugzilla.mozilla.org/show_bug.cgi?id=583041),
+   [Tilt 標準搭載](https://bugzilla.mozilla.org/show_bug.cgi?id=689920)
 * WebDev: [outerHTML サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=92264)
 * WebAPI: [Vibrator API](https://bugzilla.mozilla.org/show_bug.cgi?id=679966) - [demo](http://people.mozilla.org/~jhammink/webapi_test_pages/VibratorAPIdemo.html)
 * Network: [SPDY プロトコル対応(デフォルトオフ)](https://bugzilla.mozilla.org/show_bug.cgi?id=528288) network.http.spdy.enabled=true で有効化
