@@ -3,6 +3,7 @@
 * [Dive Into HTML5](http://diveintohtml5.info/past.html)
 * [Interview with Ian Hickson](http://www.webstandards.org/2009/05/13/interview-with-ian-hickson-editor-of-the-html-5-specification/)
 * [HTML WG Wiki - History](http://www.w3.org/html/wg/wiki/History)
+* [A Brief History of HTML5](http://net.tutsplus.com/articles/general/a-brief-history-of-html5/)
 
 ### 1989
 * Tim Berners-Leeが後の HTML となる仕様の提案 http://www.w3.org/History/1989/proposal.html

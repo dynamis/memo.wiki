@@ -33,7 +33,12 @@
   * [PC 版カメラ UI モック](http://people.mozilla.com/~jboriss/specs/first_spec.png)
   * [11 月時点の Web API 対応まとめ](http://johnhammink.blogspot.com/2011/11/lets-have-look-at-some-recently-landed.html)
 
-* [Video](http://msujaws.wordpress.com/2011/10/07/enhancements-for-html5-videos-in-firefox/): ビデオコントロールにフルスクリーンボタン、自動再生でないビデオ中央に再生ボタン
+* DevTools: 
+  [HTMLビューの編集機能](https://wiki.mozilla.org/DevTools/Features/HTMLTreeEditor),
+  [疑似クラスをロック](https://wiki.mozilla.org/DevTools/Features/PseudoClassLock)
+  [コマンドライン](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/6c620eaab38bc06d)
+
+* [Video](http://msujaws.wordpress.com/2011/10/07/enhancements-for-html5-videos-in-firefox/): 自動再生でないビデオ中央に再生ボタン
 * Memory (Memshrink Project): 
   * 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189)
   * [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
@@ -60,6 +65,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0
 
 * Silent Update: background update?
 
+* DevTools: [ソースコードに行番号表示](https://bugzilla.mozilla.org/show_bug.cgi?id=246620)
+
 ## <a name="firefox11"/> Firefox 11 (2012/03/13)
 https://developer.mozilla.org/en/Firefox_11_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0  
@@ -67,18 +74,27 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
 * [**Chrome データインポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=505192)
 * Silent Update: [Windows の UAC ダイアログを無くす](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)
 * Sync: [**アドオンの同期**](https://bugzilla.mozilla.org/show_bug.cgi?id=534956)
+  * [アドオン設定はアドオン側で指定した場合のみ同期](https://developer.mozilla.org/en/Firefox_Sync/Syncing_custom_preferences)
+* Video: 右クリックだけでなくビデオコントロールにフルスクリーンボタンを追加、2秒以上操作しないとコントロールをフェードアウト、ビデオ単独再生時にウィンドウサイズより大きいビデオは縮小、loop属性サポート
+* Audio: 読み込み中スロバ—非表示
+* Image: 単独読み込み時ウィンドウ中央に表示
+
 * Memory: [**ObjShrink**](http://blog.mozilla.com/nnethercote/2011/11/01/spidermonkey-is-on-a-diet/) ([JSObject の使用メモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=687788)),
   [JSFunction のメモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697537)
   * [JS多いページでは17%, 全体でも 5% 削減](http://blog.mozilla.com/dmandelin/2011/12/06/mozilla-js-development-newsletter-1130-1206/)
   * [マイナビの比較記事](http://news.mynavi.jp/news/2011/12/09/019/index.html) では 10 に比べてブラウザ全体で 12%, タブ単体で19% 削減 
   * JS Engine: [TraceMonkey よ永遠に](https://bugzilla.mozilla.org/show_bug.cgi?id=698201) - JS エンジンのバイナリサイズが 0.5MB 小さくなった...
+* [オフライン作業用データだけの消去が可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=538588)
 
 * Devtools: [**Style Editor**](https://bugzilla.mozilla.org/show_bug.cgi?id=583041),
    [**Tilt** (インスペクタの 3D ボタンで起動)](https://bugzilla.mozilla.org/show_bug.cgi?id=689920)
-* WebDev: [**outerHTML サポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=92264)
+* WebDev: [**outerHTML サポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=92264),
+  [FullScreen API の強化](http://blog.pearce.org.nz/2011/12/changes-to-dom-full-screen-api-in.html)
+* IndexedDB: [ファイルの保存をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=661877)
 * WebAPI: [**Vibrator API**](https://bugzilla.mozilla.org/show_bug.cgi?id=679966) - [demo](http://people.mozilla.org/~jhammink/webapi_test_pages/VibratorAPIdemo.html),
    [Battery API on Windows](https://bugzilla.mozilla.org/show_bug.cgi?id=696049)
-* Network: [**SPDY プロトコル対応**(デフォルトオフ)](https://bugzilla.mozilla.org/show_bug.cgi?id=528288) network.http.spdy.enabled=true で有効化できるがまだ実用じゃない
+* Network: [**SPDY プロトコル対応**(デフォルトオフ)](https://bugzilla.mozilla.org/show_bug.cgi?id=528288) network.http.spdy.enabled=true で有効化できるがまだ実用じゃない,
+   [WebSocket API update (RFC 6455)](https://bugzilla.mozilla.org/show_bug.cgi?id=666349)
 * other: [hang-detector](https://bugzilla.mozilla.org/show_bug.cgi?id=429592)
 
 * [**Native UI**](https://wiki.mozilla.org/Fennec/NativeUI)
@@ -104,7 +120,8 @@ http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/
   * [プロジェクトページ](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible), [メインバグ](https://bugzilla.mozilla.org/show_bug.cgi?id=692664)
   * バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
 
-* UI: **進むボタンが[オフの時は非表示に](http://mozillalinks.org/2011/11/forward-button-to-become-optional-in-firefox/)**
+* UI: **進むボタンが[オフの時は非表示に](http://mozillalinks.org/2011/11/forward-button-to-become-optional-in-firefox/)**,
+   [ATOK 確定UNDO対応](https://bugzilla.mozilla.org/show_bug.cgi?id=477291)
 * Sync: [セットアップ UI の改善](https://bugzilla.mozilla.org/show_bug.cgi?id=589980)
 * Video: **スクリーンキャプチャ**と[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
 * Memory: [jemalloc on Mac 10.6](https://bugzilla.mozilla.org/show_bug.cgi?id=414946),
@@ -176,7 +193,7 @@ http://hacks.mozilla.org/2011/09/introducing-aurora-9/
 * Android WebDev: [**Camera Capture**](http://jsbin.com/iwerow/27/),
   [HTML5 Forms](http://lucasr.org/2011/09/20/html5-form-validation-in-firefox-mobile/) [Validation UI](https://bugzilla.mozilla.org/show_bug.cgi?id=605365)
 * Android Perf: 起動時の Java Native UI, [画像の decode on draw](https://bugzilla.mozilla.org/show_bug.cgi?id=573583) は[モバイルで特にメモリ削減に効果大](http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/)
-* [Amazon App Store](http://www.amazon.com/mobile-apps/b?ie=UTF8&node=2350149011) でも提供予定？
+* [Amazon App Store](http://www.amazon.com/mobile-apps/b?ie=UTF8&node=2350149011) でも提供開始
 
 ## <a name="firefox8"/> Firefox 8 (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
@@ -313,7 +330,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0
 * Feature: **Sync**
 * Design: **Firefoxボタン**, **Tab on Top**
 * ステータスバー: **ステータスバー廃止**、ステータスパネルとアドオンバーが残る
-* Perf: **JägerMonkey**, [omni.jar](https://developer.mozilla.org/en/About_omni.jar) & [omni.jsr](https://developer.mozilla.org/en/Theme_changes_in_Firefox_4)
+* Perf: **JägerMonkey**, [omni.jar](https://developer.mozilla.org/en/About_omni.jar) & [omni.jsr](https://developer.mozilla.org/en/Theme_changes_in_Firefox_4),
+  [TLS false start](https://bugzilla.mozilla.org/show_bug.cgi?id=583908) ただし互換性問題があるので[デフォルトオフ](https://bugzilla.mozilla.org/show_bug.cgi?id=591523)
 * DevTools: Web Console
 
 * HTML: **Parser**, sections, \<video preload>, \<video bufferd>

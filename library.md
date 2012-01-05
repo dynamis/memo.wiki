@@ -201,6 +201,10 @@ iOS や Android などのモバイル向けネイティブアプリを開発す�
   * [Adobe が開発元 Nitobi を買収](http://www.adobe.com/jp/aboutadobe/pressroom/pressreleases/20111004_AdobeAquiresNitobi.html)
   * [Apache プロジェクトに](http://wiki.phonegap.com/w/page/46311152/apache-callback-proposal)
 
+## Prototyping Tools
+* [Mockingbird](https://gomockingbird.com/)
+* [Pencil](http://pencil.evolus.vn/en-US/Home.aspx)
+
 ## Authoring Tools
 Web 標準を何かしらサポートするオーサリングツール
 
