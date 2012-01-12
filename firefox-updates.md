@@ -64,18 +64,28 @@ https://developer.mozilla.org/en/Firefox_12_for_developers
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0  
 
 * Silent Update: background update?
+* Silent Update: [Firefox 更新用サービスにより](https://bugzilla.mozilla.org/show_bug.cgi?id=481815) [Windows の UAC ダイアログを無くす](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)
+* UI: [タブ一覧ボタンはタブが増えてオーバーフローした時にだけ表示](https://bugzilla.mozilla.org/show_bug.cgi?id=714281)
+
+* other: [辞書に追加を取り消し](https://bugzilla.mozilla.org/show_bug.cgi?id=352037),
+   [オフラインモードで「再読み込み」したらオンラインモードに](https://bugzilla.mozilla.org/show_bug.cgi?id=435325)
 
 * DevTools: [ソースコードに行番号表示](https://bugzilla.mozilla.org/show_bug.cgi?id=246620)
+
+* WebDev: [border-image を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995),
+   [データ読み込み済み画像はデコード中にプログレッシブ表示しない]（https://bugzilla.mozilla.org/show_bug.cgi?id=695859）
+* MathML: [半年のステータスレポート](http://www.maths-informatique-jeux.com/blog/frederic/?post/2012/01/10/Mozilla-MathML-Project%3A-status-report) - MathML 中でも rtl 対応 とか
 
 ## <a name="firefox11"/> Firefox 11 (2012/03/13)
 https://developer.mozilla.org/en/Firefox_11_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0  
+http://hacks.mozilla.org/2011/12/introducing-aurora-11-with-tons-of-new-features-and-improvements/  
+http://hacks.mozilla.org/2011/12/new-developer-tools-in-firefox-11-aurora/  
 
 * [**Chrome データインポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=505192)
-* Silent Update: [Windows の UAC ダイアログを無くす](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)
 * Sync: [**アドオンの同期**](https://bugzilla.mozilla.org/show_bug.cgi?id=534956)
   * [アドオン設定はアドオン側で指定した場合のみ同期](https://developer.mozilla.org/en/Firefox_Sync/Syncing_custom_preferences)
-* Video: 右クリックだけでなくビデオコントロールにフルスクリーンボタンを追加、2秒以上操作しないとコントロールをフェードアウト、ビデオ単独再生時にウィンドウサイズより大きいビデオは縮小、loop属性サポート
+* Video: 右クリックだけでなくビデオコントロールにフルスクリーンボタンを追加、2秒以上操作しないとコントロールをフェードアウト、ビデオ単独再生時にウィンドウサイズより大きいビデオは縮小、[loop属性サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=449157)
 * Audio: 読み込み中スロバ—非表示
 * Image: 単独読み込み時ウィンドウ中央に表示
 
@@ -84,17 +94,22 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
   * [JS多いページでは17%, 全体でも 5% 削減](http://blog.mozilla.com/dmandelin/2011/12/06/mozilla-js-development-newsletter-1130-1206/)
   * [マイナビの比較記事](http://news.mynavi.jp/news/2011/12/09/019/index.html) では 10 に比べてブラウザ全体で 12%, タブ単体で19% 削減 
   * JS Engine: [TraceMonkey よ永遠に](https://bugzilla.mozilla.org/show_bug.cgi?id=698201) - JS エンジンのバイナリサイズが 0.5MB 小さくなった...
+* Perf: [マルチスレッドで SSL の並列接続可能に](http://boomswaggerboom.wordpress.com/2012/01/02/mozillas-networking-team-in-2011/)
 * [オフライン作業用データだけの消去が可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=538588)
 
 * Devtools: [**Style Editor**](https://bugzilla.mozilla.org/show_bug.cgi?id=583041),
    [**Tilt** (インスペクタの 3D ボタンで起動)](https://bugzilla.mozilla.org/show_bug.cgi?id=689920)
 * WebDev: [**outerHTML サポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=92264),
-  [FullScreen API の強化](http://blog.pearce.org.nz/2011/12/changes-to-dom-full-screen-api-in.html)
+   [FullScreen API の強化](http://blog.pearce.org.nz/2011/12/changes-to-dom-full-screen-api-in.html),
+   [@media や @document での @規則入れ子を可能に]（https://bugzilla.mozilla.org/show_bug.cgi?id=511909）,
+   [引数なしの requestAnimationFrame() 廃止](https://bugzilla.mozilla.org/show_bug.cgi?id=704171)
 * IndexedDB: [ファイルの保存をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=661877)
 * WebAPI: [**Vibrator API**](https://bugzilla.mozilla.org/show_bug.cgi?id=679966) - [demo](http://people.mozilla.org/~jhammink/webapi_test_pages/VibratorAPIdemo.html),
    [Battery API on Windows](https://bugzilla.mozilla.org/show_bug.cgi?id=696049)
-* Network: [**SPDY プロトコル対応**(デフォルトオフ)](https://bugzilla.mozilla.org/show_bug.cgi?id=528288) network.http.spdy.enabled=true で有効化できるがまだ実用じゃない,
-   [WebSocket API update (RFC 6455)](https://bugzilla.mozilla.org/show_bug.cgi?id=666349)
+* [Network](http://boomswaggerboom.wordpress.com/2012/01/02/mozillas-networking-team-in-2011/): [**SPDY プロトコル対応**(デフォルトオフ)](https://bugzilla.mozilla.org/show_bug.cgi?id=528288) network.http.spdy.enabled=true で有効化できるがまだ実用じゃない,
+   [WebSocket API update (RFC 6455)](https://bugzilla.mozilla.org/show_bug.cgi?id=666349),
+   [MozWebSocket が prefix なしの WebSocket に](https://bugzilla.mozilla.org/show_bug.cgi?id=695635),
+   [WebSockets でも HSTS サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=664284)
 * other: [hang-detector](https://bugzilla.mozilla.org/show_bug.cgi?id=429592)
 
 * [**Native UI**](https://wiki.mozilla.org/Fennec/NativeUI)
@@ -102,6 +117,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0
   * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html), [Nightly 切り替え時の案内](http://starkravingfinkle.org/blog/2011/11/firefox-for-android-nightly-channel-switches-to-native-ui-builds/)
   * [エラーコンソールはシステムログに](http://starkravingfinkle.org/blog/2011/12/firefox-for-android-wheres-the-error-console/)
 * Android:  [Readability](https://wiki.mozilla.org/Fennec/Features/readability) - [フレームサイズに応じた最小フォントサイズ](https://bugzilla.mozilla.org/show_bug.cgi?id=627842)
+* Android Perf: [スクロール時にしましま背景になりにくくなった](http://masalalabs.ca/2012/01/measuring-reduced-checkerboarding-in-mobile-fennec/)
+   [DNS パフォーマンス向上](http://boomswaggerboom.wordpress.com/2011/12/18/improving-dns-performance-in-firefox-for-android/)
 
 ## <a name="firefox10"/> Firefox 10 = ESR 10 (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
@@ -129,7 +146,8 @@ http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/
   [nsTArray](https://developer.mozilla.org/en/XPCOM_array_guide#nsTArray.3CT.3E) を [nsAutoTArray にして malloc 削減](https://bugzilla.mozilla.org/show_bug.cgi?id=681755),
   JS Shape 用メモリを [プロパティの少ないテーブルは作らない](https://bugzilla.mozilla.org/show_bug.cgi?id=697646)、[KidHashの削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697931)などによって 30~50% 削減,
   Tracing を [Chrome でも無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=693815)、[ビルドもしない](https://bugzilla.mozilla.org/show_bug.cgi?id=697666)
-* Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025)
+* Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025),
+   [ダウンロード時の CPU 負荷が大幅低下 (~50%)](http://msujaws.wordpress.com/2011/12/17/nuking-parts-of-firefoxs-main-thead-io/)
 * Startup: [終了時にアップデート](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)
 * Snappy: [応答性プロファイラ導入](https://developer.mozilla.org/en/Performance/Profiling_with_the_Built-in_Profiler)
 
@@ -193,7 +211,7 @@ http://hacks.mozilla.org/2011/09/introducing-aurora-9/
 * Android WebDev: [**Camera Capture**](http://jsbin.com/iwerow/27/),
   [HTML5 Forms](http://lucasr.org/2011/09/20/html5-form-validation-in-firefox-mobile/) [Validation UI](https://bugzilla.mozilla.org/show_bug.cgi?id=605365)
 * Android Perf: 起動時の Java Native UI, [画像の decode on draw](https://bugzilla.mozilla.org/show_bug.cgi?id=573583) は[モバイルで特にメモリ削減に効果大](http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/)
-* [Amazon App Store](http://www.amazon.com/mobile-apps/b?ie=UTF8&node=2350149011) でも提供開始
+* [Amazon App Store](http://www.amazon.com/mobile-apps/b?ie=UTF8&node=2350149011) でも提供開始 → [すぐに中止](https://bugzilla.mozilla.org/show_bug.cgi?id=713777)
 
 ## <a name="firefox8"/> Firefox 8 (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  

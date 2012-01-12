@@ -162,6 +162,7 @@ WebGL を使っていろいろ描く
 * [HTML5 Boilerplate](http://html5boilerplate.com/) - HTML5 サイトの定型文
 
 ## MVC Framework
+* [J	avaScriptのMVCフレームワークと仲間たち](http://dev.classmethod.jp/ria/javascript-mvc-frameworks/)
 * [Backbone.js](http://documentcloud.github.com/backbone/)
 * [AGILITY.JS](http://agilityjs.com/)
 * [ActiveJS](http://www.activejs.org/)
