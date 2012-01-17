@@ -7,12 +7,10 @@
 * Release Tracking https://wiki.mozilla.org/Features/Release_Tracking
 * Inbox https://wiki.mozilla.org/Features/Inbox
 * Desktop https://wiki.mozilla.org/Features/Desktop
-   * [Chrome Migration](https://wiki.mozilla.org/Firefox/Features/Chrome_migration),
      [Verified Email Client](https://wiki.mozilla.org/Identity/Features/Firefox-native_Verified_Email_Client),
      [New Tab Page](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page),
      [Multi Search](https://wiki.mozilla.org/Features/Desktop/multi-Search),
      [Global App Tab](https://wiki.mozilla.org/Global_App_Tabs),
-     [50ms Assert](https://wiki.mozilla.org/Firefox/Features/50ms_ASSERT),
      [Panel Base Download Manager](https://wiki.mozilla.org/User:P.A./Panel-based_Download_Manager),   
 * Mobile https://wiki.mozilla.org/Features/Mobile
    * [Flash](https://wiki.mozilla.org/Fennec/Features/Plugins),
@@ -58,6 +56,10 @@ https://developer.mozilla.org/en/Firefox_13_for_developers
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0  
 
 * [Mac OS 10.5 サポート終了？](groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a)
+
+* BrowserID: [BrowserIDサポートの組み込み](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)？
+
+* test [テスト日本語入力](aa)
 
 ## <a name="firefox12"/> Firefox 12 (2012/04/24)
 https://developer.mozilla.org/en/Firefox_12_for_developers  
@@ -116,7 +118,8 @@ http://hacks.mozilla.org/2011/12/new-developer-tools-in-firefox-11-aurora/
   * Flash サポート
   * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html), [Nightly 切り替え時の案内](http://starkravingfinkle.org/blog/2011/11/firefox-for-android-nightly-channel-switches-to-native-ui-builds/)
   * [エラーコンソールはシステムログに](http://starkravingfinkle.org/blog/2011/12/firefox-for-android-wheres-the-error-console/)
-* Android:  [Readability](https://wiki.mozilla.org/Fennec/Features/readability) - [フレームサイズに応じた最小フォントサイズ](https://bugzilla.mozilla.org/show_bug.cgi?id=627842)
+* Android:  フルスクリーンモードをサポート,
+   [Readability](https://wiki.mozilla.org/Fennec/Features/readability) - [フレームサイズに応じた最小フォントサイズ](https://bugzilla.mozilla.org/show_bug.cgi?id=627842)
 * Android Perf: [スクロール時にしましま背景になりにくくなった](http://masalalabs.ca/2012/01/measuring-reduced-checkerboarding-in-mobile-fennec/)
    [DNS パフォーマンス向上](http://boomswaggerboom.wordpress.com/2011/12/18/improving-dns-performance-in-firefox-for-android/)
 
@@ -190,8 +193,9 @@ http://hacks.mozilla.org/2011/09/introducing-aurora-9/
 
 * Perf: **Type Inference** (同時に Tracing は Content で無効に),
   [chunked XHR](https://bugzilla.mozilla.org/show_bug.cgi?id=687087),
-  [画像表示時のみデコード](https://bugzilla.mozilla.org/show_bug.cgi?id=573583),
-  [履歴削除時の応答性改善](https://bugzilla.mozilla.org/show_bug.cgi?id=681420)
+  [画像表示時のみデコード（バックグラウンドタブでデコード後破棄する事が多かった）](https://bugzilla.mozilla.org/show_bug.cgi?id=573583),
+  [履歴削除時の応答性改善](https://bugzilla.mozilla.org/show_bug.cgi?id=681420),
+  [ディスクキャッシュオブジェクトの最大サイズ設定(browser.cache.disk.max_entry_size)を5MBから50MBに](https://bugzilla.mozilla.org/show_bug.cgi?id=647391)
 * Memory: [NSPR でのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=676457)
 * DevTools: [console.group/groupEnd/groupCollapsed](https://bugzilla.mozilla.org/show_bug.cgi?id=664131),
    Style Inspector - デフォルト無効、しかも呼び出し側の UI がないので inspectstyle(document.body) などで呼び出す。
