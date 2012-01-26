@@ -34,16 +34,25 @@
 ## CSS
 CSS 周りのツールとか(膨大にありすぎるので適当...)
 
-* [CSS3 Patterns](http://leaverou.me/css3patterns/)
-* [CSS3 Generator.com](http://www.css3generator.com/)
-* [CSS Button Maker](http://css-tricks.com/examples/ButtonMaker/)
-* [Layer Styles](http://www.layerstyles.org/)
-* [CSS Type Set](http://csstypeset.com/)
-* [CSS Layout Generator](http://csscreator.com/version2/pagelayout.php)
-* [CSS Transform Generator](http://westciv.com/tools/transforms/)
-* [CSS3 Gradient Generator](http://gradients.glrzad.com/)
-* [CSS Pattern Generator](http://www.patternify.com/)
-* [Background Maker](http://ie.microsoft.com/testdrive/Graphics/CSSGradientBackgroundMaker/Default.html)
+* フォント
+  * [CSS Type Set](http://csstypeset.com/)
+* レイヤー
+  * [Layer Styles](http://www.layerstyles.org/)
+* ページレイアウト
+  * [CSS Layout Generator](http://csscreator.com/version2/pagelayout.php)
+* Transform
+  * [CSS Transform Generator](http://westciv.com/tools/transforms/)
+  * http://www.westciv.com/tools/3Dtransforms/index.html
+* いろいろなスタイル
+  * [CSS3 Generator.com](http://www.css3generator.com/)
+* ボタン
+  * [CSS Button Maker](http://css-tricks.com/examples/ButtonMaker/)
+* パターンや背景デザイン
+  * [CSS3 Patterns Gallary](http://leaverou.me/css3patterns/)
+  * [CSS3 Gradient Generator](http://gradients.glrzad.com/)
+  * [CSS Pattern Generator](http://www.patternify.com/)
+  * [Background Maker](http://ie.microsoft.com/testdrive/Graphics/CSSGradientBackgroundMaker/Default.html)
+
 
 ## CSS Meta Language
 CSS をメンテナンスしやすくするためのメタ言語とライブラリ

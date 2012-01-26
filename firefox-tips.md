@@ -64,3 +64,16 @@
   * 実行、調査、表示の機能は範囲選択して右クリックメニューでも実行可能。その場合選択された部分だけが実行されるのでコードを書き直さずとも特定の変数の調査などができて便利
 
 
+## FAQ
+* [高速リリースサイクルに関するよくある質問](http://mozilla.jp/firefox/preview/faq/)
+* [法人向け情報 - よくある質問](http://mozilla.jp/business/faq/)
+
+## Trouble Shooting
+* サポートサイトドキュメント
+  * [基本的なトラブルシューティング](http://support.mozilla.com/ja/kb/Basic%20Troubleshooting)
+  * [Firefox がハングアップする](http://support.mozilla.com/ja/kb/Firefox%20hangs)
+  * [Firefox がクラッシュする](http://support.mozilla.com/ja/kb/Firefox%20crashes)
+  * [プラグインのトラブルシューティング](http://support.mozilla.com/ja/kb/Troubleshooting%20plugins)
+
+* Mozilla Japan
+  * [Firefox 4 トラブルシューティング](http://mozilla.jp/blog/entry/6738/)

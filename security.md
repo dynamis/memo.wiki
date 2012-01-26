@@ -118,6 +118,11 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
 * SIM カード固有の ICC-ID を使っていたため iPad ユーザのメールアドレス流出 http://www.itmedia.co.jp/enterprise/articles/1006/11/news034.html
 * iOS5 からは UDID 利用禁止 http://techcrunch.com/2011/08/19/apple-ios-5-phasing-out-udid/
 
+## i-mode 関連
+* sp モードでメールアドレスが他人のものに置き換わる大規模障害発生
+  * 原因は IP=メールアドレスという対応付け http://itpro.nikkeibp.co.jp/article/NEWS/20111222/377225/
+> NTTドコモはこの件について「spモードシステムはIP網の中で動いており、パケットのIPアドレスとユーザーをひも付けるのは自然の発想だった」としている。当然、iモードメールのメールアドレスも、最終的にはIPアドレスとひも付けられている。
+
 ## プラグイン関連
 * Flash
 * Java
