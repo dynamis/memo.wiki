@@ -90,6 +90,23 @@
 * Chrome ブラウザ中に Chromebook の広告掲載開始 (2011/11/24)
  * http://japan.cnet.com/news/service/35011016/
 
+## Google Wallet
+* Google ウォレット プライバシー ポリシー  http://wallet.google.com/files/privacy.html
+
+* [Google Checkout は Google ウォレットに統合](http://support.google.com/wallet/bin/answer.py?hl=ja&answer=1691527)
+
+* キャリアの決済サービスも Google ウォレットの決済方法として連携
+  * (docomo コンテンツ決済サービス)[http://www.nttdocomo.co.jp/service/provider/spmode/function/payment/]  
+  > AndroidマーケットTMでのコンテンツ購入の決済手段（Google ウォレットTM）において、従来のクレジットカード決済に加え、spモードの「コンテンツ決済サービス」も選べるようになります。
+  * [「Android™ マーケット」への「auかんたん決済」提供開始について](http://www.kddi.com/corporate/news_release/2011/0228/index.html)
+  > クレジットカードによる決済に加えて「auかんたん決済」を提供することにより、auのAndroid™ 搭載スマートフォンをご利用のお客さまは、より簡単にアプリケーションを購入することができます。
+
+* [Google Checkout でのアプリ購入時、必要ないのに開発者に電話番号が開示されていた](http://support.google.com/checkout/bin/answer.py?hl=ja&answer=105821)  
+
+> Google Checkout マーチャントセンターとその API において不具合が発見されました。これにより、通常、発送を伴う物販において販売者が見られる**購入者の電話番号**が、デジタル製品を販売している販売者の Checkout マーチャントセンターで一時的に見られるようになっていました。この問題は現在、修正され、API についても数日以内に修正される予定です。本件において影響を受けたの購入者の方にお詫びいたします。
+
+[番地を除く住所は「キャリアやカード会社に問い合わせる際などに必要なため」継続開示](http://internet.watch.impress.co.jp/docs/news/20120113_504458.html)
+
 ## Amazon Silk
 * [Help > Amazon Silk](http://www.amazon.com/gp/help/customer/display.html//ref=amb_link_357584342_3?ie=UTF8&nodeId=200775440&pf_rd_m=ATVPDKIKX0DER&pf_rd_s=center-21-0&pf_rd_r=1KFPCER73E2ZEW6GS26V&pf_rd_t=201&pf_rd_p=1321395082&pf_rd_i=B0051VVOB2)
 
@@ -118,9 +135,16 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
 * SIM カード固有の ICC-ID を使っていたため iPad ユーザのメールアドレス流出 http://www.itmedia.co.jp/enterprise/articles/1006/11/news034.html
 * iOS5 からは UDID 利用禁止 http://techcrunch.com/2011/08/19/apple-ios-5-phasing-out-udid/
 
+* [iTunes Store (App Store, iBookstore) サービス規約](http://www.apple.com/legal/itunes/jp/terms.html)
+
+* iBooks Author
+  * [作ったコンテンツの有償販売は iBookstoreに限られる](http://support.apple.com/kb/HT5071#7)  
+  > Can I distribute works created with iBooks Author as part of a product or service that charges a subscription-based fee?  
+  > Books created with iBooks Author may not be sold as part of a subscription-based product or service. iBooks Author books must be distributed free of charge or made available for sale via the iBookstore.
+
 ## i-mode 関連
 * sp モードでメールアドレスが他人のものに置き換わる大規模障害発生
-  * 原因は IP=メールアドレスという対応付け http://itpro.nikkeibp.co.jp/article/NEWS/20111222/377225/
+  * 原因は IP=メールアドレスという対応付け http://itpro.nikkeibp.co.jp/article/NEWS/20111222/377225/  
 > NTTドコモはこの件について「spモードシステムはIP網の中で動いており、パケットのIPアドレスとユーザーをひも付けるのは自然の発想だった」としている。当然、iモードメールのメールアドレスも、最終的にはIPアドレスとひも付けられている。
 
 ## プラグイン関連

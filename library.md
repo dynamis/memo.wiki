@@ -62,6 +62,7 @@ CSS をメンテナンスしやすくするためのメタ言語とライブラ�
   * [LESS CSS Plugin for Coda](http://incident57.com/coda/index2.php)
 
 * [Sass](http://sass-lang.com/) - LESS より少し複雑だが多機能
+  * [古い SASS と新しい CSS に近い構文の SCSS の二種類がある](http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html)
 
 ## WebFonts
 Web フォント周りのサービスやツール
@@ -171,6 +172,7 @@ WebGL を使っていろいろ描く
 * [HTML5 Boilerplate](http://html5boilerplate.com/) - HTML5 サイトの定型文
 
 ## MVC Framework
+* [J	avaScriptのMVCフレームワークと仲間たち](http://dev.classmethod.jp/ria/javascript-mvc-frameworks/)
 * [Backbone.js](http://documentcloud.github.com/backbone/)
 * [AGILITY.JS](http://agilityjs.com/)
 * [ActiveJS](http://www.activejs.org/)
@@ -209,6 +211,10 @@ iOS や Android などのモバイル向けネイティブアプリを開発す�
 * [PhoneGap](http://phonegap.com/) - iOS/Android 以外に BlackBerry なども
   * [Adobe が開発元 Nitobi を買収](http://www.adobe.com/jp/aboutadobe/pressroom/pressreleases/20111004_AdobeAquiresNitobi.html)
   * [Apache プロジェクトに](http://wiki.phonegap.com/w/page/46311152/apache-callback-proposal)
+
+## Prototyping Tools
+* [Mockingbird](https://gomockingbird.com/)
+* [Pencil](http://pencil.evolus.vn/en-US/Home.aspx)
 
 ## Authoring Tools
 Web 標準を何かしらサポートするオーサリングツール
