@@ -30,6 +30,7 @@
   * [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
   * [PC 版カメラ UI モック](http://people.mozilla.com/~jboriss/specs/first_spec.png)
   * [11 月時点の Web API 対応まとめ](http://johnhammink.blogspot.com/2011/11/lets-have-look-at-some-recently-landed.html)
+  * [ポップアップは一度までに](https://bugzilla.mozilla.org/show_bug.cgi?id=675574)
 
 * DevTools: 
   [HTMLビューの編集機能](https://wiki.mozilla.org/DevTools/Features/HTMLTreeEditor),
@@ -67,16 +68,24 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0
 
 * Silent Update: background update?
 * Silent Update: [Firefox 更新用サービスにより](https://bugzilla.mozilla.org/show_bug.cgi?id=481815) [Windows の UAC ダイアログを無くす](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)
-* UI: [タブ一覧ボタンはタブが増えてオーバーフローした時にだけ表示](https://bugzilla.mozilla.org/show_bug.cgi?id=714281)
+* New Tab: [新規タブページ](https://bugzilla.mozilla.org/show_bug.cgi?id=455553)
+* Locationbar: [インラインオートコンプリート](https://bugzilla.mozilla.org/show_bug.cgi?id=566489)
+* UI: [タブ一覧ボタンはタブが増えてオーバーフローした時にだけ表示](https://bugzilla.mozilla.org/show_bug.cgi?id=714281),
+  [スムーズスクロールをデフォルトオンに](https://bugzilla.mozilla.org/show_bug.cgi?id=198964)
+* Azure: [CoreGraphics Azure backend (only canvas)](https://bugzilla.mozilla.org/show_bug.cgi?id=692879)
 
 * other: [辞書に追加を取り消し](https://bugzilla.mozilla.org/show_bug.cgi?id=352037),
    [オフラインモードで「再読み込み」したらオンラインモードに](https://bugzilla.mozilla.org/show_bug.cgi?id=435325)
 
-* DevTools: [ソースコードに行番号表示](https://bugzilla.mozilla.org/show_bug.cgi?id=246620)
+* DevTools: [ソースコードに行番号表示](https://bugzilla.mozilla.org/show_bug.cgi?id=246620),
+  GCLI 投入
 
 * WebDev: [border-image を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995),
+   [text-align-last サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=536557)
    [データ読み込み済み画像はデコード中にプログレッシブ表示しない]（https://bugzilla.mozilla.org/show_bug.cgi?id=695859）
 * MathML: [半年のステータスレポート](http://www.maths-informatique-jeux.com/blog/frederic/?post/2012/01/10/Mozilla-MathML-Project%3A-status-report) - MathML 中でも rtl 対応 とか
+
+* Android: [マルチタッチサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=603008)
 
 ## <a name="firefox11"/> Firefox 11 (2012/03/13)
 https://developer.mozilla.org/en/Firefox_11_for_developers  
@@ -115,7 +124,7 @@ http://hacks.mozilla.org/2011/12/new-developer-tools-in-firefox-11-aurora/
 * other: [hang-detector](https://bugzilla.mozilla.org/show_bug.cgi?id=429592)
 
 * [**Native UI**](https://wiki.mozilla.org/Fennec/NativeUI)
-  * Flash サポート
+  * Flash サポート (Android 2.2, 2.3 でのみサポート、Flash はメーカー同梱ビルドではなく Adobe がリリースしたものを使うこと)
   * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html), [Nightly 切り替え時の案内](http://starkravingfinkle.org/blog/2011/11/firefox-for-android-nightly-channel-switches-to-native-ui-builds/)
   * [エラーコンソールはシステムログに](http://starkravingfinkle.org/blog/2011/12/firefox-for-android-wheres-the-error-console/)
 * Android:  フルスクリーンモードをサポート,
@@ -164,6 +173,7 @@ http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/
   [GCLI](https://wiki.mozilla.org/DevTools/Features/GCLI) のプロトタイプ（まだ実用じゃない）をデフォルトオフで同梱
 
 * CSS: [**3D Transform**](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
+* JavaScript: Strict Mode で E4X が利用不可能に
 * Design: [Graphite2 サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=631479)
 * Workers: [**Worker(dataURL)** が可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=699857) 
 * WebDev: [**mouseenter/leave イベント**](https://bugzilla.mozilla.org/show_bug.cgi?id=432698),
@@ -361,11 +371,12 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0
 * CSS: *OpenType Features* ([-moz-font-features-settings](https://dev.mozilla.jp/hacksmozillaorg/firefox-4-font-feature-support/)), **Transitions**, -moz-calc(), -moz-element(), :-moz-any
 * Multimedia: **WebGL**, **WebM**, SVG Animations
 * WebSocket hixie-86 (default off)
-* WebDev: Indexed DB
+* WebDev: [Indexed Database (IndexedDB) の非同期 API](https://developer.mozilla.org/ja/IndexedDB)
 * Security: **CSP**, [クレジットカード番号記憶しない](https://bugzilla.mozilla.org/show_bug.cgi?id=188285)
 * Privacy: **CSS Visited**, **DoNotTrack**
 * JS 1.8.5: [Proxy](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Proxy), Object.create(), Object.defineProperty(), Object.seal(), Object.freeze() etc...
-* JS: [requestAnimationFrame](http://hacks.mozilla.org/2011/08/animating-with-javascript-from-setinterval-to-requestanimationframe/)
+* JS: [requestAnimationFrame](http://hacks.mozilla.org/2011/08/animating-with-javascript-from-setinterval-to-requestanimationframe/),
+  [正規表現エンジンに YARR を利用](https://bugzilla.mozilla.org/show_bug.cgi?id=564953)
 
 ## <a name="firefox3.6"/> Firefox 3.6 (2010-01-21)
 https://developer.mozilla.org/ja/Firefox_3.6_for_developers  

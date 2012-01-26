@@ -135,6 +135,13 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
 * SIM カード固有の ICC-ID を使っていたため iPad ユーザのメールアドレス流出 http://www.itmedia.co.jp/enterprise/articles/1006/11/news034.html
 * iOS5 からは UDID 利用禁止 http://techcrunch.com/2011/08/19/apple-ios-5-phasing-out-udid/
 
+* [iTunes Store (App Store, iBookstore) サービス規約](http://www.apple.com/legal/itunes/jp/terms.html)
+
+* iBooks Author
+  * [作ったコンテンツの有償販売は iBookstoreに限られる](http://support.apple.com/kb/HT5071#7)
+  > Can I distribute works created with iBooks Author as part of a product or service that charges a subscription-based fee?  
+  > Books created with iBooks Author may not be sold as part of a subscription-based product or service. iBooks Author books must be distributed free of charge or made available for sale via the iBookstore.
+
 ## プラグイン関連
 * Flash
 * Java

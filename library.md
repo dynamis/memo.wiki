@@ -53,6 +53,7 @@ CSS をメンテナンスしやすくするためのメタ言語とライブラ�
   * [LESS CSS Plugin for Coda](http://incident57.com/coda/index2.php)
 
 * [Sass](http://sass-lang.com/) - LESS より少し複雑だが多機能
+  * [古い SASS と新しい CSS に近い構文の SCSS の二種類がある](http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html)
 
 ## WebFonts
 Web フォント周りのサービスやツール
