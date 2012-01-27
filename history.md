@@ -154,3 +154,38 @@ W3C 側が互換性を捨てた再出発は無理だと認める。この頃に�
 * 2011/09/29	jQuery Mobile 1.0 RC1 http://jquerymobile.com/blog/2011/09/29/jquery-mobile-1-0rc1-released/
 * 2011/10/13	jQuery 1.7b2 http://blog.jquery.com/2011/10/13/jquery-1-7-beta-2-released/
 * 2011/10/19	jQuery Mobile 1.0 RC2 http://jquerymobile.com/blog/2011/10/19/jquery-mobile-1-0rc2-released/
+
+## Mozilla History
+### 1998
+* 1998/02/23 Netscape により Mozilla Organization 設立
+* 1998/03/31 mozilla.org でソースコード公開
+
+### 2002
+* 2002/06/05 Mozilla 1.0 リリース
+* 2002/09/** Phoenix のバイナリビルドを公開
+  * 初期の開発者は Blake Ross, Dave Hyatt, Pierre Chanial, Joe Hewitt で Asa Dotzler が bug triage, the website などで協力、Brian Ryner がビルドに協力
+* 2002/09/23 Mozilla Phoenix 0.1 リリース
+
+### 2003
+* 2003/05/17 Firebird 0.6 リリース （Phoenix から名称変更）
+* 2003/07/15 Netscape (AOL) との関係を（短期的スタッフの雇用と 200万ドルの寄付などを除き）了し、Mozilla Foundation 設立
+
+### 2004
+* 2004/02/09 Firefox 0.8 リリース (Firebird から名称変更)
+* 2004/02/17 Mozilla Europe 設立
+* 2004/08/19 Mozilla Japan 設立 http://mozilla.jp/press/releases/2004/08/19/
+* 2004/11/09 Firefox 1.0 リリース （日本語版も同時）
+* 2004/12/07 Thunderbird 1.0 リリース (日本語版は 12/24)
+
+### 2005
+* 2005/03/04 Mozilla China Foundation 設立
+* 2005/08/03 Mozilla Foundation が子会社として Mozilla Corporation 設立
+
+### 2006
+* 2006/08/01 Mozilla Labs 設立
+
+### 2008
+* 2008/02/19 Mozilla Messaging 設立
+
+### 2011
+* 2011/04/14 Mozilla Messaging が Mozilla Labs に統合

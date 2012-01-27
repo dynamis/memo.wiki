@@ -84,11 +84,42 @@
 ホワイトリストに入っていないものはイントラネットでも何でもユーザのアクセス URL がユーザを一意に判別する情報その他と一緒に収集される。これを許さなければ SmartScreen フィルタが使えない ＝ 最低限のセキュリティが確保できない ＝ セキュリティかプライバシーかの択一を迫るブラウザ。
 
 ## Google & Chrome のプライバシーポリシー
+* Google の理念 https://www.google.com/intl/ja/about/corporate/company/tenthings.html
+
 * http://www.google.com/intl/ja/privacy/privacy-policy.html
 * http://www.google.com/chrome/intl/ja/privacy.html
 
 * Chrome ブラウザ中に Chromebook の広告掲載開始 (2011/11/24)
  * http://japan.cnet.com/news/service/35011016/
+
+* 2012/03/01 から 1 つのプライバシーポリシーに統一
+  * https://www.google.com/intl/ja/policies/
+  > これまでは Google 全体で 60 を超えるプライバシー ポリシーがありましたが、今回、これらをより短くて読みやすい 1 つのポリシーに統一することにいたしました。新しいポリシーは多様なサービスや機能を網羅いたします。これは、シンプルで美しく、直感的なユーザー エクスペリエンスを Google 全体にわたって実現したいという Google の願いの表れです。 
+
+* プライバシー原則 https://www.google.com/intl/ja/policies/principles/
+  * https://www.google.com/intl/ja/about/corporate/company/privacy_principles.html
+  > 提供された情報は有益なサービスをユーザーに提供する目的のみに使用する。  
+  > 厳しいプライバシー基準とポリシーが反映されたサービスを開発する。  
+  > 個人情報の収集に透明性を持たせる。  
+  > プライバシー保護のレベルをユーザーが選択できるようにする。  
+  > 保持している情報については責任を持って管理する。  
+
+* Google 利用規約 https://www.google.com/intl/ja/policies/terms/
+* プライバシーポリシー https://www.google.com/intl/ja/policies/privacy/preview/
+    > Google は、ご利用のサービスやそのご利用方法に関する情報を収集することがあります。たとえば、Google の広告サービスを使用しているウェブサイトにアクセスされた場合や、Google の広告やコンテンツを表示または操作された場合です。これには以下の情報が含まれます:   
+    > - 端末情報、ログ情報、現在地情報、固有のアプリケーション番号、ローカル ストレージ、Cookie と匿名 ID
+
+    > Google は、どの Google サービスから収集した情報も、そのサービスの提供、維持、保護および改善、新しいサービスの開発、ならびに、Google とユーザーの保護のために利用します。Google は、お客様に合わせてカスタマイズしたコンテンツを提供するため（関連性がより高い検索結果や広告を提供するなど）にも当該情報を利用します。    
+
+    > Google では、広告をお客様のためにカスタマイズして表示する際、Cookie や匿名 ID を機密性の高いカテゴリ（人種、宗教、性的嗜好、健康など）と関連付けることはありません。
+
+    > Google のあるサービスから取得した個人情報を、Google の他のサービスから取得した情報（個人情報など）と結び付けて、たとえば知人との情報の共有を容易にすることがあります。お客様の同意なしに、DoubleClick Cookie 情報を、個人識別情報と結び付けることはありません。
+  
+    > Google の多くのサービスでは、お客様は他のユーザーと情報を共有できます。お客様が情報を公開されると、Google などの検索エンジンのインデックスの登録対象になることがあります。
+
+    > Google は、個人を特定できない集計情報を公開する、およびパートナー（サイト運営者、広告主、接続サイトなど）と共有することがあります。たとえば、Google サービスの一般的な利用傾向を示す情報を公開することがあります。 
+
+* 各国政府の要請で開示したプライバシー情報 http://www.google.com/transparencyreport/governmentrequests/map/
 
 ## Google Wallet
 * Google ウォレット プライバシー ポリシー  http://wallet.google.com/files/privacy.html
