@@ -37,7 +37,8 @@
   [疑似クラスをロック](https://wiki.mozilla.org/DevTools/Features/PseudoClassLock)
   [コマンドライン](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/6c620eaab38bc06d)
 
-* [Video](http://msujaws.wordpress.com/2011/10/07/enhancements-for-html5-videos-in-firefox/): 自動再生でないビデオ中央に再生ボタン
+* [HTML5 Video/Audio のコントロール UI 改善のまとめ](https://wiki.mozilla.org/Firefox/Features/Media_Controls_Refresh)
+
 * Memory (Memshrink Project): 
   * 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189)
   * [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
@@ -66,13 +67,20 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0
 https://developer.mozilla.org/en/Firefox_12_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0  
 
+* Windows 2000, XP SP1 のサポート終了？
+
+* Startup: [アプリタブを再起動時に常に読み込むかどうかの pref 追加](https://bugzilla.mozilla.org/show_bug.cgi?id=708585)
+
 * Silent Update: background update?
 * Silent Update: [Firefox 更新用サービスにより](https://bugzilla.mozilla.org/show_bug.cgi?id=481815) [Windows の UAC ダイアログを無くす](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)
 * New Tab: [新規タブページ](https://bugzilla.mozilla.org/show_bug.cgi?id=455553)
 * Locationbar: [インラインオートコンプリート](https://bugzilla.mozilla.org/show_bug.cgi?id=566489)
 * UI: [タブ一覧ボタンはタブが増えてオーバーフローした時にだけ表示](https://bugzilla.mozilla.org/show_bug.cgi?id=714281),
   [スムーズスクロールをデフォルトオンに](https://bugzilla.mozilla.org/show_bug.cgi?id=198964)
-* Azure: [CoreGraphics Azure backend (only canvas)](https://bugzilla.mozilla.org/show_bug.cgi?id=692879)
+  * [ダウンロードマネージャに URL をドロップしてダウンロード](https://bugzilla.mozilla.org/show_bug.cgi?id=712421)
+* Azure: [CoreGraphics Azure backend (only canvas)](https://bugzilla.mozilla.org/show_bug.cgi?id=692879),
+   [Linux で Skia バックエンドに対応](https://bugzilla.mozilla.org/show_bug.cgi?id=702158)
+* Perf: [大きなJSは少しずつコンパイル](https://bugzilla.mozilla.org/show_bug.cgi?id=706914)
 
 * other: [辞書に追加を取り消し](https://bugzilla.mozilla.org/show_bug.cgi?id=352037),
    [オフラインモードで「再読み込み」したらオンラインモードに](https://bugzilla.mozilla.org/show_bug.cgi?id=435325)
@@ -82,7 +90,9 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0
 
 * WebDev: [border-image を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995),
    [text-align-last サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=536557)
-   [データ読み込み済み画像はデコード中にプログレッシブ表示しない]（https://bugzilla.mozilla.org/show_bug.cgi?id=695859）
+   [データ読み込み済み画像はデコード中にプログレッシブ表示しない]（https://bugzilla.mozilla.org/show_bug.cgi?id=695859）,
+   [title属性のツールチップ中で改行可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=358452)
+* JavaScript: [ECMA Harmoney の simple map/set](https://bugzilla.mozilla.org/show_bug.cgi?id=697479)
 * MathML: [半年のステータスレポート](http://www.maths-informatique-jeux.com/blog/frederic/?post/2012/01/10/Mozilla-MathML-Project%3A-status-report) - MathML 中でも rtl 対応 とか
 
 * Android: [マルチタッチサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=603008)
@@ -96,7 +106,7 @@ http://hacks.mozilla.org/2011/12/new-developer-tools-in-firefox-11-aurora/
 * [**Chrome データインポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=505192)
 * Sync: [**アドオンの同期**](https://bugzilla.mozilla.org/show_bug.cgi?id=534956)
   * [アドオン設定はアドオン側で指定した場合のみ同期](https://developer.mozilla.org/en/Firefox_Sync/Syncing_custom_preferences)
-* Video: 右クリックだけでなくビデオコントロールにフルスクリーンボタンを追加、2秒以上操作しないとコントロールをフェードアウト、ビデオ単独再生時にウィンドウサイズより大きいビデオは縮小、[loop属性サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=449157)
+* Video: 右クリックだけでなくビデオコントロールにフルスクリーンボタンを追加、2秒以上操作しないとコントロールをフェードアウト、ビデオ単独再生時にウィンドウサイズより大きいビデオは縮小、muted属性 と [loop 属性サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=449157)
 * Audio: 読み込み中スロバ—非表示
 * Image: 単独読み込み時ウィンドウ中央に表示
 
@@ -109,11 +119,12 @@ http://hacks.mozilla.org/2011/12/new-developer-tools-in-firefox-11-aurora/
 * [オフライン作業用データだけの消去が可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=538588)
 
 * Devtools: [**Style Editor**](https://bugzilla.mozilla.org/show_bug.cgi?id=583041),
-   [**Tilt** (インスペクタの 3D ボタンで起動)](https://bugzilla.mozilla.org/show_bug.cgi?id=689920)
+   [**Tilt** (インスペクタの 3D ボタンで起動)](https://bugzilla.mozilla.org/show_bug.cgi?id=689920),
+   [ソース表示のパーサを HTML5 Parserに](http://hsivonen.iki.fi/view-source/)
 * WebDev: [**outerHTML サポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=92264),
-   [FullScreen API の強化](http://blog.pearce.org.nz/2011/12/changes-to-dom-full-screen-api-in.html),
+   [FullScreen を入れ子的に実行可能にとなり、mozCancelFullScreen() だと一階層戻り、ユーザが ESC キーを押すと全て戻る](http://blog.pearce.org.nz/2011/12/changes-to-dom-full-screen-api-in.html),
    [@media や @document での @規則入れ子を可能に]（https://bugzilla.mozilla.org/show_bug.cgi?id=511909）,
-   [引数なしの requestAnimationFrame() 廃止](https://bugzilla.mozilla.org/show_bug.cgi?id=704171)
+   [引数なしの requestAnimationFrame() を廃止し MozBeforePaint イベントが発生しなくなる](https://bugzilla.mozilla.org/show_bug.cgi?id=704171)
 * IndexedDB: [ファイルの保存をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=661877)
 * WebAPI: [**Vibrator API**](https://bugzilla.mozilla.org/show_bug.cgi?id=679966) - [demo](http://people.mozilla.org/~jhammink/webapi_test_pages/VibratorAPIdemo.html),
    [Battery API on Windows](https://bugzilla.mozilla.org/show_bug.cgi?id=696049)
@@ -124,7 +135,7 @@ http://hacks.mozilla.org/2011/12/new-developer-tools-in-firefox-11-aurora/
 * other: [hang-detector](https://bugzilla.mozilla.org/show_bug.cgi?id=429592)
 
 * [**Native UI**](https://wiki.mozilla.org/Fennec/NativeUI)
-  * Flash サポート (Android 2.2, 2.3 でのみサポート、Flash はメーカー同梱ビルドではなく Adobe がリリースしたものを使うこと)
+  * Flash サポート (Android 2.2, 2.3 でのみサポート、Flash はメーカー同梱ビルドではなく Adobe がリリースしたものを使うこと→ ４．０ もサポートされる)
   * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html), [Nightly 切り替え時の案内](http://starkravingfinkle.org/blog/2011/11/firefox-for-android-nightly-channel-switches-to-native-ui-builds/)
   * [エラーコンソールはシステムログに](http://starkravingfinkle.org/blog/2011/12/firefox-for-android-wheres-the-error-console/)
 * Android:  フルスクリーンモードをサポート,
@@ -134,7 +145,7 @@ http://hacks.mozilla.org/2011/12/new-developer-tools-in-firefox-11-aurora/
 
 ## <a name="firefox10"/> Firefox 10 = ESR 10 (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
-https://addons.mozilla.org/ja/firefox/compatibility/dashboard/10.0  
+https://addons.mozilla.org/ja/firefox/compatibility/10.0  
 http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/   
 http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/
 
@@ -195,6 +206,9 @@ https://developer.mozilla.org/en/Firefox_9_for_developers
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0  
 http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/
 http://hacks.mozilla.org/2011/09/introducing-aurora-9/   
+https://dev.mozilla.jp/2011/11/firefox9/  
+https://dev.mozilla.jp/2011/11/firefox9-backward-compatibility/  
+https://dev.mozilla.jp/2011/10/compatibility-for-firefox-9/  
 
 * UI: [Mac テーマの Lion 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=679708)
 * Lion: **2 本指スワイプナビゲーション**

@@ -94,7 +94,14 @@
 
 * 2012/03/01 から 1 つのプライバシーポリシーに統一
   * https://www.google.com/intl/ja/policies/
+
   > これまでは Google 全体で 60 を超えるプライバシー ポリシーがありましたが、今回、これらをより短くて読みやすい 1 つのポリシーに統一することにいたしました。新しいポリシーは多様なサービスや機能を網羅いたします。これは、シンプルで美しく、直感的なユーザー エクスペリエンスを Google 全体にわたって実現したいという Google の願いの表れです。 
+
+  * 変更理由についての公式回答 http://googlepublicpolicy.blogspot.com/2012/01/changing-our-privacy-policies-not-our.html
+
+    > We’re updating our privacy policies for two reasons:  
+    > First, we’re trying to make them simpler and more understandable, which is something that lawmakers and regulators have asked technology companies to do. By folding more than 60 product-specific privacy policies into our main Google one, we’re explaining our privacy commitments to users of those products in 85% fewer words.  
+    > Second, we want to make our users’ experience seamless and easy by allowing more sharing of information among products when users are signed into their Google Accounts. In other words, we want to make more of your information available to you when you’re signed into Google services.  
 
 * プライバシー原則 https://www.google.com/intl/ja/policies/principles/
   * https://www.google.com/intl/ja/about/corporate/company/privacy_principles.html
@@ -137,6 +144,12 @@
 > Google Checkout マーチャントセンターとその API において不具合が発見されました。これにより、通常、発送を伴う物販において販売者が見られる**購入者の電話番号**が、デジタル製品を販売している販売者の Checkout マーチャントセンターで一時的に見られるようになっていました。この問題は現在、修正され、API についても数日以内に修正される予定です。本件において影響を受けたの購入者の方にお詫びいたします。
 
 [番地を除く住所は「キャリアやカード会社に問い合わせる際などに必要なため」継続開示](http://internet.watch.impress.co.jp/docs/news/20120113_504458.html)
+
+## Google Analytics
+* オプトアウトアドオン http://tools.google.com/dlpage/gaoptout?hl=ja
+  * 最新 Firefox でインストールできるし動作するのに対応していないと表示される
+
+    > お使いのブラウザでは Google アナリティクス オプトアウト アドオンがサポートされていません。Microsoft Internet Explorer、Google Chrome、Mozilla Firefox、Apple Safari、Opera でご利用いただけます。
 
 ## Amazon Silk
 * [Help > Amazon Silk](http://www.amazon.com/gp/help/customer/display.html//ref=amb_link_357584342_3?ie=UTF8&nodeId=200775440&pf_rd_m=ATVPDKIKX0DER&pf_rd_s=center-21-0&pf_rd_r=1KFPCER73E2ZEW6GS26V&pf_rd_t=201&pf_rd_p=1321395082&pf_rd_i=B0051VVOB2)
