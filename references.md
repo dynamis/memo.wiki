@@ -5,14 +5,14 @@
 
 間違いの指摘などは [Twitter](https://twitter.com/#!/dynamitter) や [Facebook](https://www.facebook.com/dynamis) などでお願いします。m(_ _)m
 
-## <a id="mozilla">Mozilla</a>
+## <a id="mozilla"/>Mozilla
 Mozilla 系の情報源
 
 * Mozilla Hacks Blog http://hacks.mozilla.org/
   * 翻訳 https://dev.mozilla.jp/hacksmozillaorg/
 * Mozilla Developer Network https://developer.mozilla.org/
 
-## <a id="support">ブラウザサポート状況</a>
+## <a id="support"/>ブラウザサポート状況
 各ブラウザのバージョン別 Web 技術サポート状況やブラウザ間の比較
 
 * When I can use... http://caniuse.com/
@@ -32,14 +32,14 @@ Mozilla 系の情報源
 
 * IE9 の PC 版と Windows Phone 版の違い http://blogs.msdn.com/b/aonishi/archive/2011/07/04/10182765.aspx
 
-## <a id="spec">Spec</a>
+## <a id="spec"/>Spec
 仕様書。
 
 * WHATWG HTML5 http://whatwg.org/html5
 * Web Applications 1.0 http://whatwg.org/c
 * その他仕様へのリンク集 http://platform.html5.org/
 
-## <a id="html">HTML</a>
+## <a id="html"/>HTML
 HTML について
 
 * Dive Into HTML5 http://diveintohtml5.info/
@@ -51,7 +51,7 @@ HTML について
 * Microdata: A Primer http://www.slideshare.net/myakura/microdata-a-primer
 * HTML5 についてのおさらい http://w3g.jp/blog/studies/html5report
 
-## <a id="css">CSS</a>
+## <a id="css"/>CSS
 CSS 周りで注目の参照情報
 
 * ベンダー接頭辞
@@ -60,15 +60,15 @@ CSS 周りで注目の参照情報
 * WebFonts
   * ウェブフォントの未来 http://people.mozilla.org/~jdaggett/webfontsfuture.pdf
 
-## <a id="svg">SVG</a>
+## <a id="svg"/>SVG
 SVG 関連
 
 * http://www.openstreetmap.org/
 
-## <a id="webgl">WebGL</a>
+## <a id="webgl"/>WebGL
 * 3 次元プラットフォーム(有用性の議論) https://dev.mozilla.jp/2011/06/a-three-dimensional-platform/
 
-## <a id="webapi">Web API</a>
+## <a id="webapi"/>Web API
 Web API 関連
 
 * Web API https://wiki.mozilla.org/WebAPI
@@ -79,7 +79,7 @@ Web API 関連
 * Settings https://wiki.mozilla.org/WebAPI/SettingsAPI
 * SMS https://wiki.mozilla.org/WebAPI/WebSMS
 
-## <a id="jsnext">JS.Next</a>
+## <a id="jsnext"/>JS.Next
 次世代 JavaScript 仕様について
 
 * ECMAScript 5th (現行仕様) http://www.ecma-international.org/publications/standards/Ecma-262.htm
@@ -114,7 +114,7 @@ Web API 関連
   * http://blogs.intel.com/research/2011/09/pjs.php
   * https://github.com/RiverTrail/RiverTrail
 
-## <a id="debug">Debug</a>
+## <a id="debug"/>Debug
 デバッグ周りのネタ
 
 * MDN - Debugging https://developer.mozilla.org/en/Debugging
@@ -123,7 +123,7 @@ Web API 関連
   * https://developer.mozilla.org/en/Debugging/Debugging_memory_leaks
 * Modern Debugging Tips and Tricks http://www.alistapart.com/articles/modern-debugging-tips-and-tricks/
 
-## <a id="performance">Performance</a>
+## <a id="performance"/>Performance
 パフォーマンス関連ネタ
 
 * Mozilla Hacks http://hacks.mozilla.org/category/performance/
@@ -135,7 +135,7 @@ Web API 関連
   * https://developers.facebook.com/blog/post/492
 * Optimizing Animations on Canvas - 基本から実例含めて分かり易く http://impresariodigital.com/pub/jqcon-canvas/deck.html
 
-## <a id="sites">Sites</a>
+## <a id="sites"/>Sites
 HTML5 採用サイトなど
 
 * http://html5gallery.com/
@@ -145,7 +145,7 @@ HTML5 採用サイトなど
 * 電子書籍ビューア http://books.bookpic.net/
 * コンテンツ社のサイト http://www.contents.ne.jp/
 
-## <a id="demos">Demos</a>
+## <a id="demos"/>Demos
 デモサイトなど
 
 * Browser Vendors
@@ -157,15 +157,15 @@ HTML5 採用サイトなど
 * Graphic
  * Parcycle - Canvas Particle System http://www.mrspeaker.net/dev/parcycle/
 
-* <a id="draw">お絵かき</a>
+* <a id="draw"/>お絵かき
  * deviantART http://muro.deviantart.com/
  * Sketchpad http://mugtug.com/sketchpad/
 
-* <a id="docs">ドキュメント</a>
+* <a id="docs"/>ドキュメント
   * 280 Slides http://280slides.com/
   * Scribd in HTML5 http://www.scribd.com/doc/30964170/Scribd-in-HTML5
 
-* <a id="emulator">Emulator</a>
+* <a id="emulator"/>Emulator
   * Linux Emulator http://bellard.org/jslinux/
   * JSNES http://benfirshman.com/projects/jsnes/
   * JSNES 開発者の解説: http://jsconf.eu/2010/speaker/lessons_learnt_pushing_browser.html
@@ -174,12 +174,12 @@ HTML5 採用サイトなど
   * CPC Box http://www.cpcbox.com/
   * 8080 http://www.bluishcoder.co.nz/js8080/
 
-* <a id="game">Game</a>
+* <a id="game"/>Game
   * Mozilla Labs Gaming https://gaming.mozillalabs.com/
   * canvasdemos - 比較的シンプルなデモ集 http://www.canvasdemos.com/type/games/
   * Quark II GWT Port - 商用ゲームの移植として有名 http://code.google.com/p/quake2-gwt-port/
 
-* <a id="applications">Applications</a>
+* <a id="applications"/>Applications
   * April/Zero - 時計 http://aprilzero.com/
 
 * WebGL
@@ -190,12 +190,12 @@ HTML5 採用サイトなど
   * Nokia Maps WebGL http://maps3d.svc.nokia.com/webgl/
   * Voxels Liquid http://mrdoob.com/lab/javascript/webgl/voxels_liquid/
 
-* <a id="websocket">WebSocket</a>
+* <a id="websocket"/>WebSocket
   * IE10 demo - https://websockets.interop.msftlabs.com/flipbook/
   * chat http://bloga.jp/ws/jq/ref/#/ws/jq/ref/demo/websocketchat.htm
   * Avator in 3D space - http://kataspace.sirikata.com/
 
-## <a id="testsuite">Test Suite</a>
+## <a id="testsuite"/>Test Suite
 * HTML5 Test Suite (主に MS 寄贈のテスト...) http://w3c-test.org/html/tests/reporting/report.htm
 * Mozilla の MochiTest & RefTest (の一部)
   * http://mxr.mozilla.org/mozilla-central/find?string=test_.*(html|svg)$
