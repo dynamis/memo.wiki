@@ -26,6 +26,8 @@
 * Jetpack https://wiki.mozilla.org/Features/Jetpack
 * Firefox Home https://wiki.mozilla.org/Features/Firefox_Home
 
+* Silent Update: [バックグラウンド更新](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)(起動中にインストール、再起動時に入れ替え)により[**更新の進捗ダイアログ無くす**](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
+
 * WebDev & Web API:
   * [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
   * [PC 版カメラ UI モック](http://people.mozilla.com/~jboriss/specs/first_spec.png)
@@ -62,12 +64,12 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0
 
 * BrowserID: [BrowserIDサポートの組み込み](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)？
 
-* Android: [**Android 4.0 でも Flash サポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=687267),
-   [3.1/3.2 についてはまだ](https://bugzilla.mozilla.org/show_bug.cgi?id=687267)？
+* [セーフブラウジングバックエンド刷新によりディスク使用量は 40-50Mb から 5-6Mb へ、I/O はランダムアクセスから単一シーケンシャルに](http://www.morbo.org/2012/02/new-safebrowsing-backend.html)
 
 ## <a name="firefox12"/> Firefox 12 (2012/04/24)
 https://developer.mozilla.org/en/Firefox_12_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0  
+http://hacks.mozilla.org/2012/02/aurora-12-is-out-improvements-and-updated-developer-tools/  
 
 * Startup: [アプリタブを再起動時に常に読み込むかどうかの pref 追加](https://bugzilla.mozilla.org/show_bug.cgi?id=708585)
 
@@ -77,7 +79,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0
 * Locationbar: [インラインオートコンプリート](https://bugzilla.mozilla.org/show_bug.cgi?id=566489)
 * UI: [タブ一覧ボタンはタブが増えてオーバーフローした時にだけ表示](https://bugzilla.mozilla.org/show_bug.cgi?id=714281)
   * [**スムーズスクロール**をデフォルトオンに](https://bugzilla.mozilla.org/show_bug.cgi?id=198964)
-  * [ダウンロードマネージャに URL をドロップしてダウンロード](https://bugzilla.mozilla.org/show_bug.cgi?id=712421)
+  * [ダウンロードマネージャに URL をドロップしてダウンロード](https://bugzilla.mozilla.org/show_bug.cgi?id=712421),
+  * [about:memory のツリー折り畳み可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=719335)
 * Perf: [**CoreGraphics (Quartz) Azure backend (only canvas)**](https://bugzilla.mozilla.org/show_bug.cgi?id=692879),
    [**Linux で Skia バックエンドに対応**](https://bugzilla.mozilla.org/show_bug.cgi?id=702158)
 * Perf: [大きなJSは少しずつコンパイル](https://bugzilla.mozilla.org/show_bug.cgi?id=706914)
@@ -96,7 +99,6 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0
 * MathML: [半年のステータスレポート](http://www.maths-informatique-jeux.com/blog/frederic/?post/2012/01/10/Mozilla-MathML-Project%3A-status-report) - MathML 中でも rtl 対応 とか
 
 * Android: [アドオンデフォルト互換](https://bugzilla.mozilla.org/show_bug.cgi?id=719921)
-* Android WebDev: [マルチタッチサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=603008)
 
 ## <a name="firefox11"/> Firefox 11 (2012/03/13)
 https://developer.mozilla.org/en/Firefox_11_for_developers  
@@ -139,13 +141,20 @@ https://dev.mozilla.jp/2012/02/firefox11/
 * other: [hang-detector](https://bugzilla.mozilla.org/show_bug.cgi?id=429592)
 
 * [**Native UI**](https://wiki.mozilla.org/Fennec/NativeUI)
-  * Flash サポート (Android 2.2, 2.3 でのみサポート、Flash はメーカー同梱ビルドではなく Adobe がリリースしたものを使うこと)
   * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html), [Nightly 切り替え時の案内](http://starkravingfinkle.org/blog/2011/11/firefox-for-android-nightly-channel-switches-to-native-ui-builds/)
   * [エラーコンソールはシステムログに](http://starkravingfinkle.org/blog/2011/12/firefox-for-android-wheres-the-error-console/)
-* Android:  フルスクリーンモードをサポート,
-* Android WebDev: (https://wiki.mozilla.org/Fennec/Features/readability) - [-moz-text-size-adjust でフレームサイズに応じた最小フォントサイズを指定](https://bugzilla.mozilla.org/show_bug.cgi?id=627842)
-* Android Perf: [スクロール時にしましま背景になりにくくなった](http://masalalabs.ca/2012/01/measuring-reduced-checkerboarding-in-mobile-fennec/)
+
+* **Flash サポート** (Android 2.2, 2.3 でのみサポート、Flash はメーカー同梱ビルドではなく Adobe がリリースしたものを使うこと)
+  * Android: [Android 4.0 でも Flash サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=687267)
+  * [3.1/3.2 についてはまだ](https://bugzilla.mozilla.org/show_bug.cgi?id=687267)
+
+* Android Perf: [スクロール時にしましま背景になりにくくなった](http://masalalabs.ca/2012/01/measuring-reduced-checkerboarding-in-mobile-fennec/), 
    [DNS パフォーマンス向上](http://boomswaggerboom.wordpress.com/2011/12/18/improving-dns-performance-in-firefox-for-android/)
+
+* Android WebDev:
+  * フルスクリーンモードをサポート
+  * [マルチタッチサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=603008)
+  * [Readability](https://wiki.mozilla.org/Fennec/Features/readability) - [-moz-text-size-adjust でフレームサイズに応じた最小フォントサイズを指定](https://bugzilla.mozilla.org/show_bug.cgi?id=627842)
 
 ## <a name="firefox10"/> Firefox 10 = ESR 10 (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
@@ -159,7 +168,6 @@ http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/
   * 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
   * 検証期間については初期提案と同じく最短で 24 週間
 
-* Silent Update: [**更新の進捗ダイアログ無くす**](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
 * Addons: [**アドオンがデフォルト互換に**](http://theunfocused.net/2011/11/19/solving-firefoxs-add-on-compatibility-problem/) - 現在設定で無効化されてるが問題なければ有効化される → 有効化された
   * [プロジェクトページ](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible), [メインバグ](https://bugzilla.mozilla.org/show_bug.cgi?id=692664)
   * バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
@@ -259,7 +267,8 @@ https://developer.mozilla.org/en/Firefox/Updating_add-ons_for_Firefox_8
   [更新時に継続利用確認](https://bugzilla.mozilla.org/show_bug.cgi?id=596343),
 * [**Twitter検索プラグイン**](https://bugzilla.mozilla.org/show_bug.cgi?id=671307)
 * UI: デフォルトサイトアイコンがファイルアイコンから点線の四角に,
-  Firefox ボタン色が[チャンネル別に](https://lh5.googleusercontent.com/-sfdSrOuKZ0C3BOSVZkQlbe8O8VuEWHradnCpWTbhRQqoDkhbf8hIXaeLKschp-3lHmgS84Lf8e4fd70JXzyLFrIM6t0yaroxcWPerYXeIhF1oGC3Qw)
+  Firefox ボタン色が[チャンネル別に](https://lh5.googleusercontent.com/-sfdSrOuKZ0C3BOSVZkQlbe8O8VuEWHradnCpWTbhRQqoDkhbf8hIXaeLKschp-3lHmgS84Lf8e4fd70JXzyLFrIM6t0yaroxcWPerYXeIhF1oGC3Qw),
+  [履歴とブックマークの管理にダウンロードフォルダを追加](https://bugzilla.mozilla.org/show_bug.cgi?id=564900)
 * Tab: タブの移動、並び替え、分離時のアニメーションを改善,
   [blank icon](https://bugzilla.mozilla.org/show_bug.cgi?id=648668) -> バックアウト。
 * Video: クリックで一時停止＆再生

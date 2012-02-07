@@ -1,11 +1,20 @@
 [セキュリティやプライバシーについて](http://r.dynamis.jp/security)
 
+## Safe Browsing
+* [A note on malware detection performance](http://www.morbo.org/2011/08/note-on-malware-detection-performance.html)
+  * MS は定期的に NSS の調査によって IE の危険なサイト検出率が高いと宣伝しているが、それは単に IE が擬陽性を多数発生させているから。
+  * 一般的なソフトウェア以外をダウンロードする時はマルウェアかどうかに関わらず警告。Web ページについても誤検出報告が散見される。
+
+    > The SmartScreen service in Internet Explorer will give the user a warning as soon as he or she tries to download any uncommonly downloaded piece of software. This is done regardless of whether the download is malware or not.
+
 ## Content Security Policy
 * Mozilla 勉強会でのスライド: http://slideshare.net/dynamis/firefox-security-features
 * csp boomkarklet http://brandon.sternefamily.net/posts/2011/01/update-to-csp-bookmarklet/
 * csp bookmarklet source https://github.com/bsterne/bsterne-tools/blob/master/csp-bookmarklet/csp-bookmarklet.js
 
-## WebGL
+## WebGL とセキュリティ
+OpenGL が嫌いな MS による WebGL に対する FUD。
+
 * 3次元 プラットフォーム https://dev.mozilla.jp/2011/06/a-three-dimensional-platform/
 * A New Dimension for Browser Exploitation http://www.contextis.com/resources/blog/webgl/
 * WebGL – More WebGL Security Flaws http://www.contextis.com/resources/blog/webgl2/
@@ -13,7 +22,10 @@
 * WebGL considered harmful? - Silverlight XNA 3D considered harmful http://muizelaar.blogspot.com/2011/06/webgl-considered-harmful.html
 * DOS vulnerability in Silverlight 5's 3D (similar to WebGL DOS vulnerability) http://connect.microsoft.com/VisualStudio/feedback/details/676134/dos-vulnerability-in-silverlight-5s-3d-similar-to-webgl-dos-vulnerability
 
-## WebSocket
+## WebSocket とセキュリティ
+当初の WebSocket プロトコル仕様には問題があったため Firefox & Opera は無効化、その後仕様の修正と実装により解決した。  
+セキュリティ問題があれば即時無効化するか、そのまま放置するかはベンダーによる対応が分かれたところ。
+
 * report http://www.ietf.org/mail-archive/web/hybi/current/msg04744.html
 * Firefox 4 では Websocket を無効化します https://dev.mozilla.jp/hacksmozillaorg/websockets-disabled-in-firefox-4/
 * WebSockets - upgrade to ietf-07 https://bugzilla.mozilla.org/show_bug.cgi?id=640003
@@ -185,6 +197,7 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
   * [作ったコンテンツの有償販売は iBookstoreに限られる](http://support.apple.com/kb/HT5071#7)  
   > Can I distribute works created with iBooks Author as part of a product or service that charges a subscription-based fee?  
   > Books created with iBooks Author may not be sold as part of a subscription-based product or service. iBooks Author books must be distributed free of charge or made available for sale via the iBookstore.
+  * v1.0.1 では利用許諾契約のみを改定。iBooks 形式の書籍は iBookstore に限るが、他の形式にしたものは販売経路の制限を廃止
 
 ## i-mode 関連
 * sp モードでメールアドレスが他人のものに置き換わる大規模障害発生

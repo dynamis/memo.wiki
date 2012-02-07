@@ -15,11 +15,21 @@ GUIMark2 - Text Column:
 Asteroids:   
 JS Linux:   
 
+## Firefox 13:
+
+
+## Firefox 12:
+New: CoreGraphics (Quartz) Azure バックエンド
+New: 大きな JavaScript は少しずつコンパイル
+
+## Firefox 11:
+
+
 ## Firefox 10:
 New: Without Tracemonkey
 
 ## Firefox 9 (aurora 2011/11/06):
-New: Type Inference
+New: Type Inference (Content では Tracing off)
 
 **Kraken 1.1: 5049.5ms http://bit.ly/snEcEf**  
 SunSpider 0.9.1: 336.9ms http://bit.ly/tIpyCX  
