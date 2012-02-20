@@ -62,9 +62,18 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0
 * [Mac OS 10.5 サポート終了？](groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a)
 * [VisualC++2010 への移行に伴い Windows 2000, XP SP1 のサポート終了](https://bugzilla.mozilla.org/show_bug.cgi?id=563318)
 
+* 新規タブページによく見るサイトのサムネイル
+* [起動時の連続クラッシュ(6時間以内)でセーフモード起動](https://bugzilla.mozilla.org/show_bug.cgi?id=294260)
 * BrowserID: [BrowserIDサポートの組み込み](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)？
 
-* [セーフブラウジングバックエンド刷新によりディスク使用量は 40-50Mb から 5-6Mb へ、I/O はランダムアクセスから単一シーケンシャルに](http://www.morbo.org/2012/02/new-safebrowsing-backend.html)
+* Perf: [セーフブラウジングバックエンド刷新によりディスク使用量は 40-50Mb から 5-6Mb へ、I/O はランダムアクセスから単一シーケンシャルに](http://www.morbo.org/2012/02/new-safebrowsing-backend.html) - Mobile への導入に向けての大事な一歩
+* Network: [SPDY デフォルト有効に](https://bugzilla.mozilla.org/show_bug.cgi?id=724563)
+
+* DevTools: JavaScript デバッガのベース？？
+
+* WebDev: [Unicode 6.1](https://bugzilla.mozilla.org/show_bug.cgi?id=723509),
+  * (CSS で角度の単位に turn をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=716628)
+* Harmoney: [for-of ループをサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=699565)
 
 ## <a name="firefox12"/> Firefox 12 (2012/04/24)
 https://developer.mozilla.org/en/Firefox_12_for_developers  
@@ -76,7 +85,7 @@ http://hacks.mozilla.org/2012/02/aurora-12-is-out-improvements-and-updated-devel
 * Silent Update: background update?
 * Silent Update: [Firefox 更新用サービスにより](https://bugzilla.mozilla.org/show_bug.cgi?id=481815) [Windows の UAC ダイアログを無くす](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)
 * New Tab: [**新規タブページ**](https://bugzilla.mozilla.org/show_bug.cgi?id=455553)
-* Locationbar: [インラインオートコンプリート](https://bugzilla.mozilla.org/show_bug.cgi?id=566489)
+* Locationbar: [URL のインライン自動補完](https://bugzilla.mozilla.org/show_bug.cgi?id=566489)
 * UI: [タブ一覧ボタンはタブが増えてオーバーフローした時にだけ表示](https://bugzilla.mozilla.org/show_bug.cgi?id=714281)
   * [**スムーズスクロール**をデフォルトオンに](https://bugzilla.mozilla.org/show_bug.cgi?id=198964)
   * [ダウンロードマネージャに URL をドロップしてダウンロード](https://bugzilla.mozilla.org/show_bug.cgi?id=712421),
@@ -89,13 +98,14 @@ http://hacks.mozilla.org/2012/02/aurora-12-is-out-improvements-and-updated-devel
    [オフラインモードで「再読み込み」したらオンラインモードに](https://bugzilla.mozilla.org/show_bug.cgi?id=435325)
 
 * DevTools: [**ソースコードに行番号表示**](https://bugzilla.mozilla.org/show_bug.cgi?id=246620)
-  * [Web Console: コンソールを開く前の console.log() も記録され開いたときに表示]
+  * Web Console: [コンソールを開く前の console.log() も記録され開いたときに表示]
+  * Web Soncole で補完対象がない時にタブキー押してもフォーカス移動せず no result メッセージを表示
 
 * WebDev: [border-image を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995),
    [text-align-last サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=536557)
    [データ読み込み済み画像はデコード中にプログレッシブ表示しない]（https://bugzilla.mozilla.org/show_bug.cgi?id=695859）,
    [title属性のツールチップ中で改行可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=358452)
-* JavaScript: [ECMA Harmoney の simple map/set](https://bugzilla.mozilla.org/show_bug.cgi?id=697479)
+* Harmony: [ECMA Harmony の simple map/set](https://bugzilla.mozilla.org/show_bug.cgi?id=697479)
 * MathML: [半年のステータスレポート](http://www.maths-informatique-jeux.com/blog/frederic/?post/2012/01/10/Mozilla-MathML-Project%3A-status-report) - MathML 中でも rtl 対応 とか
 
 * Android: [アドオンデフォルト互換](https://bugzilla.mozilla.org/show_bug.cgi?id=719921)
@@ -208,7 +218,7 @@ http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/
 * WebGL: [アンチエイリアシング](https://bugzilla.mozilla.org/show_bug.cgi?id=615976)
 * WebAPI: [Battery Status Events](http://www.w3.org/TR/battery-status/) に[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=678694) - [demo](http://people.mozilla.org/~jhammink/webapi_test_pages/BatteryAPIdemo.html) 但し Mac などのバックエンド実装はまだ
 * Network: [Windows 再び network.http.max-connections=256?](https://bugzilla.mozilla.org/show_bug.cgi?id=692260),
-   [Accept-Charset ヘッダ送信中止](https://bugzilla.mozilla.org/show_bug.cgi?id=572652)？
+   [Accept-Charset ヘッダ送信中止](https://bugzilla.mozilla.org/show_bug.cgi?id=572652) - [送信するのは Chrome のみになった](http://hsivonen.iki.fi/accept-charset/)
 
 * Android Memory: [バックグラウンドタブの ThebesLayers 破棄](https://bugzilla.mozilla.org/show_bug.cgi?id=693930) - タブあたり12MB削減
   [リモートオフスクリーン Viewport で透明レイヤを使用しない](https://bugzilla.mozilla.org/show_bug.cgi?id=693938) - アクティブタブで 5MB 削減
@@ -397,7 +407,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0
 * CSS: *OpenType Features* ([-moz-font-features-settings](https://dev.mozilla.jp/hacksmozillaorg/firefox-4-font-feature-support/)), **Transitions**, -moz-calc(), -moz-element(), :-moz-any
 * Multimedia: **WebGL**, **WebM**, SVG Animations
 * WebSocket hixie-86 (default off)
-* WebDev: [Indexed Database (IndexedDB) の非同期 API](https://developer.mozilla.org/ja/IndexedDB)
+* WebDev: [Indexed Database (IndexedDB) の非同期 API](https://developer.mozilla.org/ja/IndexedDB),
+  [Desktop Notification](https://developer.mozilla.org/en/DOM/Displaying_notifications)
 * Security: **CSP**, [クレジットカード番号記憶しない](https://bugzilla.mozilla.org/show_bug.cgi?id=188285)
 * Privacy: **CSS Visited**, **DoNotTrack**
 * JS 1.8.5: [Proxy](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Proxy), Object.create(), Object.defineProperty(), Object.seal(), Object.freeze() etc...

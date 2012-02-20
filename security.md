@@ -157,6 +157,8 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 
 [番地を除く住所は「キャリアやカード会社に問い合わせる際などに必要なため」継続開示](http://internet.watch.impress.co.jp/docs/news/20120113_504458.html)
 
+* root とった Android では Wallet の PIN が取得できるなどのセキュリティ問題があり、画面ロックしていない Android 端末は不正利用される恐れがある。[問題が修正されるまでプリペイドカード機能を停止](http://googlecommerce.blogspot.com/2012/02/protecting-your-payments-with-google.html)
+
 ## Google Analytics
 * オプトアウトアドオン http://tools.google.com/dlpage/gaoptout?hl=ja
   * 最新 Firefox でインストールできるし動作するのに対応していないと表示される

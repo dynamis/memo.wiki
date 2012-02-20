@@ -19,8 +19,15 @@
 
 * [JavaScript の生い立ちを探る](http://www.markupdancing.net/archive/20081111-0833.php) by 河本孝之
 
+### 1994
+* Netscape は MS による買収を拒絶
 
 ### 1995
+* 4月 [Brendan はブラウザで Scheme をというのを餌にして Netscape に雇われた](http://brendaneich.com/2008/04/popularity/)
+  * 最初は Kipp Hickman と Java について学習
+
+    > As I’ve often said, and as others at Netscape can confirm, I was recruited to Netscape with the promise of “doing Scheme” in the browser.
+
 * 5月に10日間でプロトタイプを作成、まずはバイトコードコンパイラとインタープリタを実装
 * 設計思想は多数の Web デザイナーをターゲットにした、HTML に埋め込むスクリプト言語
   * コピー & ペーストし易く
@@ -41,7 +48,7 @@
 
 ### 1996
 * 3月に JavaScript 搭載の Netscape Navigator 2.0 リリース
-* 5月に Sun Microsoft 社から Microsoft その他数社にライセンス供与
+* 3月に Sun Microsoft 社から [Microsoft に Java/JavaScript のライセンス供与](http://www.techlawjournal.com/courts/sunwvmsft/60311tlda.htm)
 * 8月に JScript 搭載の Internet Explorer 3.0 リリース
 * 夏にインターンの [nix](http://nixweb.com/) が [LiveConnect](http://apps.ycombinator.com/item?id=1894374) を実装
 * 夏から初秋頃には [Carl Cargill](http://www.linkedin.com/pub/carl-cargill/10/495/404) の助けを借りて ECMA での標準化を開始
@@ -90,6 +97,8 @@
   > 3. Some ES4 proposals have been deemed unsound for the Web, and are off the table for good: packages, namespaces and early binding. This conclusion is key to Harmony.  
   > 4. Other goals and ideas from ES4 are being rephrased to keep consensus in the committee; these include a notion of classes based on existing ES3 concepts combined with proposed ES3.1 extensions.  as
 
+* 8月 [TraceMonkey のアナウンス](http://brendaneich.com/2008/08/tracemonkey-javascript-lightspeed/)
+
 * 9月2日 Google Chrome のベータ版をリリース
   * JavaScript エンジン V8 のプロジェクトは少なくとも 2 年非公開であったことになる
   * V8 の JIT エンジンは Java の HotSpot 同様に Anamorphic 社の Smalltalk VM を元にしたエンジン
@@ -104,6 +113,9 @@
 * 12月 ECMAScript 5th リリース
 
 ### 2010
+* 1月？ JägerMonkey プロジェクト開始
+* 2月 [JägerMonkey プロジェクトアナウンス](http://blog.mozilla.com/dmandelin/2010/02/26/starting-jagermonkey/)
+
 
 ### 2011
 * 6月 ECMAScript 5.1 リリース。ISO/IEC 16262:2011 に合わせた更新

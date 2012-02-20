@@ -152,6 +152,7 @@ WebGL を使っていろいろ描く
 * [SceneJS](http://scenejs.org/) - JSON ベースの API で 3D 操作 使いやすい
 * [GLGE](http://www.glge.org/) - WebGL の Wrapper API かなり高機能な模様
 * [Three.js](https://github.com/mrdoob/three.js) - Canvas2D でも WebGL でも
+  * [tQuery](http://learningthreejs.com/blog/2012/02/15/valentine-card-in-tquery/) - Three.js を jQuery 的に操作する
 * [CubicVR.js](https://github.com/cjcliffe/CubicVR.js/) - CubicVR 3D エンジンの移植版
 * [PhiloGL](http://senchalabs.github.com/philogl/) - データの3次元可視化フレームワーク
 
@@ -160,6 +161,9 @@ WebGL を使っていろいろ描く
   * [jebgl](http://code.google.com/p/jebgl/) - Java Applet
   * [webgl-compat](https://github.com/sinisterchipmunk/webgl-compat) - Canvas で描画
   * [cwebgl](http://code.google.com/p/cwebgl/) - Canvas で描画
+
+## 数値計算
+* [Numeric Javascript](http://numericjs.com/index.html)
 
 ## Library for Documents
 * Tangle http://worrydream.com/Tangle/ - reactive documents 作成ライブラリ
