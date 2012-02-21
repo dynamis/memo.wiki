@@ -1,5 +1,5 @@
 ベンチ実行環境: Windows7@MacBookAir:  
-WebGL: Google Inc. -- ANGLE -- OpenGL ES 2.0 (ANGLE 0.0.0.611)  
+WebGL: Google Inc. -- ANGLE -- OpenGL ES 2.0  
 画面解像度: 1024x768  
 
 ## <a name="results"/>Bench Results
