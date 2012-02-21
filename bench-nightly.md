@@ -1,14 +1,14 @@
 [ブラウザベンチマーク](wiki/bench) > [Firefox](wiki/bench-firefox), [Aurora](wiki/bench-aurora), Nightly 
 
-## Nightly 13.0.a1 (2012-02-21)
-Kraken 1.1: 
-SunSpider 0.9.1 x50: 
-V8 Bench v6:   
-Paintball:   
-WebVizBench:   
-Peacekeeper (beta):
-JS Linux: 
-
+## Nightly 13.0.a1 (2012-02-21) with Incremental CG & content azure
+Kraken 1.1: 4963.8ms http://bit.ly/y2hOkF  
+SunSpider 0.9.1 x50: 255.5ms http://bit.ly/wFJqAa  
+V8 Bench v6: 4281  
+Spinning Ball: 8000/320 16(max = 772) ms 3008 frames Score 4  
+Paintball: 11.51sec   
+WebVizBench: 5810 - 23.68fps  
+Peacekeeper (new): 1294 http://bit.ly/zJeSLR  
+JS Linux: 4.221s  
 
 ## Nightly 10.0.a1 (2011-11-01) without TraceMonkey
 Kraken 1.1: 4703.9ms http://bit.ly/sgIPEV  
