@@ -32,14 +32,28 @@ Asteroids:
 JS Linux: 
 
 ## Firefox 12:
-New: CoreGraphics (Quartz) Azure バックエンド
-New: 大きな JavaScript は少しずつコンパイル
+New: CoreGraphics (Quartz) Azure バックエンド for Mac
+New: 大きな JavaScript は少しずつコンパイル  
 
+### Mac OS X Lion:
 Kraken 1.1:  
 SunSpider 0.9.1 x50:   
 V8 Bench v6:  
 FishBowl: 
 SpeedReading:  
+WebVizBench:  
+Paintball:  
+Peacekeeper (newbeta):  
+GUIMark2 - Vector Charting:  
+GUIMark2 - Text Column:  
+Asteroids:    
+JS Linux: 
+
+### Windows 7
+Kraken 1.1:  
+SunSpider 0.9.1 x50:   
+V8 Bench v6:  
+FishBowl: 
 WebVizBench:  
 Paintball:  
 Peacekeeper (newbeta):  
@@ -50,6 +64,7 @@ JS Linux:
 
 ## Firefox 11:
 
+### Mac OS X Lion:
 Kraken 1.1:  
 SunSpider 0.9.1 x50:   
 V8 Bench v6:  
@@ -62,6 +77,15 @@ GUIMark2 - Vector Charting:
 GUIMark2 - Text Column:  
 Asteroids:    
 JS Linux: 
+
+### Windows 7
+
+Kraken 1.1: 4892.4ms http://bit.ly/wdMbNZ  
+SunSpider 0.9.1 x50: 258.6ms http://bit.ly/z1sCXN  
+V8 Bench v6: 4468  
+WebVizBench: 4710 - 17.04fps  
+Peacekeeper (new): 1307 http://bit.ly/xaYHfA  
+JS Linux: 10.293s  
 
 ## Firefox 10:
 New: Without Tracemonkey  
