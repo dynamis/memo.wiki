@@ -23,6 +23,7 @@ FishIETank: http://ie.microsoft.com/testdrive/Performance/FishIETank/Default.htm
 http://people.mozilla.org/~jmuizelaar/fishie/fishie.html  
 WebGL FishIETank: http://muizelaar.blogspot.com/2011/02/drawing-sprites-canvas-2d-vs-webgl.html  
 FishBowl: http://ie.microsoft.com/testdrive/Performance/FishBowl/Default.html  
+ParticleAcceleration: http://ie.microsoft.com/testdrive/Performance/ParticleAcceleration/
 SpeedReading: http://ie.microsoft.com/testdrive/Performance/SpeedReading/default.html  
 WebVizBench: http://webvizbench.com/Default.htm?skipdetect  
 Paintball : http://ie.microsoft.com/testdrive/Performance/Paintball/Default.html  
