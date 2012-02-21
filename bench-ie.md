@@ -4,7 +4,7 @@ Kraken 1.1: 18196.9ms http://bit.ly/kpSo30
 Sunspider 0.9.1: 312.6ms http://bit.ly/ks28uf  
 SunSpider 0.9.1x50: 336.5ms  
 V8 Bench v6: 1792  
-Spinning Balls: n/a (cannot run)
+Spinning Balls: n/a (cannot run)  
 FishIETank: 60fps@250, 54~58fps@500, 31~33@1000, 16~17fps@2000  
 FishBowl: 60fps@100, 36~41fps@250, 17~19fps@500  
 SpeedReading: 9 seconds  
