@@ -1,5 +1,15 @@
 [ブラウザベンチマーク](wiki/bench) > [Firefox](wiki/bench-firefox), [Aurora](wiki/bench-aurora), Nightly 
 
+## Nightly 13.0.a1 (2012-02-21)
+Kraken 1.1: 
+SunSpider 0.9.1 x50: 
+V8 Bench v6:   
+Paintball:   
+WebVizBench:   
+Peacekeeper (beta):
+JS Linux: 
+
+
 ## Nightly 10.0.a1 (2011-11-01) without TraceMonkey
 Kraken 1.1: 4703.9ms http://bit.ly/sgIPEV  
 SunSpider 0.9.1 x50: 252.6ms http://bit.ly/uAC6G6  
