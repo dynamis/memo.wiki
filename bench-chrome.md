@@ -1,3 +1,18 @@
+## Chrome 19.0.1047.0 canary (2012-02-21, default config)
+Kraken 1.1: 4206.0ms http://bit.ly/yTqPah  
+SunSpider 0.9.1 x50: 210.7ms http://bit.ly/ydWTYE  
+V8 Bench v6: 7257  
+Spinning Balls: 8000/320 15(max = 250) ms 3246 frames Score 36  
+FishBowl: 60fps@250, 27fps@500, 13fps@1000, 6fps@2000  
+SpeedReading: 13sec  
+WebVizBench: 5090 - 22.9fps  
+Paintball: 14.65  
+Peacekeeper (newbeta):  
+GUIMark2 - Vector Charting: 14.7fps  
+GUIMark2 - Text Column: 19.17fps  
+Asteroids: 2225 - 47fps   
+JS Linux: 8.064s  
+
 ## Chrome 15.0.868.0 canary (2011-09-01, default config)
 Kraken 1.1: 4512.2 http://bit.ly/pjf0v1  
 SunSpider 0.9.1x50: 237.3ms  
