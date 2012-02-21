@@ -4,13 +4,14 @@ Kraken 1.1: 18196.9ms http://bit.ly/kpSo30
 Sunspider 0.9.1: 312.6ms http://bit.ly/ks28uf  
 SunSpider 0.9.1x50: 336.5ms  
 V8 Bench v6: 1792  
+Spinning Balls: n/a (cannot run)
 FishIETank: 60fps@250, 54~58fps@500, 31~33@1000, 16~17fps@2000  
 FishBowl: 60fps@100, 36~41fps@250, 17~19fps@500  
 SpeedReading: 9 seconds  
 WebVizBench: 4740 / 20.29fps  
 WebWorkderFoundain: 15~31fps  
 Firefiles: 1367~1633 - 41~48fps  
-Peacekeeper: cannot run  
+Peacekeeper: n/a (cannot run)  
 GUIMark2 - Vector Charting:  15.45fps  
 GUIMark2 - Bitmap Gaming: 59.05fps (~=max60)  
 GUIMark2 - Text Colum: 37.75fps  
