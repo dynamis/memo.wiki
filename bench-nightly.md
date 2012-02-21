@@ -4,7 +4,7 @@
 Kraken 1.1: 4963.8ms http://bit.ly/y2hOkF  
 SunSpider 0.9.1 x50: 255.5ms http://bit.ly/wFJqAa  
 V8 Bench v6: 4281  
-Spinning Ball: 8000/320 16(max = 772) ms 3008 frames Score 4  
+Spinning Ball: 8000/320 19(max = 121) ms 3006 frames Score 31  
 Paintball: 11.51sec   
 WebVizBench: 5810 - 23.68fps  
 Peacekeeper (new): 1294 http://bit.ly/zJeSLR  
