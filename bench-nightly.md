@@ -1,4 +1,4 @@
-[ブラウザベンチマーク](wiki/bench) > [Firefox](wiki/bench-firefox), [Aurora](wiki/bench-aurora), Nightly 
+[ブラウザベンチマーク](bench) > [Firefox](bench-firefox), [Aurora](bench-aurora), Nightly 
 
 ## Nightly 13.0.a1 (2012-02-21) with Incremental CG & content azure
 Kraken 1.1: 4963.8ms http://bit.ly/y2hOkF  
