@@ -41,6 +41,11 @@ Asteroids: http://www.kevs3d.co.uk/dev/asteroidsbench/
 JS Linux: http://bellard.org/jslinux/  
 enchart: http://www.4gamer.net/specials/enchant/bench/  
 
+## <a name="mobile"/>Mobile Bench
+GUIMark3 - Bitmap: http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap.html  
+GUIMark3 - Vector: http://www.craftymind.com/factory/guimark3/vector/GM3_JS_Vector.html  
+GUIMark3 - Compute: http://www.craftymind.com/factory/guimark3/compute/GM3_JS_Compute.html  
+
 ## <a name="memory"/>Memory Bench
 Firefox のメモリ使用量は about:memory でチェック   
 Tools for MemShrink: https://bugzilla.mozilla.org/show_bug.cgi?id=640791   
