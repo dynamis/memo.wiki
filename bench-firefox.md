@@ -16,33 +16,85 @@ Asteroids:
 JS Linux:   
 
 ## Firefox 13:
+New: Incremental GC
 
+Kraken 1.1:  
+SunSpider 0.9.1 x50:   
+V8 Bench v6:  
+FishBowl: 
+SpeedReading:  
+WebVizBench:  
+Paintball:  
+Peacekeeper (newbeta):  
+GUIMark2 - Vector Charting:  
+GUIMark2 - Text Column:  
+Asteroids:    
+JS Linux: 
 
 ## Firefox 12:
 New: CoreGraphics (Quartz) Azure バックエンド
 New: 大きな JavaScript は少しずつコンパイル
 
+Kraken 1.1:  
+SunSpider 0.9.1 x50:   
+V8 Bench v6:  
+FishBowl: 
+SpeedReading:  
+WebVizBench:  
+Paintball:  
+Peacekeeper (newbeta):  
+GUIMark2 - Vector Charting:  
+GUIMark2 - Text Column:  
+Asteroids:    
+JS Linux: 
+
 ## Firefox 11:
 
+Kraken 1.1:  
+SunSpider 0.9.1 x50:   
+V8 Bench v6:  
+FishBowl: 
+SpeedReading:  
+WebVizBench:  
+Paintball:  
+Peacekeeper (newbeta):  
+GUIMark2 - Vector Charting:  
+GUIMark2 - Text Column:  
+Asteroids:    
+JS Linux: 
 
 ## Firefox 10:
-New: Without Tracemonkey
+New: Without Tracemonkey  
 
-## Firefox 9 (aurora 2011/11/06):
-New: Type Inference (Content では Tracing off)
+Kraken 1.1:  
+SunSpider 0.9.1 x50:   
+V8 Bench v6:  
+FishBowl: 
+SpeedReading:  
+WebVizBench:  
+Paintball:  
+Peacekeeper (newbeta):  
+GUIMark2 - Vector Charting:  
+GUIMark2 - Text Column:  
+Asteroids:    
+JS Linux: 
+
+
+## Firefox 9:
+New: Type Inference (Content では Tracing off)  
 
 **Kraken 1.1: 5049.5ms http://bit.ly/snEcEf**  
 SunSpider 0.9.1: 336.9ms http://bit.ly/tIpyCX  
-**SunSpider 0.9.1 x50: 253.6ms http://bit.ly/ts0hPx**  
+**SunSpider 0.9.1 x50: 253.9ms http://bit.ly/ygLVxv**  
 **V8 Bench v6: 4234**  
-FishBowl:   
+FishBowl: 60fps@250, 36~37fps@500, 15fps@1000, 7fps@2000  
 SpeedReading: 7sec  
 WebVizBench: 4800 - 17.08fps 
 Paintball: 11.74sec   
-Peacekeeper (newbeta): 1126 http://bit.ly/vbKB9K   
+Peacekeeper (newbeta): 1129 http://bit.ly/yxYtfI   
 Peacekeeper (old):  
-GUIMark2 - Vector Charting:  
-GUIMark2 - Text Column:  
+GUIMark2 - Vector Charting:  15.02fps  
+GUIMark2 - Text Column:  29.33fps  
 Asteroids: 1118- 24fps   
 JS Linux: 10.282  
 
