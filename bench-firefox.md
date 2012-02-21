@@ -4,6 +4,7 @@
 Kraken 1.1:   
 Sunspider 0.9.1 x50:   
 V8 Bench v6:   
+Spinning Balls:  
 FishBowl:    
 SpeedReading:   
 WebVizBench:   
@@ -21,6 +22,7 @@ New: Incremental GC
 Kraken 1.1:  
 SunSpider 0.9.1 x50:   
 V8 Bench v6:  
+Spinning Balls:  
 FishBowl: 
 SpeedReading:  
 WebVizBench:  
@@ -31,6 +33,7 @@ GUIMark2 - Text Column:
 Asteroids:    
 JS Linux: 
 
+
 ## Firefox 12:
 New: CoreGraphics (Quartz) Azure バックエンド for Mac
 New: 大きな JavaScript は少しずつコンパイル  
@@ -39,6 +42,7 @@ New: 大きな JavaScript は少しずつコンパイル
 Kraken 1.1:  
 SunSpider 0.9.1 x50:   
 V8 Bench v6:  
+Spinning Balls:  
 FishBowl: 
 SpeedReading:  
 WebVizBench:  
@@ -53,6 +57,7 @@ JS Linux:
 Kraken 1.1:  
 SunSpider 0.9.1 x50:   
 V8 Bench v6:  
+Spinning Balls:  
 FishBowl: 
 WebVizBench:  
 Paintball:  
@@ -68,6 +73,7 @@ JS Linux:
 Kraken 1.1:  
 SunSpider 0.9.1 x50:   
 V8 Bench v6:  
+Spinning Balls:  
 FishBowl: 
 SpeedReading:  
 WebVizBench:  
@@ -83,6 +89,7 @@ JS Linux:
 Kraken 1.1: 4892.4ms http://bit.ly/wdMbNZ  
 SunSpider 0.9.1 x50: 258.6ms http://bit.ly/z1sCXN  
 V8 Bench v6: 4468  
+Spinning Balls: 8000/320 19(max = 116) ms 3201 frames Score 42  
 WebVizBench: 4710 - 17.04fps  
 Peacekeeper (new): 1307 http://bit.ly/xaYHfA  
 JS Linux: 10.293s  
@@ -93,6 +100,7 @@ New: Without Tracemonkey
 **Kraken 1.1: 4710.9ms http://bit.ly/wX7VBG**  
 **SunSpider 0.9.1 x50: 247.2ms http://bit.ly/xJJGWW**  
 **V8 Bench v6: 4383**  
+Spinning Balls: 8000/320 19(max = 119) ms 3142 frames Score 34  
 FishBowl: 60fps@250, 35fps@500, 15fps@1000, 7fps@2000  
 SpeedReading: 7sec  
 WebVizBench: 4640 - 16.54fps  
