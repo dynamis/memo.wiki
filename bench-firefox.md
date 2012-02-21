@@ -66,19 +66,18 @@ JS Linux:
 ## Firefox 10:
 New: Without Tracemonkey  
 
-Kraken 1.1:  
-SunSpider 0.9.1 x50:   
-V8 Bench v6:  
-FishBowl: 
-SpeedReading:  
-WebVizBench:  
-Paintball:  
-Peacekeeper (newbeta):  
-GUIMark2 - Vector Charting:  
-GUIMark2 - Text Column:  
-Asteroids:    
-JS Linux: 
-
+**Kraken 1.1: 4710.9ms http://bit.ly/wX7VBG**  
+**SunSpider 0.9.1 x50: 247.2ms http://bit.ly/xJJGWW**  
+**V8 Bench v6: 4383**  
+FishBowl: 60fps@250, 35fps@500, 15fps@1000, 7fps@2000  
+SpeedReading: 7sec  
+WebVizBench: 4640 - 16.54fps  
+Paintball: 11.53sec  
+**Peacekeeper (new): 1310 http://bit.ly/xGSYDI**  
+GUIMark2 - Vector Charting: 15.14fps  
+GUIMark2 - Text Column: 26.66fps  
+Asteroids: 1171 - 25fps  
+JS Linux: 10.358s  
 
 ## Firefox 9:
 New: Type Inference (Content では Tracing off)  
@@ -91,12 +90,12 @@ FishBowl: 60fps@250, 36~37fps@500, 15fps@1000, 7fps@2000
 SpeedReading: 7sec  
 WebVizBench: 4800 - 17.08fps 
 Paintball: 11.74sec   
-Peacekeeper (newbeta): 1129 http://bit.ly/yxYtfI   
+Peacekeeper (new): 1129 http://bit.ly/yxYtfI   
 Peacekeeper (old):  
 GUIMark2 - Vector Charting:  15.02fps  
 GUIMark2 - Text Column:  29.33fps  
 Asteroids: 1118- 24fps   
-JS Linux: 10.282  
+JS Linux: 10.282s  
 
 ## Firefox 8:
 Kraken 1.1: 7359.7ms http://bit.ly/uKvMXj  
