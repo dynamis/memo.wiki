@@ -6,7 +6,7 @@ SunSpider 0.9.1 x50: 255.5ms http://bit.ly/wFJqAa
 V8 Bench v6: 4281  
 Spinning Ball: 8000/320 19(max = 121) ms 3006 frames Score 31  
 Paintball: 11.51sec   
-WebVizBench: 5810 - 23.68fps  
+**WebVizBench: 5810 - 23.68fps**  
 Peacekeeper (new): 1294 http://bit.ly/zJeSLR  
 JS Linux: 4.221s  
 
