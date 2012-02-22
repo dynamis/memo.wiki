@@ -109,6 +109,7 @@ http://hacks.mozilla.org/2012/02/aurora-12-is-out-improvements-and-updated-devel
 * MathML: [半年のステータスレポート](http://www.maths-informatique-jeux.com/blog/frederic/?post/2012/01/10/Mozilla-MathML-Project%3A-status-report) - MathML 中でも rtl 対応 とか
 
 * Android: [アドオンデフォルト互換](https://bugzilla.mozilla.org/show_bug.cgi?id=719921)
+* Android WebDev: [WebSMS](https://bugzilla.mozilla.org/show_bug.cgi?id=674725)
 
 ## <a name="firefox11"/> Firefox 11 (2012/03/13)
 https://developer.mozilla.org/en/Firefox_11_for_developers  
