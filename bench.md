@@ -2,7 +2,8 @@
 Macbook Air 2010 (MacBookAir3,2)  
 CPU: 2.13GHz Intel Core 2 Duo  
 Memory: 4GB 1067 MHz DDR3  
-画面解像度: 1024x768  
+GPU: NVIDIA GeForce 320M 256MB  
+Window Size: 1024x768  
 WebGL: Google Inc. -- ANGLE (NVIDIA GeForce 320M) -- OpenGL ES 2.0  
 
 ## <a name="results"/>Bench Results
