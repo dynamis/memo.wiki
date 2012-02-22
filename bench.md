@@ -8,7 +8,6 @@ WebGL: Google Inc. -- ANGLE (NVIDIA GeForce 320M) -- OpenGL ES 2.0
 
 ## <a name="results"/>Bench Results
 * Firefox: https://github.com/dynamis/memo/wiki/bench-firefox
-* Aurora: https://github.com/dynamis/memo/wiki/bench-aurora
 * Nightly: https://github.com/dynamis/memo/wiki/bench-nightly
 * IE: https://github.com/dynamis/memo/wiki/bench-ie
 * Chrome: https://github.com/dynamis/memo/wiki/bench-chrome
