@@ -1,4 +1,4 @@
-[ブラウザベンチマーク](wiki/bench) > Firefox, [Aurora](wiki/bench-aurora), [Nightly](wiki/bench-nightly) 
+[ブラウザベンチマーク](bench) > Firefox, [Aurora](bench-aurora), [Nightly](bench-nightly) 
 
 ## Firefox Next:
 Kraken 1.1:   
