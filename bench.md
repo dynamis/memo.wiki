@@ -40,8 +40,8 @@ WebWorkderFoundain: http://ie.microsoft.com/testdrive/Graphics/WorkerFountains/D
 Firefiles: http://ie.microsoft.com/testdrive/Performance/Fireflies/Default.html  
 
 ## <a name="other"/>Other Bench
-Peacekeeper (newbeta): http://peacekeeper.futuremark.com/  
-Peacekeeper: http://clients.futuremark.com/peacekeeper/index.action  
+Peacekeeper (new): http://peacekeeper.futuremark.com/  
+Peacekeeper (old): http://clients.futuremark.com/peacekeeper/index.action  
 GUIMark2 - Vector Charting: http://www.craftymind.com/factory/guimark2/HTML5AltChartingTest.html  
 GUIMark2 - Bitmap Gaming: http://www.craftymind.com/factory/guimark2/HTML5GamingTest.html  
 GUIMark2 - Text Colum: http://www.craftymind.com/factory/guimark2/HTML5TextTest.html  
