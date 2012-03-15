@@ -24,6 +24,8 @@
 
 * Silent Update: [バックグラウンド更新](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)(起動中にインストール、再起動時に入れ替え)により[**更新の進捗ダイアログ無くす**](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
 
+* Locationbar: [ブックマークもインライン自動補完の対象に含める](https://bugzilla.mozilla.org/show_bug.cgi?id=731560)
+
 * WebDev & Web API:
   * [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
   * [PC 版カメラ UI モック](http://people.mozilla.com/~jboriss/specs/first_spec.png)
@@ -58,15 +60,22 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0
 
 * [Mac OS 10.5 サポート終了？](groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a)
 * [VisualC++2010 への移行に伴い Windows 2000, XP SP1 のサポート終了](https://bugzilla.mozilla.org/show_bug.cgi?id=563318)
+* Lion (OS X 10.7): [新規ウィンドウを開く時にズームインアニメーション](https://bugzilla.mozilla.org/show_bug.cgi?id=674370)
 
-* [新規タブページ](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page) によく見るサイトのサムネイルリンクを表示
+* NewTab: [新規タブページ](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page) によく見るサイトのサムネイルリンクを表示
   * 新規タブに読み込むページは browser.newtab.url 設定で指定する。デフォルトは about:newtab
   * もっと高機能なものが良ければ [New Tab King アドオン](https://addons.mozilla.org/en-US/firefox/addon/new-tab-king/) とか
   * [開発中のものからデザインの更新もされている](https://bugzilla.mozilla.org/show_bug.cgi?id=729878)
+* Locationbar: [12 で導入されたインライン自動補完はユーザが入力した URL だけを対象に](https://bugzilla.mozilla.org/show_bug.cgi?id=720258)
+* [ユーザデータを残してプロファイルリセット](https://bugzilla.mozilla.org/show_bug.cgi?id=717070)
 * [起動時の連続クラッシュ(6時間以内)でセーフモード起動](https://bugzilla.mozilla.org/show_bug.cgi?id=294260)
+* [デスクトップの Open Web Apps API サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=697006)
 * BrowserID: [BrowserIDサポートの組み込み](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)？
 
+* Startup: 最適化や遅延読み込みを積み重ねて [Windows での起動時間を高速化](http://www.brianbondy.com/blog/id/127/)
 * Perf: [セーフブラウジングバックエンド刷新によりディスク使用量は 40-50Mb から 5-6Mb へ、I/O はランダムアクセスから単一シーケンシャルに](http://www.morbo.org/2012/02/new-safebrowsing-backend.html) - Mobile への導入に向けての大事な一歩
+  * [CSS 子孫セレクタについて一部短絡処理](https://bugzilla.mozilla.org/show_bug.cgi?id=705877)
+* Memory: [3分以上使用していないプラグインプロセスを終了](https://bugzilla.mozilla.org/show_bug.cgi?id=501485)
 * [ライブブックマークがオンデマンドな非同期処理に](https://bugzilla.mozilla.org/show_bug.cgi?id=613588)
 
 * Network: [SPDY デフォルト有効に](https://bugzilla.mozilla.org/show_bug.cgi?id=724563)
@@ -76,7 +85,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0
  * [ゾンビコンパートメント](https://developer.mozilla.org/en/Zombie_Compartments)を発見しやすくするため [about:compartments ページ追加](https://bugzilla.mozilla.org/show_bug.cgi?id=702300)
 
 * WebDev: [Unicode 6.1](https://bugzilla.mozilla.org/show_bug.cgi?id=723509),
-  * (CSS で角度の単位に turn をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=716628)
+  * [CSS で角度の単位に turn をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=716628)
+  * [background-repeat](https://developer.mozilla.org/en/CSS/background-repeat) で [X/Y 方向別の値が可能に](https://developer.mozilla.org/en/CSS/background-repeat)
 * Harmoney: [for-of ループをサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=699565)
 
 * ExtDev: [バイナリコンポーネントで ASLR 必須に](http://blog.kylehuey.com/post/18120485831/address-space-layout-randomization-now-mandatory-for)
