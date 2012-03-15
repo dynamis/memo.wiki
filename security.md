@@ -43,10 +43,19 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 
 ## Do Not Track
 * [Do Not Track Field Guide](https://developer.mozilla.org/en/The_Do_Not_Track_Field_Guide/Introduction)
+* [W3C Web Tracking Protection](http://www.w3.org/Submission/web-tracking-protection/)
 * Firefox 5 でプライバシー設定の配下に移動、Android 版にも設定 UI 追加
  * Firefox は Android 版初の DNT 対応ブラウザ
-* Firefox 9 で JavaScript API (navigator.doNotTrack) 追加
-* PC 向けの主要ブラウザでは Chrome だけが未対応  
+* Firefox 9 で JavaScript API ([navigator.doNotTrack)[https://developer.mozilla.org/en/DOM/navigator.doNotTrack]) 追加
+* PC 向けの主要ブラウザでは Firefox, IE, Safari, Opera の順に対応、Whitehouse の白書を受けて Chromeも対応予定
+ * IE9 は「セーフティ」→「追跡防止...」のアドオンの種類に「追跡防止」があり、そこで追跡防止リストを有効化していると DoNotTrack ヘッダも有効になる
+  * IE の[追跡防止リスト](http://www.iegallery.com/jp/trackingprotectionlists/) は [msAddTrackingProtectionList() メソッド](http://msdn.microsoft.com/en-us/library/gg593069) を使って [Tracking Protection List を設定すると有効になる](http://ie.microsoft.com/testdrive/browser/donottrack/default.html)
+ * Safari 5.1 (on OS X Lion only) から「環境設定」→「詳細」→「メニューバーに"開発"メニューを表示」をオンにして「開発」→「Do Not Track HTTP ヘッダを送信」
+  * Opera 12 でサポート予定
+ * Chrome も対応予定に http://googlepublicpolicy.blogspot.com/2012/02/google-welcomes-broad-industry.html
+ * 対応するまでは拡張機能で: http://d.hatena.ne.jp/teramako/20120214/p1
+
+* 2012/02 ホワイトハウスが「[Consumer Privacy Bill of Rights (消費者プライバシー権利章典)](http://www.whitehouse.gov/the-press-office/2012/02/23/fact-sheet-plan-protect-privacy-internet-age-adopting-consumer-privacy-b)」を含む[白書](http://www.whitehouse.gov/sites/default/files/privacy-final.pdf)を発表、Do Not Track を広告業界が尊重すると合意したことも発表 http://www.whitehouse.gov/the-press-office/2012/02/23/we-can-t-wait-obama-administration-unveils-blueprint-privacy-bill-rights
 
 ## CSS :visited
 * CSS の :visited に行われるプライバシー対策 https://dev.mozilla.jp/hacksmozillaorg/privacy-related-changes-coming-to-css-vistited/
@@ -60,6 +69,7 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
  * 隠しリンクでユーザの訪問サイトを勝手に分析 http://takagi-hiromitsu.jp/diary/20081211.html
  * Opt Out Cookie も当初は有効期限一ヶ月しかない。修正後も1年だけ。 http://d.hatena.ne.jp/xenoma/20081213/livedoor_ad4U
 * 楽天ぴたっとアド、サービス終了後すぐにドメイン放棄して勝手なスクリプト入れられる http://pitatto.rakuten.co.jp/
+* GoogleがSafariの設定を迂回してトラッキングしていたとされる件について http://d.hatena.ne.jp/mala/20120220/1329751480
 
 ## WiFi Network
 * Firesheep - 公衆無線 LAN でセッションハイジャックするツールをアドオン形式で配布
@@ -138,6 +148,8 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 
     > Google は、個人を特定できない集計情報を公開する、およびパートナー（サイト運営者、広告主、接続サイトなど）と共有することがあります。たとえば、Google サービスの一般的な利用傾向を示す情報を公開することがあります。 
 
+* Google の新しいプライバシーポリシーについて 2012 年 3 月 1 日 http://googlejapan.blogspot.com/2012/03/google.html
+
 * 各国政府の要請で開示したプライバシー情報 http://www.google.com/transparencyreport/governmentrequests/map/
 
 ## Google Wallet
@@ -189,6 +201,9 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
 * Android スマートフォン購入時に Google アカウントとパスワードを記入させてアプリをインストールするトンデモ契約 http://rdp.blog52.fc2.com/blog-entry-4085.html
 * Premium Rate SMS Trojans in Google's Android Market http://www.f-secure.com/weblog/archives/00002280.html
 
+* Android 2.2 の標準ブラウザでリンクをクリック(ページを読み込む)だけで端末のフルコントロールが可能なデモが公開。ブラウザ自体は Android 2.3 でも同じだから同様に可能と推測される=端末シェア90%が対象。もちろん iOS 端末の WebKit も古いので実証デモが出てないだけで状況は同じ http://www.technologyreview.com/computing/39824/page1/
+
+
 ## iOS 関連
 * SIM カード固有の ICC-ID を使っていたため iPad ユーザのメールアドレス流出 http://www.itmedia.co.jp/enterprise/articles/1006/11/news034.html
 * iOS5 からは UDID 利用禁止 http://techcrunch.com/2011/08/19/apple-ios-5-phasing-out-udid/
@@ -217,6 +232,15 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
 * mixi 足あと機能でログ
  * http://internet.kill.jp/wiki/index.php?%B5%BB%BD%D1%2Fmixi%C2%AD%A4%A2%A4%C8%A5%ED%A5%B0%CC%E4%C2%EA%A4%DE%A4%C8%A4%E1%A5%B5%A5%A4%A5%C8 
  * http://internet.kill.jp/d/200502.html#d14_t2 
+
+* はてなのブックマークボタンでトラッキングされる問題
+ * http://d.hatena.ne.jp/mala/20120308/1331193381
+
+* はてなブックマークボタンを表示する http://b.hatena.ne.jp/help/bbutton
+
+  > はてなブックマークボタンは、2011年9月1日より興味関心に基づく広告の掲載を目的とした行動情報の取得（個人情報以外）をしています。  
+  > この行動情報は株式会社マイクロアドのプラットフォームを利用し、Cookie を用いて取得されます。取得される情報は、ユーザーのみなさまが使用しているブラウザにおいて閲覧したページ履歴情報などで、これらはすべて匿名のものとして収集されます。個人が特定されうる情報（生年月日、メールアドレス、はてなIDなど）は一切収集されません。  
+  > Cookieと行動情報の取得は、広告配信の目的に限定しています。また、この取り組みは「一般社団法人 インターネット広告推進協議会（JIAA）」が定めるガイドラインに遵守しております。  
 
 
 ## プライバシー対策拡張機能

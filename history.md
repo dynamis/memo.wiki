@@ -29,6 +29,13 @@
     > As I’ve often said, and as others at Netscape can confirm, I was recruited to Netscape with the promise of “doing Scheme” in the browser.
 
 * 5月に10日間でプロトタイプを作成、まずはバイトコードコンパイラとインタープリタを実装
+  * function というキーワードは awk から引き継いだ http://d.hatena.ne.jp/kitokitoki/20120118/p1
+
+    > もう1つ影響を受けたものとして、これは少し恥ずかしいのですが、awk があります。私は古い
+Unix ハッカーで、Perl が出た後も細々した雑用に awk を使っていました。ファーストクラス
+関数をどう名づけることもできたのですが、function としたのは主に awk のためでした。8文
+字のキーワードというのはちょっと重たいのですが、そういうわけなのです。
+
 * 設計思想は多数の Web デザイナーをターゲットにした、HTML に埋め込むスクリプト言語
   * コピー & ペーストし易く
   * セミコロン抜け落ちなど些細なミスに寛大に

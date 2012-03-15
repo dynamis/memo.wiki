@@ -203,3 +203,7 @@ HTML5 採用サイトなど
 * WebKit の Layout Test
   * http://trac.webkit.org/browser/trunk/LayoutTests
 * SVG Test Suite 結果表 http://www.codedread.com/svg-support.php
+
+## <a id="android"/>Android
+
+* システム要件 - Android Compatibility Definition Document (CDD) http://source.android.com/compatibility/

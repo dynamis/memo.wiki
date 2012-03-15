@@ -68,6 +68,9 @@
   * 実行コンテキストを Web ページから Chrome へと切り替えたい場合は devtools.chrome.enabled=true とすると「実行環境」メニューが追加され選択できるようになる
 
 
+## Firefox for Android
+* Firefox for Androidで使用するフォントは about:config の font.name.sans-serif.ja で変更可能。海外端末などで変な中華フォントが使われてしまう場合には Droid Sans Fallback とか設定する
+
 ## FAQ
 * [高速リリースサイクルに関するよくある質問](http://mozilla.jp/firefox/preview/faq/)
 * [法人向け情報 - よくある質問](http://mozilla.jp/business/faq/)

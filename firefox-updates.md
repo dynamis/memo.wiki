@@ -35,9 +35,10 @@
   * [ポップアップは一度までに](https://bugzilla.mozilla.org/show_bug.cgi?id=675574)
 
 * DevTools: 
-  [HTMLビューの編集機能](https://wiki.mozilla.org/DevTools/Features/HTMLTreeEditor),
-  [疑似クラスをロック](https://wiki.mozilla.org/DevTools/Features/PseudoClassLock)
-  [コマンドライン](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/6c620eaab38bc06d)
+ * [HTMLビューの編集機能](https://wiki.mozilla.org/DevTools/Features/HTMLTreeEditor)
+ * [疑似クラスをロック](https://wiki.mozilla.org/DevTools/Features/PseudoClassLock)
+ * [コマンドライン](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/6c620eaab38bc06d)
+ * [ソース表示のリンクコンテキストメニューに「リンクのURLをコピー」が追加](https://bugzilla.mozilla.org/show_bug.cgi?id=469434)
 
 * [HTML5 Video/Audio のコントロール UI 改善のまとめ](https://wiki.mozilla.org/Firefox/Features/Media_Controls_Refresh)
 
@@ -46,6 +47,7 @@
   * [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
   * [32bit で収まる要素だけの配列は 32bit 配列に](https://bugzilla.mozilla.org/show_bug.cgi?id=689745)
 * Responsiveness ([Snappy Project](https://wiki.mozilla.org/Performance/Snappy)):
+  * [ライブブックマークがオンデマンドな非同期処理に](https://bugzilla.mozilla.org/show_bug.cgi?id=613588)
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
 
 * JS Engline [IonMonkey](https://bugzilla.mozilla.org/show_bug.cgi?id=650180)
@@ -70,10 +72,13 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0
 * Network: [SPDY デフォルト有効に](https://bugzilla.mozilla.org/show_bug.cgi?id=724563)
 
 * DevTools: JavaScript デバッガのベース？？
+ * [ゾンビコンパートメント](https://developer.mozilla.org/en/Zombie_Compartments)を発見しやすくするため [about:compartments ページ追加](https://bugzilla.mozilla.org/show_bug.cgi?id=702300)
 
 * WebDev: [Unicode 6.1](https://bugzilla.mozilla.org/show_bug.cgi?id=723509),
   * (CSS で角度の単位に turn をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=716628)
 * Harmoney: [for-of ループをサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=699565)
+
+* ExtDev: [バイナリコンポーネントで ASLR 必須に](http://blog.kylehuey.com/post/18120485831/address-space-layout-randomization-now-mandatory-for)
 
 ## <a name="firefox12"/> Firefox 12 (2012/04/24)
 https://developer.mozilla.org/en/Firefox_12_for_developers  

@@ -22,6 +22,10 @@ V8 Bench v6: http://v8.googlecode.com/svn/data/benchmarks/v6/run.html
 Dromaeo: http://dromaeo.com/   
 Spinning Balls: http://v8.googlecode.com/svn/branches/bleeding_edge/benchmarks/spinning-balls/index.html
 
+## Hardware Acceleration Bench
+Psychedelic Browsing: http://ie.microsoft.com/testdrive/performance/psychedelicbrowsing/Default.html
+Stress Test: http://demos.hacks.mozilla.org/openweb/HWACCEL/
+
 ## <a name="ms"/>MS Demo
 FishIETank: http://ie.microsoft.com/testdrive/Performance/FishIETank/Default.html  
 http://people.mozilla.org/~jmuizelaar/fishie/fishie.html  
