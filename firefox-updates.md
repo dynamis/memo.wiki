@@ -7,47 +7,39 @@
 * Release Tracking https://wiki.mozilla.org/Features/Release_Tracking
 * Inbox https://wiki.mozilla.org/Features/Inbox
 * Desktop https://wiki.mozilla.org/Features/Desktop
-     [Verified Email Client](https://wiki.mozilla.org/Identity/Features/Firefox-native_Verified_Email_Client),
-     [New Tab Page](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page),
      [Multi Search](https://wiki.mozilla.org/Features/Desktop/multi-Search),
      [Global App Tab](https://wiki.mozilla.org/Global_App_Tabs),
      [Panel Base Download Manager](https://wiki.mozilla.org/User:P.A./Panel-based_Download_Manager),   
 * Mobile https://wiki.mozilla.org/Features/Mobile
-   * [Flash](https://wiki.mozilla.org/Fennec/Features/Plugins),
-     [App Tab, App Cache](https://wiki.mozilla.org/Fennec/Features/appcache)
+   * [App Tab, App Cache](https://wiki.mozilla.org/Fennec/Features/appcache)
 * Firefox Widget https://wiki.mozilla.org/Features/Mobile/Android_Firefox_Widget
 * Platform https://wiki.mozilla.org/Features/Platform
   * [Mac Installer](https://wiki.mozilla.org/Improved_Mac_installer),
      [Show PDF Inline](https://wiki.mozilla.org/Show_PDF_inline)
 * Services https://wiki.mozilla.org/Features/Services
-  * [他のマシンのタブを](https://bugzilla.mozilla.org/show_bug.cgi?id=652040) [Panorama に](https://bugzilla.mozilla.org/show_bug.cgi?id=589336)
+  * [他のマシンのタブを](https://bugzilla.mozilla.org/show_bug.cgi?id=652040) [Panorama のグループに](https://bugzilla.mozilla.org/show_bug.cgi?id=589336)
   * [Send Tab to Device](https://addons.mozilla.org/en-US/firefox/addon/send-tab-to-device/) - 他のマシンにタブを開く
   * [Firefox ボタンに Sync アカウント名を表示](https://bugzilla.mozilla.org/show_bug.cgi?id=592914)
 * Jetpack https://wiki.mozilla.org/Features/Jetpack
-* Firefox Home https://wiki.mozilla.org/Features/Firefox_Home
 
 * Silent Update: [バックグラウンド更新](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)(起動中にインストール、再起動時に入れ替え)により[**更新の進捗ダイアログ無くす**](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
 
 * WebDev & Web API:
   * [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
   * [PC 版カメラ UI モック](http://people.mozilla.com/~jboriss/specs/first_spec.png)
-  * [11 月時点の Web API 対応まとめ](http://johnhammink.blogspot.com/2011/11/lets-have-look-at-some-recently-landed.html)
   * [ポップアップは一度までに](https://bugzilla.mozilla.org/show_bug.cgi?id=675574)
 
 * DevTools: 
  * [HTMLビューの編集機能](https://wiki.mozilla.org/DevTools/Features/HTMLTreeEditor)
  * [疑似クラスをロック](https://wiki.mozilla.org/DevTools/Features/PseudoClassLock)
  * [コマンドライン](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/6c620eaab38bc06d)
- * [ソース表示のリンクコンテキストメニューに「リンクのURLをコピー」が追加](https://bugzilla.mozilla.org/show_bug.cgi?id=469434)
 
 * [HTML5 Video/Audio のコントロール UI 改善のまとめ](https://wiki.mozilla.org/Firefox/Features/Media_Controls_Refresh)
 
 * Memory (Memshrink Project): 
-  * 続メモリ確保サイズ修正 - [SQLiteのメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=676189)
   * [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
   * [32bit で収まる要素だけの配列は 32bit 配列に](https://bugzilla.mozilla.org/show_bug.cgi?id=689745)
 * Responsiveness ([Snappy Project](https://wiki.mozilla.org/Performance/Snappy)):
-  * [ライブブックマークがオンデマンドな非同期処理に](https://bugzilla.mozilla.org/show_bug.cgi?id=613588)
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
 
 * JS Engline [IonMonkey](https://bugzilla.mozilla.org/show_bug.cgi?id=650180)
@@ -57,6 +49,9 @@
 ## <a name="firefox16"/> Firefox 16 (2012/xx/xx)
 ## <a name="firefox15"/> Firefox 15 (2012/08/28)
 ## <a name="firefox14"/> Firefox 14 (2012/07/17)
+https://developer.mozilla.org/en/Firefox_14_for_developers  
+
+
 ## <a name="firefox13"/> Firefox 13 (2012/06/05)
 https://developer.mozilla.org/en/Firefox_13_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0  
@@ -64,14 +59,20 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0
 * [Mac OS 10.5 サポート終了？](groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a)
 * [VisualC++2010 への移行に伴い Windows 2000, XP SP1 のサポート終了](https://bugzilla.mozilla.org/show_bug.cgi?id=563318)
 
-* 新規タブページによく見るサイトのサムネイル
+* [新規タブページ](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page) によく見るサイトのサムネイルリンクを表示
+  * 新規タブに読み込むページは browser.newtab.url 設定で指定する。デフォルトは about:newtab
+  * もっと高機能なものが良ければ [New Tab King アドオン](https://addons.mozilla.org/en-US/firefox/addon/new-tab-king/) とか
+  * [開発中のものからデザインの更新もされている](https://bugzilla.mozilla.org/show_bug.cgi?id=729878)
 * [起動時の連続クラッシュ(6時間以内)でセーフモード起動](https://bugzilla.mozilla.org/show_bug.cgi?id=294260)
 * BrowserID: [BrowserIDサポートの組み込み](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)？
 
 * Perf: [セーフブラウジングバックエンド刷新によりディスク使用量は 40-50Mb から 5-6Mb へ、I/O はランダムアクセスから単一シーケンシャルに](http://www.morbo.org/2012/02/new-safebrowsing-backend.html) - Mobile への導入に向けての大事な一歩
+* [ライブブックマークがオンデマンドな非同期処理に](https://bugzilla.mozilla.org/show_bug.cgi?id=613588)
+
 * Network: [SPDY デフォルト有効に](https://bugzilla.mozilla.org/show_bug.cgi?id=724563)
 
 * DevTools: JavaScript デバッガのベース？？
+ * [ソース表示のリンクコンテキストメニューに「リンクのURLをコピー」が追加](https://bugzilla.mozilla.org/show_bug.cgi?id=469434)
  * [ゾンビコンパートメント](https://developer.mozilla.org/en/Zombie_Compartments)を発見しやすくするため [about:compartments ページ追加](https://bugzilla.mozilla.org/show_bug.cgi?id=702300)
 
 * WebDev: [Unicode 6.1](https://bugzilla.mozilla.org/show_bug.cgi?id=723509),
@@ -89,7 +90,7 @@ http://hacks.mozilla.org/2012/02/aurora-12-is-out-improvements-and-updated-devel
 
 * Silent Update: background update?
 * Silent Update: [Firefox 更新用サービスにより](https://bugzilla.mozilla.org/show_bug.cgi?id=481815) [Windows の UAC ダイアログを無くす](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)
-* New Tab: [**新規タブページ**](https://bugzilla.mozilla.org/show_bug.cgi?id=455553)
+* NewTab: 開発中の[新規タブページ](https://bugzilla.mozilla.org/show_bug.cgi?id=455553) がデフォルトオフで搭載
 * Locationbar: [URL のインライン自動補完](https://bugzilla.mozilla.org/show_bug.cgi?id=566489)
 * UI: [タブ一覧ボタンはタブが増えてオーバーフローした時にだけ表示](https://bugzilla.mozilla.org/show_bug.cgi?id=714281)
   * [**スムーズスクロール**をデフォルトオンに](https://bugzilla.mozilla.org/show_bug.cgi?id=198964)
@@ -192,11 +193,13 @@ http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/
    [ATOK 確定UNDO対応](https://bugzilla.mozilla.org/show_bug.cgi?id=477291)
 * Sync: [セットアップ UI の改善](https://bugzilla.mozilla.org/show_bug.cgi?id=589980)
 * Video: **スクリーンキャプチャ**と[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
-* Memory: [jemalloc on Mac 10.6](https://bugzilla.mozilla.org/show_bug.cgi?id=414946),
-  [正規表現遅延コンパイル](https://bugzilla.mozilla.org/show_bug.cgi?id=673188),
-  [nsTArray](https://developer.mozilla.org/en/XPCOM_array_guide#nsTArray.3CT.3E) を [nsAutoTArray にして malloc 削減](https://bugzilla.mozilla.org/show_bug.cgi?id=681755),
-  JS Shape 用メモリを [プロパティの少ないテーブルは作らない](https://bugzilla.mozilla.org/show_bug.cgi?id=697646)、[KidHashの削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697931)などによって 30~50% 削減,
-  Tracing を [Chrome でも無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=693815)、[ビルドもしない](https://bugzilla.mozilla.org/show_bug.cgi?id=697666)
+* Memory: 
+  * [jemalloc on Mac 10.6](https://bugzilla.mozilla.org/show_bug.cgi?id=414946)
+  * [正規表現遅延コンパイル](https://bugzilla.mozilla.org/show_bug.cgi?id=673188)
+  * [nsTArray](https://developer.mozilla.org/en/XPCOM_array_guide#nsTArray.3CT.3E) を [nsAutoTArray にして malloc 削減](https://bugzilla.mozilla.org/show_bug.cgi?id=681755)
+  * JS Shape 用メモリを [プロパティの少ないテーブルは作らない](https://bugzilla.mozilla.org/show_bug.cgi?id=697646)、[KidHashの削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697931)などによって 30~50% 削減
+  * 続メモリ確保サイズ修正 - [SQLite も直接 jemalloc 使ってメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=678977)
+  * Tracing を [Chrome でも無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=693815)、[ビルドもしない](https://bugzilla.mozilla.org/show_bug.cgi?id=697666)
 * Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025),
    [ダウンロード時の CPU 負荷が大幅低下 (~50%)](http://msujaws.wordpress.com/2011/12/17/nuking-parts-of-firefoxs-main-thead-io/)
 * Startup: [終了時にアップデート](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)
