@@ -322,3 +322,6 @@ W3C 側が互換性を捨てた再出発は無理だと認める。この頃に�
 
 ### 2011
 * 2011/04/14 Mozilla Messaging が Mozilla Labs に統合
+
+### 2012
+* 2012/03/18 H.264 の非サポートを断念 http://blog.lizardwrangler.com/2012/03/18/video-user-experience-and-our-mission/1234/

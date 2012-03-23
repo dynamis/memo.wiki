@@ -53,6 +53,11 @@
 ## <a name="firefox14"/> Firefox 14 (2012/07/17)
 https://developer.mozilla.org/en/Firefox_14_for_developers  
 
+* Silent Update: background update?
+
+* [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
+* Lion (OS X 10.7): [フルスクリーン機能をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=639705)
+
 
 ## <a name="firefox13"/> Firefox 13 (2012/06/05)
 https://developer.mozilla.org/en/Firefox_13_for_developers  
@@ -62,6 +67,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0
 * [VisualC++2010 への移行に伴い Windows 2000, XP SP1 のサポート終了](https://bugzilla.mozilla.org/show_bug.cgi?id=563318)
 * Lion (OS X 10.7): [新規ウィンドウを開く時にズームインアニメーション](https://bugzilla.mozilla.org/show_bug.cgi?id=674370)
 
+* Home: ホームページ下部にメニューが追加
 * NewTab: [新規タブページ](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page) によく見るサイトのサムネイルリンクを表示
   * 新規タブに読み込むページは browser.newtab.url 設定で指定する。デフォルトは about:newtab
   * もっと高機能なものが良ければ [New Tab King アドオン](https://addons.mozilla.org/en-US/firefox/addon/new-tab-king/) とか
@@ -91,6 +97,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0
 
 * ExtDev: [バイナリコンポーネントで ASLR 必須に](http://blog.kylehuey.com/post/18120485831/address-space-layout-randomization-now-mandatory-for)
 
+
+
 ## <a name="firefox12"/> Firefox 12 (2012/04/24)
 https://developer.mozilla.org/en/Firefox_12_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/12.0  
@@ -98,7 +106,6 @@ http://hacks.mozilla.org/2012/02/aurora-12-is-out-improvements-and-updated-devel
 
 * Startup: [アプリタブを再起動時に常に読み込むかどうかの pref 追加](https://bugzilla.mozilla.org/show_bug.cgi?id=708585)
 
-* Silent Update: background update?
 * Silent Update: [Firefox 更新用サービスにより](https://bugzilla.mozilla.org/show_bug.cgi?id=481815) [Windows の UAC ダイアログを無くす](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)
 * NewTab: 開発中の[新規タブページ](https://bugzilla.mozilla.org/show_bug.cgi?id=455553) がデフォルトオフで搭載
 * Locationbar: [URL のインライン自動補完](https://bugzilla.mozilla.org/show_bug.cgi?id=566489)
@@ -126,6 +133,8 @@ http://hacks.mozilla.org/2012/02/aurora-12-is-out-improvements-and-updated-devel
 
 * Android: [アドオンデフォルト互換](https://bugzilla.mozilla.org/show_bug.cgi?id=719921)
 * Android WebDev: [WebSMS](https://bugzilla.mozilla.org/show_bug.cgi?id=674725)
+
+
 
 ## <a name="firefox11"/> Firefox 11 (2012/03/13)
 https://developer.mozilla.org/en/Firefox_11_for_developers  
@@ -182,6 +191,8 @@ https://dev.mozilla.jp/2012/02/firefox11/
   * フルスクリーンモードをサポート
   * [マルチタッチサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=603008)
   * [Readability](https://wiki.mozilla.org/Fennec/Features/readability) - [-moz-text-size-adjust でフレームサイズに応じた最小フォントサイズを指定](https://bugzilla.mozilla.org/show_bug.cgi?id=627842)
+
+
 
 ## <a name="firefox10"/> Firefox 10 = ESR 10 (2012/01/31)
 https://developer.mozilla.org/en/Firefox_10_for_developers  
@@ -242,6 +253,8 @@ http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/
 * Android Memory: [バックグラウンドタブの ThebesLayers 破棄](https://bugzilla.mozilla.org/show_bug.cgi?id=693930) - タブあたり12MB削減
   [リモートオフスクリーン Viewport で透明レイヤを使用しない](https://bugzilla.mozilla.org/show_bug.cgi?id=693938) - アクティブタブで 5MB 削減
 
+
+
 ## <a name="firefox9"/> Firefox 9 (2011/12/20)
 https://developer.mozilla.org/en/Firefox_9_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/9.0  
@@ -282,6 +295,8 @@ https://dev.mozilla.jp/2011/10/compatibility-for-firefox-9/
 * Android Perf: 起動時の Java Native UI, [画像の decode on draw](https://bugzilla.mozilla.org/show_bug.cgi?id=573583) は[モバイルで特にメモリ削減に効果大](http://blog.mozilla.com/nnethercote/2011/10/19/memshrink-progress-weeks-13-18/)
 * [Amazon App Store](http://www.amazon.com/mobile-apps/b?ie=UTF8&node=2350149011) でも提供開始 → [すぐに中止](https://bugzilla.mozilla.org/show_bug.cgi?id=713777)
 
+
+
 ## <a name="firefox8"/> Firefox 8 (2011/11/08)
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
 http://blog.mozilla.com/futurereleases/2011/09/30/firefoxbeta8/  
@@ -317,6 +332,7 @@ https://developer.mozilla.org/en/Firefox/Updating_add-ons_for_Firefox_8
 * Android: [**マスターパスワード**](https://bugzilla.mozilla.org/show_bug.cgi?id=592772),
   **ホーム画面に追加**(ブックマークメニュー、URLへのショートカット),
   モバイル用のネットワークエラーページ
+
 
 
 ## <a name="firefox7"/> Firefox 7 (2011/09/27)
@@ -359,6 +375,7 @@ https://dev.mozilla.jp/2011/07/firefox-7-compat-looking-to-8/
 * Android WebDev: [WebSocket (e10s対応)](https://bugzilla.mozilla.org/show_bug.cgi?id=537787)
 
 
+
 ## <a name="firefox6"/> Firefox 6 (2011/08/16)
 http://blog.mozilla.com/futurereleases/2011/07/08/firefoxbeta6-0-2/  
 http://blog.mozilla.com/futurereleases/2011/05/27/firefoxaurora/  
@@ -392,6 +409,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/6.0
 * Addons: [Preferences API](https://developer.mozilla.org/en/Preferences/Using_preferences_from_application_code)
 
 
+
 ## <a name="firefox5"/> Firefox 5 (2011/06/21)
 http://blog.mozilla.com/futurereleases/2011/05/20/firefoxbeta/  
 https://developer.mozilla.org/ja/Firefox_5_for_developers  
@@ -407,6 +425,7 @@ https://dev.mozilla.jp/2011/06/making-compatible-with-firefox-5-and-6/
 * WebGL: [クロスドメインテクスチャ禁止 (security)](http://hacks.mozilla.org/2011/06/cross-domain-webgl-textures-disabled-in-firefox-5/)
 
 * Android: DoNotTrack, WOFF
+
 
 
 ## <a name="firefox4"/> Firefox 4 (2011/03/22)
@@ -433,6 +452,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0
 * JS 1.8.5: [Proxy](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Proxy), Object.create(), Object.defineProperty(), Object.seal(), Object.freeze() etc...
 * JS: [requestAnimationFrame](http://hacks.mozilla.org/2011/08/animating-with-javascript-from-setinterval-to-requestanimationframe/),
   [正規表現エンジンに YARR を利用](https://bugzilla.mozilla.org/show_bug.cgi?id=564953)
+
+
 
 ## <a name="firefox3.6"/> Firefox 3.6 (2010-01-21)
 https://developer.mozilla.org/ja/Firefox_3.6_for_developers  
@@ -461,6 +482,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.6
 
 * Firefox 3.6.4 (Lorentz) で[プロセス分離を導入](http://mozlinks-jp.blogspot.com/2010/04/firefox-364-lorentz-beta.html)
 
+
+
 ## <a name="firefox3.5"/> Firefox 3.5 (2009/06/30) 
 https://developer.mozilla.org/ja/Firefox_3.5_for_developers  
 https://developer.mozilla.org/ja/New_in_JavaScript_1.8.1  
@@ -478,6 +501,8 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.5
 * JavaScript 1.8.1: Object.getPrototypeOf(), JSON, String.trim()
 * WebDev: ICC Color Profile デフォルトオン ([qcms 導入](http://muizelaar.blogspot.com/2009/10/qcms-now-faster.html)、ICCv2まで)
 
+
+
 ## <a name="firefox3"/> Firefox 3 (2008/06/17)
 https://developer.mozilla.org/ja/Firefox_3_for_developers  
 https://developer.mozilla.org/ja/Updating_web_applications_for_Firefox_3  
@@ -493,12 +518,16 @@ https://developer.mozilla.org/ja/New_in_JavaScript_1.8
 
 * WebDev: [ICC Color Profile 対応](http://bholley.wordpress.com/2008/09/12/so-many-colors/) (ICCv4 まで、ただし遅いのでデフォルトオフ)
 
+
+
 ## <a name="firefox2"/> Firefox 2 (2006/10/24)
 https://developer.mozilla.org/ja/Firefox_2_for_developers  
 https://developer.mozilla.org/ja/JavaScript/New_in_JavaScript/1.7  
 
 * CodeName: Bon Echo
 * JavaScript 1.7: ジェネレータ、イテレータ、配列内包、let、分割代入  
+
+
 
 ## <a name="firefox1.5"/> Firefox 1.5 (2005/11/29)
 https://developer.mozilla.org/ja/Firefox_1.5_for_developers  
@@ -507,6 +536,8 @@ https://developer.mozilla.org/ja/Firefox_1.5_for_developers
 * SVG+XHTML
 * \<canvas>
 * [CSS3 Columns](https://developer.mozilla.org/ja/CSS3_Columns)
+
+
 
 ## <a name="firefox1"/> Firefox 1.0 (2004/11/09)
 
