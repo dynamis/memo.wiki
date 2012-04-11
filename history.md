@@ -1,10 +1,10 @@
 ## JavaScript History
 ### 参考ドキュメント:
 * Brendan Eich
-  * [JavaScript at Ten Years](http://www-archive.mozilla.org/js/language/ICFP-Keynote.ppt)
-  * [Popularity](http://brendaneich.com/2008/04/popularity/)
-  * [新しい JavaScript エンジンモジュールオーナー](https://dev.mozilla.jp/2011/10/new-javascript-engine-module-owner/)
-  * [Mozilla CTOが語る「Netscape」から「Firefox」への軌跡--Super Techies](http://builder.japan.zdnet.com/html-css/20368825/)  
+	* [JavaScript at Ten Years](http://www-archive.mozilla.org/js/language/ICFP-Keynote.ppt)
+	* [Popularity](http://brendaneich.com/2008/04/popularity/)
+	* [新しい JavaScript エンジンモジュールオーナー](https://dev.mozilla.jp/2011/10/new-javascript-engine-module-owner/)
+	* [Mozilla CTOが語る「Netscape」から「Firefox」への軌跡--Super Techies](http://builder.japan.zdnet.com/html-css/20368825/)  
 
     > AppleII が欲しかったが勉強しなくなると思われ、買ってもらえなかった。大学の3年間も持っていなかったが、コンピュータ室のメンテナンス？を通じて使う機会を得た。数学的・論理的な才能をいかんなく発揮できるのがプログラミングの魅力
     > Pascal を使ってコードを書いていたが、システム全体を見るうちにビット処理やハードに興味が。卒業後は SGI に就職、ミニコンの方に興味があったがジムクラークの講演に惹かれて入社。次にネットスケープへ。Nosaic は安全な通信ができる Netscape に取って代わられるのは当然であった。  
@@ -24,12 +24,12 @@
 
 ### 1995
 * 4月 [Brendan はブラウザで Scheme をというのを餌にして Netscape に雇われた](http://brendaneich.com/2008/04/popularity/)
-  * 最初は Kipp Hickman と Java について学習
+	* 最初は Kipp Hickman と Java について学習
 
     > As I’ve often said, and as others at Netscape can confirm, I was recruited to Netscape with the promise of “doing Scheme” in the browser.
 
 * 5月に10日間でプロトタイプを作成、まずはバイトコードコンパイラとインタープリタを実装
-  * function というキーワードは awk から引き継いだ http://d.hatena.ne.jp/kitokitoki/20120118/p1
+	* function というキーワードは awk から引き継いだ http://d.hatena.ne.jp/kitokitoki/20120118/p1
 
     > もう1つ影響を受けたものとして、これは少し恥ずかしいのですが、awk があります。私は古い
 Unix ハッカーで、Perl が出た後も細々した雑用に awk を使っていました。ファーストクラス
@@ -37,16 +37,16 @@ Unix ハッカーで、Perl が出た後も細々した雑用に awk を使っ�
 字のキーワードというのはちょっと重たいのですが、そういうわけなのです。
 
 * 設計思想は多数の Web デザイナーをターゲットにした、HTML に埋め込むスクリプト言語
-  * コピー & ペーストし易く
-  * セミコロン抜け落ちなど些細なミスに寛大に
-  * onclick など単純なイベントハンドリング (inspired by HyperCard)
-  * primitives は少なく = First class functions for procedural abstraction, Object everywhere prototype-based
+	* コピー & ペーストし易く
+	* セミコロン抜け落ちなど些細なミスに寛大に
+	* onclick など単純なイベントハンドリング (inspired by HyperCard)
+	* primitives は少なく = First class functions for procedural abstraction, Object everywhere prototype-based
 * 5月に Sun が SUN WORLD で HotJava を公開し、NetScape は Sun Microsystems から Java のライセンスを受けることに
 * この年の残りはブラウザとの統合 (DOM レベル 0) の実装に費やされた
 * 9月に Netscape Navigator 2.0b1 に Mocha を LiveScript と改名して搭載
 * 12月4日に [NetScape と Sun が LiveScript を JavaScript と改名して共同発表](http://web.archive.org/web/20070916144913/http://wp.netscape.com/newsref/pr/newsrelease67.html)、NetScape 2.0b3 に搭載される。JavaScript の商標は Sun のものとなる
-  * JavaScript は Java の簡易版であるかのような、ターゲットユーザが違うだけの言語のように紹介
-  * Java のランタイムを NetScape に搭載する代わりに共同マーケティング？
+	* JavaScript は Java の簡易版であるかのような、ターゲットユーザが違うだけの言語のように紹介
+	* Java のランタイムを NetScape に搭載する代わりに共同マーケティング？
 
     > JAVASCRIPT AS A COMPLEMENT TO JAVA FOR EASY ONLINE APPLICATION DEVELOPMENT  
     > today announced JavaScript, an open, cross-platform object scripting language for the creation and customization of applications on enterprise networks and the Internet. The JavaScript language complements Java, Sun's industry-leading object-oriented, cross-platform programming language.  
@@ -59,15 +59,15 @@ Unix ハッカーで、Perl が出た後も細々した雑用に awk を使っ�
 * 8月に JScript 搭載の Internet Explorer 3.0 リリース
 * 夏にインターンの [nix](http://nixweb.com/) が [LiveConnect](http://apps.ycombinator.com/item?id=1894374) を実装
 * 夏から初秋頃には [Carl Cargill](http://www.linkedin.com/pub/carl-cargill/10/495/404) の助けを借りて ECMA での標準化を開始
-  * MS が好き勝手に JavaScript を避難して JScript で非互換実装を作りまくっていたため
+	* MS が好き勝手に JavaScript を避難して JScript で非互換実装を作りまくっていたため
 * 秋に Mocha エンジンは [SpiderMonkey と名付けられる](http://blog.cdleary.com/2011/06/mapping-the-monkeysphere/#comment-222163115)エンジンに書き直される
 
 * 11月に [ECMA international ミーティング開始](http://web.archive.org/web/19981203070212/http://cgi.netscape.com/newsref/pr/newsrelease289.html)、chair は Jan Van Den Beld
 
     > Netscape is posting the JavaScript specification on its Internet site. In addition, the company is providing information about how to license JavaScript at no charge as part of Netscape ONE, the open network environment.  
 
-  * 最初のミーティングに MS は補欠チームを参加。それまで聞いたこともなかった会社 NOMBAS の創始者はが「我々は JavaScript に何年も取り組んできた」とか挨拶。
-  * NOMBAS は Cmm というスクリプト言語を 1992 年頃から実装していて、1995 年 11 月には Espresso Pages というスクリプト言語を使ったデモページを公開していた会社
+	* 最初のミーティングに MS は補欠チームを参加。それまで聞いたこともなかった会社 NOMBAS の創始者はが「我々は JavaScript に何年も取り組んできた」とか挨拶。
+	* NOMBAS は Cmm というスクリプト言語を 1992 年頃から実装していて、1995 年 11 月には Espresso Pages というスクリプト言語を使ったデモページを公開していた会社
 
 
 ### 1997
@@ -76,11 +76,11 @@ Unix ハッカーで、Perl が出た後も細々した雑用に awk を使っ�
 
 ### 1998
 * 6月 ECMAScript 2nd リリース
-  * ISO/IEC 16262 と合わせるための editorial changes
+	* ISO/IEC 16262 と合わせるための editorial changes
 
 ### 1999
 * 12月 ECMAScript 3rd リリース
-  * RegExp, try-catch の導入などの変更が行われた
+	* RegExp, try-catch の導入などの変更が行われた
 
 ### 2000
 
@@ -93,7 +93,7 @@ Unix ハッカーで、Perl が出た後も細々した雑用に awk を使っ�
 * 詳細日時は不明だが Gooogel が V8 プロジェクトを開始
 
 *  11月 Adobe が ECMAScript 4th の実装を進めている ActionScript VM である [Tamarin を公開し](http://web.archive.org/web/20101115154843/http://www.mozilla.org/projects/tamarin/)、[Mozilla と共に開発を進めていくことを発表](http://www.mozilla.org/en-US/press/mozilla-2006-11-07.html)
-  * Adobe の Tamarin を Mozilla の SpiderMonkey を統合するプロジェクトは [ActionMonkey](https://wiki.mozilla.org/JavaScript:ActionMonkey)
+	* Adobe の Tamarin を Mozilla の SpiderMonkey を統合するプロジェクトは [ActionMonkey](https://wiki.mozilla.org/JavaScript:ActionMonkey)
 
 ### 2008
 * ECMAScript 4th はベンダー間の合意が取れず、反対する Yahoo, MS, Google などが ECMA3rd からの変更の小さい ECMAScript 3.1 (仮名)を別途作って並行作業という状況が 1年以上続く。ECMA 3.1 は ECMA 4 のサブセットにすると言う合意もされたものの、それも実現されない。
@@ -107,10 +107,10 @@ Unix ハッカーで、Perl が出た後も細々した雑用に awk を使っ�
 * 8月 [TraceMonkey のアナウンス](http://brendaneich.com/2008/08/tracemonkey-javascript-lightspeed/)
 
 * 9月2日 Google Chrome のベータ版をリリース
-  * JavaScript エンジン V8 のプロジェクトは少なくとも 2 年非公開であったことになる
-  * V8 の JIT エンジンは Java の HotSpot 同様に Anamorphic 社の Smalltalk VM を元にしたエンジン
+	* JavaScript エンジン V8 のプロジェクトは少なくとも 2 年非公開であったことになる
+	* V8 の JIT エンジンは Java の HotSpot 同様に Anamorphic 社の Smalltalk VM を元にしたエンジン
 * 9月 [ActionMonkey プロジェクト終了](https://wiki.mozilla.org/index.php?title=JavaScript:ActionMonkey&oldid=107405)
-  * Tamarin の速度が遅いのが主要因だが、Web との連携する API の違いや、ECMA 4th ではなく Harmoney へと移ったことで ActionScript と JavaScript の互換性がなくなったなどの違いもあるかと
+	* Tamarin の速度が遅いのが主要因だが、Web との連携する API の違いや、ECMA 4th ではなく Harmoney へと移ったことで ActionScript と JavaScript の互換性がなくなったなどの違いもあるかと
 
   > The project was canceled mainly because tamarin-tracing never caught up to SpiderMonkey's speed. Tamarin-tracing also would have needed a lot of other features to be useful on the web
 
@@ -287,6 +287,11 @@ W3C 側が互換性を捨てた再出発は無理だと認める。この頃に�
 * 2011/09/29	jQuery Mobile 1.0 RC1 http://jquerymobile.com/blog/2011/09/29/jquery-mobile-1-0rc1-released/
 * 2011/10/13	jQuery 1.7b2 http://blog.jquery.com/2011/10/13/jquery-1-7-beta-2-released/
 * 2011/10/19	jQuery Mobile 1.0 RC2 http://jquerymobile.com/blog/2011/10/19/jquery-mobile-1-0rc2-released/
+* 2011/11/03	jQuery 1.7 http://blog.jquery.com/2011/11/03/jquery-1-7-released/
+
+### 2012
+* 2012/03/06	jQuery Foundation 設立 http://blog.jquery.com/2012/03/06/announcing-the-jquery-foundation/
+
 
 ## Mozilla History
 ### 1998
@@ -296,7 +301,7 @@ W3C 側が互換性を捨てた再出発は無理だと認める。この頃に�
 ### 2002
 * 2002/06/05 Mozilla 1.0 リリース
 * 2002/09/** Phoenix のバイナリビルドを公開
-  * 初期の開発者は Blake Ross, Dave Hyatt, Pierre Chanial, Joe Hewitt で Asa Dotzler が bug triage, the website などで協力、Brian Ryner がビルドに協力
+	* 初期の開発者は Blake Ross, Dave Hyatt, Pierre Chanial, Joe Hewitt で Asa Dotzler が bug triage, the website などで協力、Brian Ryner がビルドに協力
 * 2002/09/23 Mozilla Phoenix 0.1 リリース
 
 ### 2003

@@ -12,6 +12,8 @@
 
 * Browsers & Flash Adaption Rate http://www.netmagazine.com/node/1465
 
+
+
 ## Mail Share
 * 2008 ITpro「電子メールの受信方法に関する調査」 http://itpro.nikkeibp.co.jp/article/Research/20080910/314471/
  * Outlook Express 22.0, Outlook 21.5, Thunderbird 11.5, Becky 11.3, Web 7.0 ... 1781人
@@ -21,6 +23,8 @@
  * Outlook Express / Windows Mail 40.1, Outlook 20.0, Becky 16.0, Thunderbird 13.9 ... 458人
 
 * 日本は 4 番目に Thunderbird ユーザが多い http://blog.mozilla.com/thunderbird/2011/11/30/thunderbird-survey-results/
+
+
 
 ## Internet & Web Services
 * Internet Trends 2011 http://www.scribd.com/doc/69309864/KPCB-Internet-Trends-2011
@@ -42,20 +46,31 @@
 
 * Flash Mobile Penetration http://www.adobe.com/products/flashplatformruntimes/statistics.displayTab2.html
 
+
+
 ## Library Usage
 * JavaScript ライブラリ使用率 http://w3techs.com/technologies/history_overview/javascript_library/all
 * JavaScript ライブラリのシェア http://w3techs.com/technologies/history_overview/javascript_library
 * jQuery 使用率 http://trends.builtwith.com/javascript/jQuery
 * Web の統計いろいろ。Flash 利用率含む http://httparchive.org/interesting.php
 
+
+## Standards Support
+* ブラウザの WebGL サポート率 http://webglstats.com/
+
+
 ## ユーザインターフェイス
 * Firefox Heatmap https://heatmap.mozillalabs.com/
  * Firefox 3.6 - Main Window http://blog.mozilla.com/metrics/2010/07/01/firefox-main-window-study-a-heatmap-visualization/ https://heatmap.mozillalabs.com/mozmetrics/
 * Firefox for Android Heatmap http://blog.mozilla.com/userresearch/2011/11/mobile-heatmap-results/
 
+
+
 ## Add-ons
 * 統計ダッシュボード https://addons.mozilla.org/ja/statistics/
 * panorama http://panorama.fligtar.khan.mozilla.org/
+
+
 
 ## Network
 * HTTP Archive http://httparchive.org/
@@ -64,8 +79,12 @@
  * Flash 使用率 http://httparchive.org/interesting.php#flash
  * サーバソフトウェア http://httparchive.org/interesting.php#servers
 
+
+
 ## Crash Report
 * Firefox Crash Data https://crash-stats.mozilla.com/products/Firefox
+
+
 
 ## 調査会社のプレスリリース
 * Gartner http://www.gartner.com/it/section.jsp?type=press_releases

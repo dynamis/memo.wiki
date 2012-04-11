@@ -11,15 +11,15 @@
      [Global App Tab](https://wiki.mozilla.org/Global_App_Tabs),
      [Panel Base Download Manager](https://wiki.mozilla.org/User:P.A./Panel-based_Download_Manager),   
 * Mobile https://wiki.mozilla.org/Features/Mobile
-   * [App Tab, App Cache](https://wiki.mozilla.org/Fennec/Features/appcache)
+	* [App Tab, App Cache](https://wiki.mozilla.org/Fennec/Features/appcache)
 * Firefox Widget https://wiki.mozilla.org/Features/Mobile/Android_Firefox_Widget
 * Platform https://wiki.mozilla.org/Features/Platform
-  * [Mac Installer](https://wiki.mozilla.org/Improved_Mac_installer),
+	* [Mac Installer](https://wiki.mozilla.org/Improved_Mac_installer),
      [Show PDF Inline](https://wiki.mozilla.org/Show_PDF_inline)
 * Services https://wiki.mozilla.org/Features/Services
-  * [他のマシンのタブを](https://bugzilla.mozilla.org/show_bug.cgi?id=652040) [Panorama のグループに](https://bugzilla.mozilla.org/show_bug.cgi?id=589336)
-  * [Send Tab to Device](https://addons.mozilla.org/en-US/firefox/addon/send-tab-to-device/) - 他のマシンにタブを開く
-  * [Firefox ボタンに Sync アカウント名を表示](https://bugzilla.mozilla.org/show_bug.cgi?id=592914)
+	* [他のマシンのタブを](https://bugzilla.mozilla.org/show_bug.cgi?id=652040) [Panorama のグループに](https://bugzilla.mozilla.org/show_bug.cgi?id=589336)
+	* [Send Tab to Device](https://addons.mozilla.org/en-US/firefox/addon/send-tab-to-device/) - 他のマシンにタブを開く
+	* [Firefox ボタンに Sync アカウント名を表示](https://bugzilla.mozilla.org/show_bug.cgi?id=592914)
 * Jetpack https://wiki.mozilla.org/Features/Jetpack
 
 * Silent Update: [バックグラウンド更新](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)(起動中にインストール、再起動時に入れ替え)により[**更新の進捗ダイアログ無くす**](http://ehsanakhgari.org/blog/2011-11-11/updating-firefox-background)
@@ -27,9 +27,9 @@
 * Locationbar: [ブックマークもインライン自動補完の対象に含める](https://bugzilla.mozilla.org/show_bug.cgi?id=731560)
 
 * WebDev & Web API:
-  * [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
-  * [PC 版カメラ UI モック](http://people.mozilla.com/~jboriss/specs/first_spec.png)
-  * [ポップアップは一度までに](https://bugzilla.mozilla.org/show_bug.cgi?id=675574)
+	* [Camera support for Desktop](https://bugzilla.mozilla.org/show_bug.cgi?id=692955)
+	* [PC 版カメラ UI モック](http://people.mozilla.com/~jboriss/specs/first_spec.png)
+	* [ポップアップは一度までに](https://bugzilla.mozilla.org/show_bug.cgi?id=675574)
 
 * DevTools: 
  * [HTMLビューの編集機能](https://wiki.mozilla.org/DevTools/Features/HTMLTreeEditor)
@@ -39,13 +39,16 @@
 * [HTML5 Video/Audio のコントロール UI 改善のまとめ](https://wiki.mozilla.org/Firefox/Features/Media_Controls_Refresh)
 
 * Memory (Memshrink Project): 
-  * [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
-  * [32bit で収まる要素だけの配列は 32bit 配列に](https://bugzilla.mozilla.org/show_bug.cgi?id=689745)
+	* [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
+	* [32bit で収まる要素だけの配列は 32bit 配列に](https://bugzilla.mozilla.org/show_bug.cgi?id=689745)
 * Responsiveness ([Snappy Project](https://wiki.mozilla.org/Performance/Snappy)):
 * [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
 
 * JS Engline [IonMonkey](https://bugzilla.mozilla.org/show_bug.cgi?id=650180)
 * Security: [JIT Hardenig](https://bugzilla.mozilla.org/show_bug.cgi?id=677272)
+
+* Android:
+	* [Safe Browsing](http://code.google.com/intl/ja/apis/safebrowsing/) への[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=741808)
 
 ## <a name="firefox17"/> Firefox 17 = ESR 17 (2012/xx/xx)
 ## <a name="firefox16"/> Firefox 16 (2012/xx/xx)
@@ -54,48 +57,70 @@
 https://developer.mozilla.org/en/Firefox_14_for_developers  
 
 * Silent Update: background update?
+* BrowserID: [Firefox へのサインイン (BrowserIDサポートの組み込み)](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)？
 
-* [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
+* ブラウザ組み込みの安全なリーダとして [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
 * Lion (OS X 10.7): [フルスクリーン機能をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=639705)
+
+* Network: [HTTP Status 308 (Permanent Redirect) をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=714302)
+
+* WebDev: [Marionette が B2G からマージ](https://bugzilla.mozilla.org/show_bug.cgi?id=712643)
+* Codec: [Opus Codec](http://opus-codec.org/) を[デフォルトオフでサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674225)？
+
+* Android WebTools: [Remote Debugger サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=739966)
+
+* NativeUI: Maple ブランチで開発されていた [Off-Main-Thread-Compsiting (OMTC, GL-layers) をマージ](https://bugzilla.mozilla.org/show_bug.cgi?id=725095) 
 
 
 ## <a name="firefox13"/> Firefox 13 (2012/06/05)
 https://developer.mozilla.org/en/Firefox_13_for_developers  
+http://hacks.mozilla.org/2012/03/firefox-aurora-13-is-out-spdy-on-by-default-and-a-list-of-other-improvements/  
+http://hacks.mozilla.org/2012/03/firefox-aurora-13-developer-tools-updates/  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0  
 
 * [Mac OS 10.5 サポート終了？](groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a)
-* [VisualC++2010 への移行に伴い Windows 2000, XP SP1 のサポート終了](https://bugzilla.mozilla.org/show_bug.cgi?id=563318)
+* [VisualC++2010 への移行に伴い **Windows 2000, XP SP1 のサポート終了**](https://bugzilla.mozilla.org/show_bug.cgi?id=563318)
 * Lion (OS X 10.7): [新規ウィンドウを開く時にズームインアニメーション](https://bugzilla.mozilla.org/show_bug.cgi?id=674370)
 
-* Home: ホームページ下部にメニューが追加
-* NewTab: [新規タブページ](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page) によく見るサイトのサムネイルリンクを表示
-  * 新規タブに読み込むページは browser.newtab.url 設定で指定する。デフォルトは about:newtab
-  * もっと高機能なものが良ければ [New Tab King アドオン](https://addons.mozilla.org/en-US/firefox/addon/new-tab-king/) とか
-  * [開発中のものからデザインの更新もされている](https://bugzilla.mozilla.org/show_bug.cgi?id=729878)
+* Home: **ホームページ下部にメニューが追加**
+* NewTab: [**新規タブページ**](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page) によく見るサイトのサムネイルリンクを表示
+	* 新規タブに読み込むページは browser.newtab.url 設定で指定する。デフォルトは about:newtab
+	* もっと高機能なものが良ければ [New Tab King アドオン](https://addons.mozilla.org/en-US/firefox/addon/new-tab-king/) とか
+	* [開発中のものからデザインの更新もされている](https://bugzilla.mozilla.org/show_bug.cgi?id=729878)
 * Locationbar: [12 で導入されたインライン自動補完はユーザが入力した URL だけを対象に](https://bugzilla.mozilla.org/show_bug.cgi?id=720258)
-* [ユーザデータを残してプロファイルリセット](https://bugzilla.mozilla.org/show_bug.cgi?id=717070)
+* Locationbar: [keyword.url をカスタマイズしている状態でキーワード検索すると、検索サービスをデフォルトに戻すか確認する Notification を表示](https://bugzilla.mozilla.org/show_bug.cgi?id=718088) - アドオンやマルウェアなどでユーザが意図せず変えられてしまっているケースがあるため
+* [ユーザデータを残して**プロファイルリセット**](https://bugzilla.mozilla.org/show_bug.cgi?id=717070)
 * [起動時の連続クラッシュ(6時間以内)でセーフモード起動](https://bugzilla.mozilla.org/show_bug.cgi?id=294260)
 * [デスクトップの Open Web Apps API サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=697006)
-* BrowserID: [BrowserIDサポートの組み込み](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)？
+* [スムーズスクロールアルゴリズムの改善](https://bugzilla.mozilla.org/show_bug.cgi?id=206438)
 
 * Startup: 最適化や遅延読み込みを積み重ねて [Windows での起動時間を高速化](http://www.brianbondy.com/blog/id/127/)
+* Startup: [復元したタブを選択するまで読み込まない設定がデフォルトに](https://bugzilla.mozilla.org/show_bug.cgi?id=711193)
 * Perf: [セーフブラウジングバックエンド刷新によりディスク使用量は 40-50Mb から 5-6Mb へ、I/O はランダムアクセスから単一シーケンシャルに](http://www.morbo.org/2012/02/new-safebrowsing-backend.html) - Mobile への導入に向けての大事な一歩
-  * [CSS 子孫セレクタについて一部短絡処理](https://bugzilla.mozilla.org/show_bug.cgi?id=705877)
-* Memory: [3分以上使用していないプラグインプロセスを終了](https://bugzilla.mozilla.org/show_bug.cgi?id=501485)
-* [ライブブックマークがオンデマンドな非同期処理に](https://bugzilla.mozilla.org/show_bug.cgi?id=613588)
+	* [CSS 子孫セレクタについて一部短絡処理で高速化](https://bugzilla.mozilla.org/show_bug.cgi?id=705877)
+	* [ライブブックマークをオンデマンドな非同期処理に](https://bugzilla.mozilla.org/show_bug.cgi?id=613588)
 
-* Network: [SPDY デフォルト有効に](https://bugzilla.mozilla.org/show_bug.cgi?id=724563)
+* Memory: [3分以上使用していないプラグインプロセスを終了](https://bugzilla.mozilla.org/show_bug.cgi?id=501485)
+
+* Network: [**SPDY デフォルト有効に**](https://bugzilla.mozilla.org/show_bug.cgi?id=724563)
 
 * DevTools: JavaScript デバッガのベース？？
+	* [インスペクタで要素名の吹き出しの右クリックメニューにクラスロックが追加](https://bugzilla.mozilla.org/show_bug.cgi?id=707740)
  * [ソース表示のリンクコンテキストメニューに「リンクのURLをコピー」が追加](https://bugzilla.mozilla.org/show_bug.cgi?id=469434)
  * [ゾンビコンパートメント](https://developer.mozilla.org/en/Zombie_Compartments)を発見しやすくするため [about:compartments ページ追加](https://bugzilla.mozilla.org/show_bug.cgi?id=702300)
 
-* WebDev: [Unicode 6.1](https://bugzilla.mozilla.org/show_bug.cgi?id=723509),
-  * [CSS で角度の単位に turn をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=716628)
-  * [background-repeat](https://developer.mozilla.org/en/CSS/background-repeat) で [X/Y 方向別の値が可能に](https://developer.mozilla.org/en/CSS/background-repeat)
-* Harmoney: [for-of ループをサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=699565)
+* Apps: [Web Apps JS API](https://developer.mozilla.org/en/Apps/Apps_JavaScript_API) [をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=697006)
 
-* ExtDev: [バイナリコンポーネントで ASLR 必須に](http://blog.kylehuey.com/post/18120485831/address-space-layout-randomization-now-mandatory-for)
+* WebDev: [UserAgent で Mobile/Tablet が分かるよう変更](https://developer.mozilla.org/en/Gecko_user_agent_string_reference#Mobile_and_Tablet_indicators)
+	* HTML5 標準に含まれなかった [globalStorage](https://developer.mozilla.org/en/DOM/Storage#globalStorage) の[サポート廃止](https://bugzilla.mozilla.org/show_bug.cgi?id=687579)。localStorage を使いましょう。
+	* [Unicode 6.1](https://bugzilla.mozilla.org/show_bug.cgi?id=723509)
+	* [CSS で角度の単位に turn をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=716628)
+	* [background-repeat](https://developer.mozilla.org/en/CSS/background-repeat) で [X/Y 方向別の値が可能に](https://developer.mozilla.org/en/CSS/background-repeat)
+	* [border-image を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995)
+	* [border-radius* と box-shadow から接頭辞削除](https://bugzilla.mozilla.org/show_bug.cgi?id=693510)
+* Harmoney: [**for-of ループ**をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=699565)
+
+* ExtDev: [**バイナリコンポーネントで ASLR 必須に**](http://blog.kylehuey.com/post/18120485831/address-space-layout-randomization-now-mandatory-for)
 
 
 
@@ -106,33 +131,32 @@ http://hacks.mozilla.org/2012/02/aurora-12-is-out-improvements-and-updated-devel
 
 * Startup: [アプリタブを再起動時に常に読み込むかどうかの pref 追加](https://bugzilla.mozilla.org/show_bug.cgi?id=708585)
 
-* Silent Update: [Firefox 更新用サービスにより](https://bugzilla.mozilla.org/show_bug.cgi?id=481815) [Windows の UAC ダイアログを無くす](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)
+* Silent Update: [Firefox 更新用サービスにより](https://bugzilla.mozilla.org/show_bug.cgi?id=481815) [Windows の **UAC ダイアログを無くす**](http://www.brianbondy.com/blog/id/125/mozilla-firefox-and-silent-updates)
 * NewTab: 開発中の[新規タブページ](https://bugzilla.mozilla.org/show_bug.cgi?id=455553) がデフォルトオフで搭載
-* Locationbar: [URL のインライン自動補完](https://bugzilla.mozilla.org/show_bug.cgi?id=566489)
+* Locationbar: [**URL のインライン自動補完**](https://bugzilla.mozilla.org/show_bug.cgi?id=566489)
 * UI: [タブ一覧ボタンはタブが増えてオーバーフローした時にだけ表示](https://bugzilla.mozilla.org/show_bug.cgi?id=714281)
-  * [**スムーズスクロール**をデフォルトオンに](https://bugzilla.mozilla.org/show_bug.cgi?id=198964)
-  * [ダウンロードマネージャに URL をドロップしてダウンロード](https://bugzilla.mozilla.org/show_bug.cgi?id=712421),
-  * [about:memory のツリー折り畳み可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=719335)
+	* [**スムーズスクロール**をデフォルトオンに](https://bugzilla.mozilla.org/show_bug.cgi?id=198964)
+	* [ダウンロードマネージャに URL をペーストしてダウンロード](https://bugzilla.mozilla.org/show_bug.cgi?id=712421),
+	* [about:memory のツリー折り畳み可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=719335)
 * Perf: [**CoreGraphics (Quartz) Azure backend (only canvas)**](https://bugzilla.mozilla.org/show_bug.cgi?id=692879),
    [**Linux で Skia バックエンドに対応**](https://bugzilla.mozilla.org/show_bug.cgi?id=702158)
 * Perf: [大きなJSは少しずつコンパイル](https://bugzilla.mozilla.org/show_bug.cgi?id=706914)
 
-* other: [辞書に追加を取り消し](https://bugzilla.mozilla.org/show_bug.cgi?id=352037),
+* other: [**辞書に追加を取り消し**](https://bugzilla.mozilla.org/show_bug.cgi?id=352037),
    [オフラインモードで「再読み込み」したらオンラインモードに](https://bugzilla.mozilla.org/show_bug.cgi?id=435325)
 
 * DevTools: [**ソースコードに行番号表示**](https://bugzilla.mozilla.org/show_bug.cgi?id=246620)
-  * Web Console: [コンソールを開く前の console.log() も記録され開いたときに表示]
-  * Web Soncole で補完対象がない時にタブキー押してもフォーカス移動せず no result メッセージを表示
+	* Web Console: [**コンソールを開く前の console.log() も記録**され開いたときに表示]
+	* Web Soncole で補完対象がない時にタブキー押してもフォーカス移動せず no result メッセージを表示
 
-* WebDev: [border-image を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995),
-   [text-align-last サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=536557)
+* WebDev: [text-align-last サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=536557)
    [データ読み込み済み画像はデコード中にプログレッシブ表示しない]（https://bugzilla.mozilla.org/show_bug.cgi?id=695859）,
    [title属性のツールチップ中で改行可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=358452)
-* Harmony: [ECMA Harmony の simple map/set](https://bugzilla.mozilla.org/show_bug.cgi?id=697479)
+* Harmony: [ECMA Harmony の **simple map/set**](https://bugzilla.mozilla.org/show_bug.cgi?id=697479)
 * MathML: [半年のステータスレポート](http://www.maths-informatique-jeux.com/blog/frederic/?post/2012/01/10/Mozilla-MathML-Project%3A-status-report) - MathML 中でも rtl 対応 とか
 
-* Android: [アドオンデフォルト互換](https://bugzilla.mozilla.org/show_bug.cgi?id=719921)
-* Android WebDev: [WebSMS](https://bugzilla.mozilla.org/show_bug.cgi?id=674725)
+* Android: [**アドオンデフォルト互換**](https://bugzilla.mozilla.org/show_bug.cgi?id=719921)
+* Android WebDev: [**WebSMS**](https://bugzilla.mozilla.org/show_bug.cgi?id=674725)
 
 
 
@@ -141,20 +165,21 @@ https://developer.mozilla.org/en/Firefox_11_for_developers
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/11.0  
 http://hacks.mozilla.org/2011/12/introducing-aurora-11-with-tons-of-new-features-and-improvements/  
 http://hacks.mozilla.org/2011/12/new-developer-tools-in-firefox-11-aurora/  
+http://blog.mozilla.com/blog/2012/03/13/firefox-adds-new-developer-tools-and-add-on-sync/  
 https://dev.mozilla.jp/2012/02/firefox11/
 
 * [**Chrome データインポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=505192)
 * Sync: [**アドオンの同期**](https://bugzilla.mozilla.org/show_bug.cgi?id=534956)
-  * [アドオン設定はアドオン側で指定した場合のみ同期](https://developer.mozilla.org/en/Firefox_Sync/Syncing_custom_preferences)
+	* [アドオン設定はアドオン側で指定した場合のみ同期](https://developer.mozilla.org/en/Firefox_Sync/Syncing_custom_preferences)
 * Video: 右クリックだけでなくビデオコントロールにフルスクリーンボタンを追加、2秒以上操作しないとコントロールをフェードアウト、ビデオ単独再生時にウィンドウサイズより大きいビデオは縮小、muted属性 と [loop 属性サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=449157)
 * Audio: 読み込み中スロバ—非表示
 * Image: [単独読み込み時ウィンドウ中央に表示](http://msujaws.wordpress.com/2012/01/04/blinded-by-the-light-an-improved-image-viewing-experience-in-firefox/)
 
 * Memory: [**ObjShrink**](http://blog.mozilla.com/nnethercote/2011/11/01/spidermonkey-is-on-a-diet/) ([JSObject の使用メモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=687788)),
   [JSFunction のメモリ削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697537)
-  * [JS多いページでは17%, 全体でも 5% 削減](http://blog.mozilla.com/dmandelin/2011/12/06/mozilla-js-development-newsletter-1130-1206/)
-  * [マイナビの比較記事](http://news.mynavi.jp/news/2011/12/09/019/index.html) では 10 に比べてブラウザ全体で 12%, タブ単体で19% 削減 
-  * JS Engine: [TraceMonkey よ永遠に](https://bugzilla.mozilla.org/show_bug.cgi?id=698201) - JS エンジンのバイナリサイズが 0.5MB 小さくなった...
+	* [JS多いページでは17%, 全体でも 5% 削減](http://blog.mozilla.com/dmandelin/2011/12/06/mozilla-js-development-newsletter-1130-1206/)
+	* [マイナビの比較記事](http://news.mynavi.jp/news/2011/12/09/019/index.html) では 10 に比べてブラウザ全体で 12%, タブ単体で19% 削減 
+	* JS Engine: [TraceMonkey よ永遠に](https://bugzilla.mozilla.org/show_bug.cgi?id=698201) - JS エンジンのバイナリサイズが 0.5MB 小さくなった...
 * Perf: [マルチスレッドで SSL の並列接続可能に](http://boomswaggerboom.wordpress.com/2012/01/02/mozillas-networking-team-in-2011/),
    [アニメーション GIF による過剰な描画イベントを防止](https://bugzilla.mozilla.org/show_bug.cgi?id=666446)
 * [**オフライン作業用データだけの消去が可能に**](https://bugzilla.mozilla.org/show_bug.cgi?id=538588)
@@ -167,30 +192,30 @@ https://dev.mozilla.jp/2012/02/firefox11/
    [@media や @document での @規則入れ子を可能に]（https://bugzilla.mozilla.org/show_bug.cgi?id=511909）,
    [引数なしの requestAnimationFrame() を廃止し MozBeforePaint イベントが発生しなくなる](https://bugzilla.mozilla.org/show_bug.cgi?id=704171)
 * IndexedDB: [ファイルの保存をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=661877)
-* WebAPI: [**Vibrator API**](https://bugzilla.mozilla.org/show_bug.cgi?id=679966) - [demo](http://people.mozilla.org/~jhammink/webapi_test_pages/VibratorAPIdemo.html),
+* WebAPI: [**Vibration API**](https://developer.mozilla.org/en/DOM/window.navigator.mozVibrate) [をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=679966) - [demo](http://people.mozilla.org/~jhammink/webapi_test_pages/VibratorAPIdemo.html),
    [Battery API on Windows](https://bugzilla.mozilla.org/show_bug.cgi?id=696049)
 * [Network](http://boomswaggerboom.wordpress.com/2012/01/02/mozillas-networking-team-in-2011/): [**SPDY プロトコル対応**(デフォルトオフ)](https://bugzilla.mozilla.org/show_bug.cgi?id=528288) network.http.spdy.enabled=true で有効化できるがまだ実用じゃない,
    [**WebSocket API update (RFC 6455)**](https://bugzilla.mozilla.org/show_bug.cgi?id=666349),
    [**MozWebSocket が prefix なしの WebSocket に**](https://bugzilla.mozilla.org/show_bug.cgi?id=695635),
    [WebSockets でも HSTS サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=664284)
-  * [XMLHttpRequest で responceType="document" に対応](https://developer.mozilla.org/en/HTML_in_XMLHttpRequest), "moz-json" は "json" に変更](https://bugzilla.mozilla.org/show_bug.cgi?id=707142)
+	* [XMLHttpRequest で responceType="document" に対応](https://developer.mozilla.org/en/HTML_in_XMLHttpRequest), "moz-json" は "json" に変更](https://bugzilla.mozilla.org/show_bug.cgi?id=707142)
 * other: [hang-detector](https://bugzilla.mozilla.org/show_bug.cgi?id=429592)
 
 * [**Native UI**](https://wiki.mozilla.org/Fennec/NativeUI)
-  * [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html), [Nightly 切り替え時の案内](http://starkravingfinkle.org/blog/2011/11/firefox-for-android-nightly-channel-switches-to-native-ui-builds/)
-  * [エラーコンソールはシステムログに](http://starkravingfinkle.org/blog/2011/12/firefox-for-android-wheres-the-error-console/)
+	* [片手で操作しやすい UI に](http://madhava.com/egotism/archive/005058.html), [Nightly 切り替え時の案内](http://starkravingfinkle.org/blog/2011/11/firefox-for-android-nightly-channel-switches-to-native-ui-builds/)
+	* [エラーコンソールはシステムログに](http://starkravingfinkle.org/blog/2011/12/firefox-for-android-wheres-the-error-console/)
 
 * **Flash サポート** (Android 2.2, 2.3 でのみサポート、Flash はメーカー同梱ビルドではなく Adobe がリリースしたものを使うこと)
-  * Android: [Android 4.0 でも Flash サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=687267)
-  * [3.1/3.2 についてはまだ](https://bugzilla.mozilla.org/show_bug.cgi?id=687267)
+	* Android: [Android 4.0 でも Flash サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=687267)
+	* [3.1/3.2 についてはまだ](https://bugzilla.mozilla.org/show_bug.cgi?id=687267)
 
 * Android Perf: [スクロール時にしましま背景になりにくくなった](http://masalalabs.ca/2012/01/measuring-reduced-checkerboarding-in-mobile-fennec/), 
    [DNS パフォーマンス向上](http://boomswaggerboom.wordpress.com/2011/12/18/improving-dns-performance-in-firefox-for-android/)
 
 * Android WebDev:
-  * フルスクリーンモードをサポート
-  * [マルチタッチサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=603008)
-  * [Readability](https://wiki.mozilla.org/Fennec/Features/readability) - [-moz-text-size-adjust でフレームサイズに応じた最小フォントサイズを指定](https://bugzilla.mozilla.org/show_bug.cgi?id=627842)
+	* フルスクリーンモードをサポート
+	* [マルチタッチサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=603008)
+	* [Readability](https://wiki.mozilla.org/Fennec/Features/readability) - [-moz-text-size-adjust でフレームサイズに応じた最小フォントサイズを指定](https://bugzilla.mozilla.org/show_bug.cgi?id=627842)
 
 
 
@@ -201,36 +226,38 @@ http://hacks.mozilla.org/2011/11/announcing-firefox-aurora-10/
 http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/
 
 * [**Extended Support Release**](https://wiki.mozilla.org/Enterprise/Firefox/ExtendedSupport:Proposal)
-  * 初期提案: 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョン = 42 週間サポート
-  * 更新前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 (2+2)*6=24 週間
-  * 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
-  * 検証期間については初期提案と同じく最短で 24 週間
+	* 初期提案: 5 バージョン毎に延長サポートリリースを更新、各バージョンは 7 バージョン = 42 週間サポート
+	* 更新前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 (2+2)*6=24 週間
+	* 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
+	* 検証期間については初期提案と同じく最短で 24 週間
 
 * Addons: [**アドオンがデフォルト互換に**](http://theunfocused.net/2011/11/19/solving-firefoxs-add-on-compatibility-problem/) - 現在設定で無効化されてるが問題なければ有効化される → 有効化された
-  * [プロジェクトページ](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible), [メインバグ](https://bugzilla.mozilla.org/show_bug.cgi?id=692664)
-  * バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
+	* [プロジェクトページ](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible), [メインバグ](https://bugzilla.mozilla.org/show_bug.cgi?id=692664)
+	* バイナリコンポーネントあり、作者が非互換と明示している場合、Compatibility Reporter での非互換報告を例外とする
+
+* [アドオンによる Hotfix 配信を可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=694068)
 
 * UI: **進むボタンが[オフの時は非表示に](http://mozillalinks.org/2011/11/forward-button-to-become-optional-in-firefox/)**,
    [ATOK 確定UNDO対応](https://bugzilla.mozilla.org/show_bug.cgi?id=477291)
 * Sync: [セットアップ UI の改善](https://bugzilla.mozilla.org/show_bug.cgi?id=589980)
 * Video: **スクリーンキャプチャ**と[統計データ](https://bugzilla.mozilla.org/show_bug.cgi?id=669260)の右クリックメニュー追加
 * Memory: 
-  * [jemalloc on Mac 10.6](https://bugzilla.mozilla.org/show_bug.cgi?id=414946)
-  * [正規表現遅延コンパイル](https://bugzilla.mozilla.org/show_bug.cgi?id=673188)
-  * [nsTArray](https://developer.mozilla.org/en/XPCOM_array_guide#nsTArray.3CT.3E) を [nsAutoTArray にして malloc 削減](https://bugzilla.mozilla.org/show_bug.cgi?id=681755)
-  * JS Shape 用メモリを [プロパティの少ないテーブルは作らない](https://bugzilla.mozilla.org/show_bug.cgi?id=697646)、[KidHashの削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697931)などによって 30~50% 削減
-  * 続メモリ確保サイズ修正 - [SQLite も直接 jemalloc 使ってメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=678977)
-  * Tracing を [Chrome でも無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=693815)、[ビルドもしない](https://bugzilla.mozilla.org/show_bug.cgi?id=697666)
+	* [jemalloc on Mac 10.6](https://bugzilla.mozilla.org/show_bug.cgi?id=414946)
+	* [正規表現遅延コンパイル](https://bugzilla.mozilla.org/show_bug.cgi?id=673188)
+	* [nsTArray](https://developer.mozilla.org/en/XPCOM_array_guide#nsTArray.3CT.3E) を [nsAutoTArray にして malloc 削減](https://bugzilla.mozilla.org/show_bug.cgi?id=681755)
+	* JS Shape 用メモリを [プロパティの少ないテーブルは作らない](https://bugzilla.mozilla.org/show_bug.cgi?id=697646)、[KidHashの削減](https://bugzilla.mozilla.org/show_bug.cgi?id=697931)などによって 30~50% 削減
+	* 続メモリ確保サイズ修正 - [SQLite も直接 jemalloc 使ってメモリ確保 2^x+8](https://bugzilla.mozilla.org/show_bug.cgi?id=678977)
+	* Tracing を [Chrome でも無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=693815)、[ビルドもしない](https://bugzilla.mozilla.org/show_bug.cgi?id=697666)
 * Perf: [定期フリーズバグ](http://blog.bonardo.net/2011/09/30/is-your-firefor-freezing-at-regular-intervals)を[解決](https://bugzilla.mozilla.org/show_bug.cgi?id=686025),
    [ダウンロード時の CPU 負荷が大幅低下 (~50%)](http://msujaws.wordpress.com/2011/12/17/nuking-parts-of-firefoxs-main-thead-io/)
 * Startup: [終了時にアップデート](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)
 * Snappy: [応答性プロファイラ導入](https://developer.mozilla.org/en/Performance/Profiling_with_the_Built-in_Profiler)
 
 * DevTools: **インスペクタを搭載**
-  * [Highlighter](https://wiki.mozilla.org/DevTools/Features/Highlighter
-  * [CSS Rules View](https://wiki.mozilla.org/DevTools/Features/RulesView)
-  * [Style Inspector](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596)
-  * [Code Editor](https://wiki.mozilla.org/DevTools/Features/CodeEditor),
+	* [Highlighter](https://wiki.mozilla.org/DevTools/Features/Highlighter
+	* [CSS Rules View](https://wiki.mozilla.org/DevTools/Features/RulesView)
+	* [Style Inspector](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596)
+	* [Code Editor](https://wiki.mozilla.org/DevTools/Features/CodeEditor),
 * DevTools: **Eclipse Orion の統合**,
   [console.time & console.timeEnd](https://bugzilla.mozilla.org/show_bug.cgi?id=658368),
   [GCLI](https://wiki.mozilla.org/DevTools/Features/GCLI) のプロトタイプ（まだ実用じゃない）をデフォルトオフで同梱
@@ -330,7 +357,7 @@ https://developer.mozilla.org/en/Firefox/Updating_add-ons_for_Firefox_8
 * other: [jsdbg2](https://bugzilla.mozilla.org/show_bug.cgi?id=672829), デフォルトオフで [ICCv4 一部対応](http://benoitgirard.wordpress.com/2011/07/29/qcms-color-management-improvements/) (gfx.color_management.enablev4 で設定)
 
 * Android: [**マスターパスワード**](https://bugzilla.mozilla.org/show_bug.cgi?id=592772),
-  **ホーム画面に追加**(ブックマークメニュー、URLへのショートカット),
+	**ホーム画面に追加**(ブックマークメニュー、URLへのショートカット),
   モバイル用のネットワークエラーページ
 
 
