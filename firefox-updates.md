@@ -62,6 +62,8 @@ https://developer.mozilla.org/en/Firefox_14_for_developers
 * ブラウザ組み込みの安全なリーダとして [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
 * Lion (OS X 10.7): [フルスクリーン機能をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=639705)
 
+* Plugins: [Click to Play に対応。有効にするには plugins.click_to_play=true とする](http://msujaws.wordpress.com/2012/04/11/opting-in-to-plugins-in-firefox/)
+
 * Network: [HTTP Status 308 (Permanent Redirect) をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=714302)
 
 * WebDev: [Marionette が B2G からマージ](https://bugzilla.mozilla.org/show_bug.cgi?id=712643)
@@ -106,8 +108,10 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0
 
 * DevTools: JavaScript デバッガのベース？？
 	* [インスペクタで要素名の吹き出しの右クリックメニューにクラスロックが追加](https://bugzilla.mozilla.org/show_bug.cgi?id=707740)
- * [ソース表示のリンクコンテキストメニューに「リンクのURLをコピー」が追加](https://bugzilla.mozilla.org/show_bug.cgi?id=469434)
- * [ゾンビコンパートメント](https://developer.mozilla.org/en/Zombie_Compartments)を発見しやすくするため [about:compartments ページ追加](https://bugzilla.mozilla.org/show_bug.cgi?id=702300)
+	* インスペクタのスタイルペインの強化。スタイルを右クリックしてコピーできるようになったり、不正なルールは警告アイコンが付いたり、ファイル名をクリックするとソースでなくスタイルエディタが開かれるようになったり、メディアクエリーの下で適用されたルールはファイル名部分に表示されるようになったり改良された
+	* Style Editor & Scratchpad で行番号をクリックするとその行のコードを選択
+	* [ソース表示のリンクコンテキストメニューに「リンクのURLをコピー」が追加](https://bugzilla.mozilla.org/show_bug.cgi?id=469434)
+	* [ゾンビコンパートメント](https://developer.mozilla.org/en/Zombie_Compartments)を発見しやすくするため [about:compartments ページ追加](https://bugzilla.mozilla.org/show_bug.cgi?id=702300)
 
 * Apps: [Web Apps JS API](https://developer.mozilla.org/en/Apps/Apps_JavaScript_API) [をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=697006)
 
