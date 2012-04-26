@@ -61,13 +61,16 @@
 	* printf ライクな変数置き換え機能がある http://d.hatena.ne.jp/teramako/20120104/p1
 
 * インスペクタ
+	* スタイルインスペクタで各ルール左のチェックボックスでオンオフ可能
+	* スタイルインスペクタでショートハンドプロパティについては左に個別プロパティに展開する三角ボタンが付いている
 	* HTMLパネルは Firefox 10 時点で属性追加などはできないが、属性の編集のみダブルクリックで可能。
 	* Fx13 からは要素名(とクラスやID) の吹き出しを右クリックすると :hover, :active, :focus 疑似クラスのロックが可能
 
 * スクラッチパッド
 	* 実行、調査、表示の機能は範囲選択して右クリックメニューでも実行可能。その場合選択された部分だけが実行されるのでコードを書き直さずとも特定の変数の調査などができて便利
 	* 名前空間は独立したサンドボックス。Web ページのグローバル変数を定義する時は window.foo=0; などと window 経由でアクセスする
-	* 実行コンテキストを Web ページから Chrome へと切り替えたい場合は devtools.chrome.enabled=true とすると「実行環境」メニューが追加され選択できるようになる
+	* 実行コンテキストを Web ページから Chrome へと切り替えたい場合は `devtools.chrome.enabled=true` とすると「実行環境」メニューが追加され選択できるようになる
+	* [ヘルプメニューを追加](https://bugzilla.mozilla.org/show_bug.cgi?id=650760) - リンク先は [MDN のページ](https://developer.mozilla.org/ja/Tools/Scratchpad)
 
 
 ## Firefox for Android

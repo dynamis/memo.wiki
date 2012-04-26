@@ -70,12 +70,18 @@ http://beta.elchi3.de/doctracker/#list=fx&version=14.0
 
 * WebDev: 
 	* ？？？ [`border-image` を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995) - Fx12 に導入後バックアウトされていた
-* DevTools: [Marionette が B2G からマージ](https://bugzilla.mozilla.org/show_bug.cgi?id=712643)
+
+* DevTools:
+	* [インスペクタツールバーのデザイン改善](https://bugzilla.mozilla.org/show_bug.cgi?id=717922) - HTML ボタンがアイコンに、パンくずリストの表示周りを変更
+	* [Marionette が B2G からマージ](https://bugzilla.mozilla.org/show_bug.cgi?id=712643) - デフォルトのビルドでは無効
 
 * Android WebAPI: [Screen Orientation API のサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=673922) - [縦横方向のロック](https://bugzilla.mozilla.org/show_bug.cgi?id=740188) と [それ以外](https://bugzilla.mozilla.org/show_bug.cgi?id=720794)
 * Android WebTools: [Remote Debugger サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=739966)
 
 * NativeUI: Maple ブランチで開発されていた [Off-Main-Thread-Compsiting (OMTC, GL-layers) をマージ](https://bugzilla.mozilla.org/show_bug.cgi?id=725095) 
+
+* B2G:
+	* [WebContacts (Contacts+, `mozContact`)](https://wiki.mozilla.org/WebAPI/ContactsAPI) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674720)
 
 
 
@@ -116,14 +122,21 @@ http://beta.elchi3.de/doctracker/#list=fx&version=13.0
 
 * Memory: [3分以上使用していないプラグインプロセスを終了](https://bugzilla.mozilla.org/show_bug.cgi?id=501485)
 
-* Network: [**SPDY デフォルト有効に**](https://bugzilla.mozilla.org/show_bug.cgi?id=724563)
+* Network:
+	* [**SPDY デフォルト有効に**](https://bugzilla.mozilla.org/show_bug.cgi?id=724563)
+	* [Workers でも XMLHttpRequest のタイムアウトに対応](https://bugzilla.mozilla.org/show_bug.cgi?id=498998)
+	* [XMLHttpRequest の data URL で `content-type` ヘッダも利用可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=727530)
 
 * DevTools: 
-	* JavaScript デバッガのベースコードが入る ｰ devtools.debugger.enabled=true で有効化されるが、一部機能のみの実装でまだ未完成
 	* [インスペクタで要素名の吹き出しの右クリックメニューにクラスロックが追加](https://bugzilla.mozilla.org/show_bug.cgi?id=707740)
-	* インスペクタのスタイルペインの強化。スタイルを右クリックしてコピーできるようになったり、不正なルールは警告アイコンが付いたり、ファイル名をクリックするとソースでなくスタイルエディタが開かれるようになったり、メディアクエリーの下で適用されたルールはファイル名部分に表示されるようになったり改良された
+	* Style Inspector (インスペクタのスタイルペイン)で[スタイルを右クリックしてコピーできるようになった](https://bugzilla.mozilla.org/show_bug.cgi?id=703643)
+	* Style Inspector で**不正なルールは警告アイコン**が付くようになった
+	* Style Inspector でファイル名をクリックするとソースでなくスタイルエディタが開かれるようになった
+	* Style Inspector でメディアクエリーの下で適用されたルールはファイル名部分に表示されるようになった
 	* Style Editor & Scratchpad で行番号をクリックするとその行のコードを選択
+	* [Scrachpad と StyleEditor のデザインをテーマがカスタマイズ可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=721324)
 	* [ソース表示のリンクコンテキストメニューに「リンクのURLをコピー」が追加](https://bugzilla.mozilla.org/show_bug.cgi?id=469434)
+	* JavaScript デバッガのベースコードが入る ｰ devtools.debugger.enabled=true で有効化されるが、一部機能のみの実装でまだ未完成
 	* [ゾンビコンパートメント](https://developer.mozilla.org/en/Zombie_Compartments)を発見しやすくするため [about:compartments ページ追加](https://bugzilla.mozilla.org/show_bug.cgi?id=702300)
 
 * Apps: [Web Apps JS API](https://developer.mozilla.org/en/Apps/Apps_JavaScript_API) [をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=697006)
@@ -142,6 +155,10 @@ http://beta.elchi3.de/doctracker/#list=fx&version=13.0
 	* [`background-position`](https://developer.mozilla.org/en/CSS/background-position) で [左上以外の角からの位置を指定可能な 4-value syntac をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=522607)
 	* [`border-radius*` と `box-shadow` は接頭辞ありのサポート終了](https://bugzilla.mozilla.org/show_bug.cgi?id=693510)
 	* [Blob.mozSlice() の接頭辞削除して Blob.slice() へ](https://bugzilla.mozilla.org/show_bug.cgi?id=725289)
+	* [Blob](http://dev.w3.org/2006/webapi/FileAPI/#blob) を[コンストラクタとしても利用可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=721569)
+	* [`Node.cloneNode` の引数を省略可能に(デフォルト true なので注意)](https://bugzilla.mozilla.org/show_bug.cgi?id=698381)
+
+* WebGL: [EXT_texture_filter_anisotropic 拡張のサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=728354)
 
 * Harmoney:
 	* [**for-of ループ**をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=699565)
@@ -166,12 +183,14 @@ http://hacks.mozilla.org/2012/02/aurora-12-is-out-improvements-and-updated-devel
 	* [ダウンロードマネージャに URL をペーストしてダウンロード](https://bugzilla.mozilla.org/show_bug.cgi?id=712421),
 	* [about:memory のツリー折り畳み可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=719335)
 * Perf:
-	* [**CoreGraphics (Quartz) Azure backend (only canvas)**](https://bugzilla.mozilla.org/show_bug.cgi?id=692879)
+	* [**CoreGraphics (Quartz) Azure backend (only canvas)**](https://bugzilla.mozilla.org/show_bug.cgi?id=692879) - 処理内容に依るが Mac の Canvas 処理が数倍高速に
 	* [**Linux で Skia バックエンドに対応**](https://bugzilla.mozilla.org/show_bug.cgi?id=702158)
-* Perf: [大きなJSは少しずつコンパイル](https://bugzilla.mozilla.org/show_bug.cgi?id=706914)
+	* [大きなJSは少しずつコンパイル](https://bugzilla.mozilla.org/show_bug.cgi?id=706914)
 
 * other: [**辞書に追加を取り消し**](https://bugzilla.mozilla.org/show_bug.cgi?id=352037),
    [オフラインモードで「再読み込み」したらオンラインモードに](https://bugzilla.mozilla.org/show_bug.cgi?id=435325)
+
+* Network: [XMLHttpRequest でも data URL が利用可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=702820) - Fx10 で Workers の Data URL 許したのでこちらも
 
 * DevTools: [**ソースコードに行番号表示**](https://bugzilla.mozilla.org/show_bug.cgi?id=246620)
 	* Web Console: [**コンソールを開く前の `console.log()` も記録**され開いたときに表示]
@@ -181,10 +200,14 @@ http://hacks.mozilla.org/2012/02/aurora-12-is-out-improvements-and-updated-devel
 	* [`text-align-last` サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=536557)
 	* [データ読み込み済み画像はデコード中にプログレッシブ表示しない]（https://bugzilla.mozilla.org/show_bug.cgi?id=695859)
 	* [title属性のツールチップ中で改行可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=358452)
+* Network: [非同期 XMLHttpRequest でタイムアウトの指定が可能に (Worker 内は除く)](https://bugzilla.mozilla.org/show_bug.cgi?id=525816)
 * MathML: [半年のステータスレポート](http://www.maths-informatique-jeux.com/blog/frederic/?post/2012/01/10/Mozilla-MathML-Project%3A-status-report) - MathML 中でも rtl 対応 とか
 
 * Android: [**アドオンデフォルト互換**](https://bugzilla.mozilla.org/show_bug.cgi?id=719921)
-* Android WebDev: [**WebSMS**](https://bugzilla.mozilla.org/show_bug.cgi?id=674725)
+
+* B2G:
+	* [**WebSMS**](https://bugzilla.mozilla.org/show_bug.cgi?id=674725)
+	* [**WebTelephony**](https://bugzilla.mozilla.org/show_bug.cgi?id=674726)
 
 
 
