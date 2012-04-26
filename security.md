@@ -1,5 +1,6 @@
 [セキュリティやプライバシーについて](http://r.dynamis.jp/security)
 
+
 ## Safe Browsing
 * [A note on malware detection performance](http://www.morbo.org/2011/08/note-on-malware-detection-performance.html)
 	* MS は定期的に NSS の調査によって IE の危険なサイト検出率が高いと宣伝しているが、それは単に IE が擬陽性を多数発生させているから。
@@ -13,6 +14,7 @@
 * csp bookmarklet source https://github.com/bsterne/bsterne-tools/blob/master/csp-bookmarklet/csp-bookmarklet.js
 
 
+
 ## WebGL とセキュリティ
 OpenGL が嫌いな MS による WebGL に対する FUD。
 
@@ -24,6 +26,7 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 * DOS vulnerability in Silverlight 5's 3D (similar to WebGL DOS vulnerability) http://connect.microsoft.com/VisualStudio/feedback/details/676134/dos-vulnerability-in-silverlight-5s-3d-similar-to-webgl-dos-vulnerability
 
 
+
 ## WebSocket とセキュリティ
 当初の WebSocket プロトコル仕様には問題があったため Firefox & Opera は無効化、その後仕様の修正と実装により解決した。  
 セキュリティ問題があれば即時無効化するか、そのまま放置するかはベンダーによる対応が分かれたところ。
@@ -32,6 +35,7 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 * Firefox 4 では Websocket を無効化します https://dev.mozilla.jp/hacksmozillaorg/websockets-disabled-in-firefox-4/
 * WebSockets - upgrade to ietf-07 https://bugzilla.mozilla.org/show_bug.cgi?id=640003
 * WebSocket: Implement new WebSocket protocol http://code.google.com/p/chromium/issues/detail?id=64470
+
 
 
 ## Chrome とセキュリティ
@@ -48,6 +52,7 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
     > 非表示のフィールドやわかりにくいフィールドを使用して情報を取得しようとするウェブサイトもあるため、自動入力機能は信頼できるウェブサイトでのみご利用ください。一部のウェブサイトでは、入力したテキストの保存が禁止されています。こうしたサイトでは Google Chrome による自動入力は利用できません。
 
 
+
 ## BrowserID
 * http://identity.mozilla.com/
 * BrowserIDの紹介：より良いサインインの手段 https://dev.mozilla.jp/2011/07/introducing-browserid-a-better-way-to-sign-in/
@@ -57,6 +62,8 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 	* OpenID との違いまとめ http://news.ycombinator.com/item?id=3360006
 * BrowserID PHP Library https://github.com/Falco20019/php-browseridlib
 * WordPress Plugin http://wordpress.org/extend/plugins/browserid/
+
+
 
 ## Do Not Track
 * [Do Not Track Field Guide](https://developer.mozilla.org/en/The_Do_Not_Track_Field_Guide/Introduction)
@@ -74,11 +81,15 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 
 * 2012/02 ホワイトハウスが「[Consumer Privacy Bill of Rights (消費者プライバシー権利章典)](http://www.whitehouse.gov/the-press-office/2012/02/23/fact-sheet-plan-protect-privacy-internet-age-adopting-consumer-privacy-b)」を含む[白書](http://www.whitehouse.gov/sites/default/files/privacy-final.pdf)を発表、Do Not Track を広告業界が尊重すると合意したことも発表 http://www.whitehouse.gov/the-press-office/2012/02/23/we-can-t-wait-obama-administration-unveils-blueprint-privacy-bill-rights
 
+
+
 ## CSS :visited
 * CSS の :visited に行われるプライバシー対策 https://dev.mozilla.jp/hacksmozillaorg/privacy-related-changes-coming-to-css-vistited/
 * https://bugzilla.mozilla.org/show_bug.cgi?id=147777
 * https://developer.mozilla.org/en/CSS/Privacy_and_the_%3avisited_selector
 * Demo http://www.whattheinternetknowsaboutyou.com/
+
+
 
 ## 広告サービス関連の問題
 * 行動ターゲティング広告はどこまで許されるのか http://takagi-hiromitsu.jp/misc/it.nikkei.co.jp/20081016/
@@ -87,6 +98,8 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 	* Opt Out Cookie も当初は有効期限一ヶ月しかない。修正後も1年だけ。 http://d.hatena.ne.jp/xenoma/20081213/livedoor_ad4U
 * 楽天ぴたっとアド、サービス終了後すぐにドメイン放棄して勝手なスクリプト入れられる http://pitatto.rakuten.co.jp/
 * GoogleがSafariの設定を迂回してトラッキングしていたとされる件について http://d.hatena.ne.jp/mala/20120220/1329751480
+
+
 
 ## WiFi Network
 * Firesheep - 公衆無線 LAN でセッションハイジャックするツールをアドオン形式で配布
@@ -98,6 +111,8 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 ## DNSSEC
 * https://wiki.mozilla.org/Security/DNSSEC-TLS-details
 
+
+
 ## 証明書と認証局
 * DigiNotar 社の認証局が不正侵入・不正利用されたが報告が適切に速やかにされなかったことから認証局証明書を削除 http://blog.mozilla.com/security/2011/08/29/fraudulent-google-com-certificate/ http://mozilla.jp/blog/category/security/
 	* その後 DigiNotar は破産申請 http://www.vasco.com/company/press_room/news_archive/2011/news_vasco_announces_bankruptcy_filing_by_diginotar_bv.aspx
@@ -105,12 +120,18 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 
 * DigiCert Sdn. Bhd. 社の中間認証局の信頼取り消し http://mozilla.jp/blog/entry/7445/
 
+
+
 ## デモ
 * A New Type of Phishing Attack http://www.azarask.in/blog/post/a-new-type-of-phishing-attack/
+
+
 
 ## Firefox のプライバシーポリシー
 * Mozilla Firefox Privacy Policy http://www.mozilla.org/en-US/legal/privacy/firefox.html
 	* 参考日本語訳 http://mozilla.jp/legal/privacy/firefox/
+
+
 
 ## IEのプライバシーポリシー
 * Privacy Policy http://www.microsoft.com/japan/windows/internet-explorer/privacy.aspx
@@ -121,6 +142,8 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 > **SmartScreen フィルターの使用状況** (分析目的でマイクロソフトにアドレスが送信されてから閲覧した Web サイトの訪問時刻、総数など) に関する情報も、マイクロソフトに送信されることがあります。Web から **ダウンロードしたファイルの情報の一部 (ファイル名、パスなど)** もマイクロソフトに送信されます。場合によっては、マイクロソフトに送信される Web サイトのアドレスと共に、 **Web ブラウザーのバージョン、オペレーティング システムのバージョン、SmartScreen フィルターのバージョン、ブラウザーの表示言語、その Web サイトで互換表示が有効になっているかなどの追加情報** が保存されることがあります。 **Internet Explorer によって生成された一意の識別子** も送信されます。この一意の識別子は無作為に生成される数値であり、個人情報は含まれません。この情報がお客様の特定に使用されることはありません。この情報は上記の情報と共に、パフォーマンスの分析およびマイクロソフトの製品やサービスの品質向上のために使用されます。  
 
 ホワイトリストに入っていないものはイントラネットでも何でもユーザのアクセス URL がユーザを一意に判別する情報その他と一緒に収集される。これを許さなければ SmartScreen フィルタが使えない ＝ 最低限のセキュリティが確保できない ＝ セキュリティかプライバシーかの択一を迫るブラウザ。
+
+
 
 ## Google & Chrome のプライバシーポリシー
 * Google の理念 https://www.google.com/intl/ja/about/corporate/company/tenthings.html
@@ -169,6 +192,8 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 
 * 各国政府の要請で開示したプライバシー情報 http://www.google.com/transparencyreport/governmentrequests/map/
 
+
+
 ## Google Wallet
 * Google ウォレット プライバシー ポリシー  http://wallet.google.com/files/privacy.html
 
@@ -188,11 +213,29 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 
 * root とった Android では Wallet の PIN が取得できるなどのセキュリティ問題があり、画面ロックしていない Android 端末は不正利用される恐れがある。[問題が修正されるまでプリペイドカード機能を停止](http://googlecommerce.blogspot.com/2012/02/protecting-your-payments-with-google.html)
 
+
+
+## Google Play
+* Uninstalling Android apps - Permanently removing uninstalled apps http://support.google.com/googleplay/bin/answer.py?hl=en&answer=2521768
+
+* アンインストールしてもアプリの購入履歴からは削除できない
+
+> At this time, there is no way to permanently delete or remove apps from the Google Play website (My Orders/My Android Apps) or from the Google Play Store app (My Apps) that you’ve previously downloaded but have since uninstalled. 
+
+
+
+## Google+ × Gmail
+Google+ でニックネーム禁止だから本名を書けと要求されるがまま、本名で登録すると Gmail の差出人に本名が書かれてしまう
+http://d.hatena.ne.jp/Hamachiya2/20120323/google
+
+
 ## Google Analytics
 * オプトアウトアドオン http://tools.google.com/dlpage/gaoptout?hl=ja
 	* 最新 Firefox でインストールできるし動作するのに対応していないと表示される
 
     > お使いのブラウザでは Google アナリティクス オプトアウト アドオンがサポートされていません。Microsoft Internet Explorer、Google Chrome、Mozilla Firefox、Apple Safari、Opera でご利用いただけます。
+
+
 
 ## Amazon Silk
 * [Help > Amazon Silk](http://www.amazon.com/gp/help/customer/display.html//ref=amb_link_357584342_3?ie=UTF8&nodeId=200775440&pf_rd_m=ATVPDKIKX0DER&pf_rd_s=center-21-0&pf_rd_r=1KFPCER73E2ZEW6GS26V&pf_rd_t=201&pf_rd_p=1321395082&pf_rd_i=B0051VVOB2)
@@ -203,6 +246,8 @@ OpenGL が嫌いな MS による WebGL に対する FUD。
 > Amazon Silk will facilitate a direct connection between your device and that site.  Any security provided by these particular sites to their users would still exist.
 
 End-to-End で暗号化しないということは、あらゆる通信内容を Amazon が見られるということ。Kindle Fire の Split Browser モードにはプライバシーなんて概念はないと思った方が良い。Split Browser モードを無効化することを推奨。
+
+
 
 ## Android 関連
 * 2.3.3 以前の Calendar/Contact アプリが Google に HTTP 接続するため容易にアカウント乗っ取られる
@@ -221,6 +266,7 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
 * Android 2.2 の標準ブラウザでリンクをクリック(ページを読み込む)だけで端末のフルコントロールが可能なデモが公開。ブラウザ自体は Android 2.3 でも同じだから同様に可能と推測される=端末シェア90%が対象。もちろん iOS 端末の WebKit も古いので実証デモが出てないだけで状況は同じ http://www.technologyreview.com/computing/39824/page1/
 
 
+
 ## iOS 関連
 * SIM カード固有の ICC-ID を使っていたため iPad ユーザのメールアドレス流出 http://www.itmedia.co.jp/enterprise/articles/1006/11/news034.html
 * iOS5 からは UDID 利用禁止 http://techcrunch.com/2011/08/19/apple-ios-5-phasing-out-udid/
@@ -233,10 +279,14 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
   > Books created with iBooks Author may not be sold as part of a subscription-based product or service. iBooks Author books must be distributed free of charge or made available for sale via the iBookstore.
 	* v1.0.1 では利用許諾契約のみを改定。iBooks 形式の書籍は iBookstore に限るが、他の形式にしたものは販売経路の制限を廃止
 
+
+
 ## i-mode 関連
 * sp モードでメールアドレスが他人のものに置き換わる大規模障害発生
 	* 原因は IP=メールアドレスという対応付け http://itpro.nikkeibp.co.jp/article/NEWS/20111222/377225/  
 > NTTドコモはこの件について「spモードシステムはIP網の中で動いており、パケットのIPアドレスとユーザーをひも付けるのは自然の発想だった」としている。当然、iモードメールのメールアドレスも、最終的にはIPアドレスとひも付けられている。
+
+
 
 ## プラグイン関連
 * Flash
@@ -244,6 +294,8 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
 * SilverLight
 	* Trusted Applications (フルファイルアクセスなども可) http://msdn.microsoft.com/en-us/library/ee721083%28v=vs.95%29.aspx
  * How to: Enable Trusted Applications to Run Inside the Browser http://msdn.microsoft.com/en-us/library/gg192793%28v=vs.95%29.aspx
+
+
 
 ## SNS 関連
 * mixi 足あと機能でログ
@@ -258,6 +310,7 @@ End-to-End で暗号化しないということは、あらゆる通信内容を
   > はてなブックマークボタンは、2011年9月1日より興味関心に基づく広告の掲載を目的とした行動情報の取得（個人情報以外）をしています。  
   > この行動情報は株式会社マイクロアドのプラットフォームを利用し、Cookie を用いて取得されます。取得される情報は、ユーザーのみなさまが使用しているブラウザにおいて閲覧したページ履歴情報などで、これらはすべて匿名のものとして収集されます。個人が特定されうる情報（生年月日、メールアドレス、はてなIDなど）は一切収集されません。  
   > Cookieと行動情報の取得は、広告配信の目的に限定しています。また、この取り組みは「一般社団法人 インターネット広告推進協議会（JIAA）」が定めるガイドラインに遵守しております。  
+
 
 
 ## プライバシー対策拡張機能

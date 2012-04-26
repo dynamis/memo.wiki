@@ -291,7 +291,7 @@ W3C 側が互換性を捨てた再出発は無理だと認める。この頃に�
 
 ### 2012
 * 2012/03/06	jQuery Foundation 設立 http://blog.jquery.com/2012/03/06/announcing-the-jquery-foundation/
-
+* 2012/04/13  jQuery Mobile 1.1 http://jquerymobile.com/blog/2012/04/13/announcing-jquery-mobile-1-1-0/
 
 ## Mozilla History
 ### 1998

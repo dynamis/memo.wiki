@@ -50,25 +50,42 @@
 * Android:
 	* [Safe Browsing](http://code.google.com/intl/ja/apis/safebrowsing/) への[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=741808)
 
+
+
 ## <a name="firefox17"/> Firefox 17 = ESR 17 (2012/xx/xx)
 ## <a name="firefox16"/> Firefox 16 (2012/xx/xx)
 ## <a name="firefox15"/> Firefox 15 (2012/08/28)
+
+
+* Startup: [セッション復元の高速化](https://bugzilla.mozilla.org/show_bug.cgi?id=744934) ？
+* UI: [設定画面をコンテンツ領域に](https://wiki.mozilla.org/In-content_preferences) - [mockup](http://stephenhorlander.com/pages/incontent-ui-mockups/incontent-ui-mockups.html) ？
+* Android Apps: Native Install ？
+
+
 ## <a name="firefox14"/> Firefox 14 (2012/07/17)
 https://developer.mozilla.org/en/Firefox_14_for_developers  
 
 * Silent Update: background update?
 * BrowserID: [Firefox へのサインイン (BrowserIDサポートの組み込み)](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)？
 
+* Apps: [デスクトップに Web アプリをインストール(chromeless runtime)](https://bugzilla.mozilla.org/show_bug.cgi?id=737571) - [Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=739636), [Windows](https://bugzilla.mozilla.org/show_bug.cgi?id=731541)
+* Apps In The Cloud？
+
 * ブラウザ組み込みの安全なリーダとして [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
 * Lion (OS X 10.7): [フルスクリーン機能をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=639705)
+* [ダウンロードマネージャがパネルに](https://bugzilla.mozilla.org/show_bug.cgi?id=564934)
 
 * Plugins: [Click to Play に対応。有効にするには plugins.click_to_play=true とする](http://msujaws.wordpress.com/2012/04/11/opting-in-to-plugins-in-firefox/)
+	* [Click to Play はサイト毎の設定も可能に](http://msujaws.wordpress.com/2012/04/20/site-specific-permissions-for-firefox-opt-in-plugins/)
+
+* [Linux で環境変数 $LANG に応じてスペルチェック辞書を選択](https://bugzilla.mozilla.org/show_bug.cgi?id=746148) - 現ロケールのが見つからなかった場合、en-US の前に $LANG を探すという挙動
 
 * Network: [HTTP Status 308 (Permanent Redirect) をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=714302)
 
 * WebDev: [Marionette が B2G からマージ](https://bugzilla.mozilla.org/show_bug.cgi?id=712643)
 * Codec: [Opus Codec](http://opus-codec.org/) を[デフォルトオフでサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674225)？
 
+* Android WebAPI: [Screen Orientation API のサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=673922) - [縦横方向のロック](https://bugzilla.mozilla.org/show_bug.cgi?id=740188) と [それ以外](https://bugzilla.mozilla.org/show_bug.cgi?id=720794)
 * Android WebTools: [Remote Debugger サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=739966)
 
 * NativeUI: Maple ブランチで開発されていた [Off-Main-Thread-Compsiting (OMTC, GL-layers) をマージ](https://bugzilla.mozilla.org/show_bug.cgi?id=725095) 
@@ -92,7 +109,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0
 * Locationbar: [12 で導入されたインライン自動補完はユーザが入力した URL だけを対象に](https://bugzilla.mozilla.org/show_bug.cgi?id=720258)
 * Locationbar: [keyword.url をカスタマイズしている状態でキーワード検索すると、検索サービスをデフォルトに戻すか確認する Notification を表示](https://bugzilla.mozilla.org/show_bug.cgi?id=718088) - アドオンやマルウェアなどでユーザが意図せず変えられてしまっているケースがあるため
 * [ユーザデータを残して**プロファイルリセット**](https://bugzilla.mozilla.org/show_bug.cgi?id=717070)
-* [起動時の連続クラッシュ(6時間以内)でセーフモード起動](https://bugzilla.mozilla.org/show_bug.cgi?id=294260)
+* **[起動時の連続クラッシュ(6時間以内)でセーフモード起動](https://bugzilla.mozilla.org/show_bug.cgi?id=294260)**
 * [デスクトップの Open Web Apps API サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=697006)
 * [スムーズスクロールアルゴリズムの改善](https://bugzilla.mozilla.org/show_bug.cgi?id=206438)
 
@@ -106,7 +123,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0
 
 * Network: [**SPDY デフォルト有効に**](https://bugzilla.mozilla.org/show_bug.cgi?id=724563)
 
-* DevTools: JavaScript デバッガのベース？？
+* DevTools: JavaScript デバッガのベースコードが入る ｰ devtools.debugger.enabled=true で有効化されるが、一部機能のみの実装でまだ未完成
 	* [インスペクタで要素名の吹き出しの右クリックメニューにクラスロックが追加](https://bugzilla.mozilla.org/show_bug.cgi?id=707740)
 	* インスペクタのスタイルペインの強化。スタイルを右クリックしてコピーできるようになったり、不正なルールは警告アイコンが付いたり、ファイル名をクリックするとソースでなくスタイルエディタが開かれるようになったり、メディアクエリーの下で適用されたルールはファイル名部分に表示されるようになったり改良された
 	* Style Editor & Scratchpad で行番号をクリックするとその行のコードを選択
@@ -115,10 +132,10 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0
 
 * Apps: [Web Apps JS API](https://developer.mozilla.org/en/Apps/Apps_JavaScript_API) [をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=697006)
 
-* WebDev: [UserAgent で Mobile/Tablet が分かるよう変更](https://developer.mozilla.org/en/Gecko_user_agent_string_reference#Mobile_and_Tablet_indicators)
-	* HTML5 標準に含まれなかった [globalStorage](https://developer.mozilla.org/en/DOM/Storage#globalStorage) の[サポート廃止](https://bugzilla.mozilla.org/show_bug.cgi?id=687579)。localStorage を使いましょう。
+* WebDev: [**UserAgent で Mobile/Tablet が分かるよう変更**](https://developer.mozilla.org/en/Gecko_user_agent_string_reference#Mobile_and_Tablet_indicators)
+	* HTML5 標準に含まれなかった **[globalStorage](https://developer.mozilla.org/en/DOM/Storage#globalStorage) の[サポート廃止](https://bugzilla.mozilla.org/show_bug.cgi?id=687579)**。localStorage を使いましょう。
 	* [Unicode 6.1](https://bugzilla.mozilla.org/show_bug.cgi?id=723509)
-	* [CSS で角度の単位に turn をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=716628)
+	* [CSS で角度の単位に `turn` をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=716628) 
 	* [background-repeat](https://developer.mozilla.org/en/CSS/background-repeat) で [X/Y 方向別の値が可能に](https://developer.mozilla.org/en/CSS/background-repeat)
 	* [border-image を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995)
 	* [border-radius* と box-shadow から接頭辞削除](https://bugzilla.mozilla.org/show_bug.cgi?id=693510)
@@ -380,29 +397,37 @@ https://dev.mozilla.jp/2011/07/firefox-7-compat-looking-to-8/
 * Tab: タブの分離時にドロップ位置に新規ウィンドウを表示
 * Azure: [Azure 導入](http://www.basschouten.com/blog1.php/releasing-azure)
  * **[Azuru for Canvas](http://www.basschouten.com/blog1.php/comparing-performance-azure-vs-cairo)**
-* Perf: GC 時間短縮, [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07/01/faster-javascript-parsing/)
-* Startup: [**起動時間短縮**](http://glandium.org/blog/?p=2105) win/linux は dll preload で20~50%短縮,
- [supercache](http://forums.overclockers.com.au/showthread.php?t=640296) ありの Vista/7 はほぼ変化なし
-* Memory: **[20~30%, max 50% の使用メモリ削減](http://blog.mozilla.com/nnethercote/2011/08/09/firefox-7-is-lean-and-fast-2/)** -
-  [時間ベース GC トリガ](http://blog.mozilla.com/nnethercote/2011/06/22/memshrink-progress-week-1/),
-  [メモリ細分化防止](http://gregor-wagner.com/?p=36), 
-  [Panorama iQ fix](https://bugzilla.mozilla.org/show_bug.cgi?id=664519), TraceMonitor 遅延初期化 etc  
-    http://www.legitreviews.com/news/11038/  
-    http://blog.mozilla.com/nnethercote/2011/07/06/memshrink-progress-week-3/  
-* Memory: [先取りメモリ確保サイズ修正](http://blog.mozilla.com/nnethercote/2011/08/05/clownshoes-available-in-sizes-2101-and-up/) -
-  [NSPRのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=678422) 3MB@Gmail, 700MB@[largediff](https://hg.mozilla.org/tracemonkey/rev/74b2b46fca7d)
+* Perf:
+	* GC 時間短縮
+	* [js perser 2倍速](http://blog.mozilla.com/nnethercote/2011/07/01/faster-javascript-parsing/)
+* Startup: [**起動時間短縮**](http://glandium.org/blog/?p=2105)
+	* win/linux は dll preload で20~50%短縮
+	* [supercache](http://forums.overclockers.com.au/showthread.php?t=640296) ありの Vista/7 はほぼ変化なし
+* Memory: **[20~30%, max 50% の使用メモリ削減](http://blog.mozilla.com/nnethercote/2011/08/09/firefox-7-is-lean-and-fast-2/)**
+	* [時間ベース GC トリガ](http://blog.mozilla.com/nnethercote/2011/06/22/memshrink-progress-week-1/)
+	* [メモリ細分化防止](http://gregor-wagner.com/?p=36) 
+	* [Panorama iQ fix](https://bugzilla.mozilla.org/show_bug.cgi?id=664519)
+	* TraceMonitor 遅延初期化 etc  
+	* http://www.legitreviews.com/news/11038/  
+	* http://blog.mozilla.com/nnethercote/2011/07/06/memshrink-progress-week-3/  
+* Memory:
+	* [先取りメモリ確保サイズ修正](http://blog.mozilla.com/nnethercote/2011/08/05/clownshoes-available-in-sizes-2101-and-up/)
+	* [NSPRのメモリ確保](https://bugzilla.mozilla.org/show_bug.cgi?id=678422) 3MB@Gmail
+	* 700MB@[largediff](https://hg.mozilla.org/tracemonkey/rev/74b2b46fca7d)
 * Sync: ブックマークとパスワードを [Instant](https://bugzilla.mozilla.org/show_bug.cgi?id=600429) [Sync](https://bugzilla.mozilla.org/show_bug.cgi?id=664792)
 * Analysis: **Telemetry** により実環境データを開発に反映
 * DevTools: about:memory で**ページ毎のメモリ**表示
 
-* CSS: **text-overflow: ellipsis**
+* CSS: **`text-overflow: ellipsis`**
 * JS: [Navigation Timing](http://www.w3.org/TR/navigation-timing/) (Web Timing, window.performance.timing) に[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=570341) - IE9/Chrome 実装済み
+* WebAPI: [`FileReader.readAsArrayBuffer()`](https://bugzilla.mozilla.org/show_bug.cgi?id=632255)
 * WebSocket: [ietf-10](https://bugzilla.mozilla.org/show_bug.cgi?id=663871) (MozWebSocket, 08~10 互換)
-* File: [FileReader.readAsArrayBuffer()](https://bugzilla.mozilla.org/show_bug.cgi?id=632255)
 * IPv6: [happy eyeballs](https://bugzilla.mozilla.org/show_bug.cgi?id=621558) (IPv6/IPv4 dual stackでの長時間タイムアウト防止) -> 問題あり[デフォルト無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=679090)
 * other: window.openで開かれた単一タブウィンドウ以外は[サイズ変更禁止](https://bugzilla.mozilla.org/show_bug.cgi?id=565541#c24)
 
-* Android: 終了メニュー追加, テキストコピー
+* Android:
+	* 終了メニュー追加
+	* テキストコピー
 * Android WebDev: [WebSocket (e10s対応)](https://bugzilla.mozilla.org/show_bug.cgi?id=537787)
 
 
@@ -416,26 +441,43 @@ https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/6.0  
 
 * ロケーションバー: ドメイン強調表示, [javascript: data: URL は現ページの権限で動作しなくなる](https://bugzilla.mozilla.org/show_bug.cgi?id=656433)
-* マイクロサマリー廃止, about:permissions 実験導入, **アドオンマネージャ内でプラグインチェック**
-* [Perf: Chrome MethodJIT](https://bugzilla.mozilla.org/show_bug.cgi?id=646312),
-  非アクティブタブで setTimeout() 長く
+* マイクロサマリー廃止
+* about:permissions 実験導入
+* **アドオンマネージャ内でプラグインチェック**
+* Perf:
+	* [Chrome MethodJIT](https://bugzilla.mozilla.org/show_bug.cgi?id=646312)
+	* 非アクティブタブで `setTimeout()` 最小間隔を長く
 * Startup: Panorama グループ遅延初期化
-* Network: [HTTP 再接続の高速化(接続キャッシュ)](https://bugzilla.mozilla.org/show_bug.cgi?id=623948),
-  network.http.max-connections=256 に変更 (以前は30、network.http.max-connections-per-server=15 は変更なし)
-* DevTools: **Scratchpad** 追加,
-  [Web Console 分離可能に](http://blog.mozilla.com/devtools/2011/05/28/web-console-where-you-want-it-to-be-with-nicer-completion-and-more/), [console.trace() サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=585956)
+* Network:
+	* [HTTP 再接続の高速化(接続キャッシュ)](https://bugzilla.mozilla.org/show_bug.cgi?id=623948)
+	* network.http.max-connections=256 に変更 (以前は30、network.http.max-connections-per-server=15 は変更なし)
+* DevTools:
+	* **Scratchpad** 追加
+	* [Web Console 分離可能に](http://blog.mozilla.com/devtools/2011/05/28/web-console-where-you-want-it-to-be-with-nicer-completion-and-more/)
+	* [`console.trace()` サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=585956)
 * about:memory update - GC/CC ボタン付き
 
-* HTML: track dom api
-* Forms: progress
-* CSS: **text-decoration** 波線なども, **hyphen**, @-moz-document(urlregexp)
-* JS API: window.**matchMedia()**
-* **WebSocket** ietf-07 (MozWebSocket), **Server-Sent Event**
-* JavaScript: [WeakMap](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/WeakMap) (Weak Reference) プロトタイプ実装
+* HTML:
+	* \<track> の dom api
+	* \<progress> 要素に対応
+* CSS:
+	* [**`text-decoration`**](https://developer.mozilla.org/en/CSS/text-decoration) で波線などにも対応
+	* [**`-moz-hyphens`**](https://developer.mozilla.org/en/CSS/hyphens)
+	* `@-moz-document(urlregexp)`
+* JS API: **`window.matchMedia()`**
+* **WebSocket** ietf-07 (MozWebSocket)
+* **Server-Sent Event** 対応
+* JS Harmony: [WeakMap](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/WeakMap) (Weak Reference) プロトタイプ実装
 
-* Android: **Android用テーマ(2.3~)**, タブレット対応, 初回起動でスライド, 画像拡大品質向上
-* Android WebDev: MozOrientation -> [**deviceorientation**](https://bugzilla.mozilla.org/show_bug.cgi?id=615597),
-  [single-touch API](http://digdug2k.wordpress.com/2011/05/02/touchevents/), IndexedDB
+* Android:
+	* **Android用テーマ(2.3~)**
+	* タブレット対応
+	* 初回起動でスライド
+	* 画像拡大品質向上
+* Android WebDev:
+	* `MozOrientation` -> [**`deviceorientation`**](https://bugzilla.mozilla.org/show_bug.cgi?id=615597)
+	* [single-touch API](http://digdug2k.wordpress.com/2011/05/02/touchevents/)
+	* IndexedDB
 
 * Addons: [Preferences API](https://developer.mozilla.org/en/Preferences/Using_preferences_from_application_code)
 
@@ -449,9 +491,10 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/5.0
 https://dev.mozilla.jp/2011/06/making-compatible-with-firefox-5-and-6/  
 
 * DoNotTrack 設定を設定画面中での配置移動
-* Perf: **Canvas API**, CSS Selector & querySelector
-
-* **CSS: Animations**
+* Perf:
+	* **Canvas API**
+	* CSS Selector & querySelector
+* CSS: **CSS Animations**
 * HTML: XHR onloadend イベント
 * WebGL: [クロスドメインテクスチャ禁止 (security)](http://hacks.mozilla.org/2011/06/cross-domain-webgl-textures-disabled-in-firefox-5/)
 
@@ -467,8 +510,10 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0
 * Feature: **Sync**
 * Design: **Firefoxボタン**, **Tab on Top**
 * ステータスバー: **ステータスバー廃止**、ステータスパネルとアドオンバーが残る
-* Perf: **JägerMonkey**, [omni.jar](https://developer.mozilla.org/en/About_omni.jar) & [omni.jsr](https://developer.mozilla.org/en/Theme_changes_in_Firefox_4),
-  [TLS false start](https://bugzilla.mozilla.org/show_bug.cgi?id=583908) ただし互換性問題があるので[デフォルトオフ](https://bugzilla.mozilla.org/show_bug.cgi?id=591523)
+* Perf:
+	* **JägerMonkey**
+	* [omni.jar](https://developer.mozilla.org/en/About_omni.jar) & [omni.jsr](https://developer.mozilla.org/en/Theme_changes_in_Firefox_4)
+	*  [TLS false start](https://bugzilla.mozilla.org/show_bug.cgi?id=583908) ただし互換性問題があるので[デフォルトオフ](https://bugzilla.mozilla.org/show_bug.cgi?id=591523)
 * DevTools: Web Console
 
 * HTML: **Parser**, sections, \<video preload>, \<video bufferd>
@@ -490,25 +535,34 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0
 https://developer.mozilla.org/ja/Firefox_3.6_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.6  
 
+* [2012/04/23 にサポート終了](http://mozilla.jp/blog/entry/9135/)
+
 * CodeName: Namoroka (3.6.4~ は Lorentz)
 * Startup: [Cold Startup 10%短縮](https://wiki.mozilla.org/Firefox/Projects/Startup_Time_Improvements), [フォーカスしているタブを先に読み込む](http://itsp.keio.ac.jp/lecture/detail/28)
-* Perf: TraceMonkey on Chrome, Places DB をアイドル時に VACCUM,
-  [ロケーションバーやセッションリストア処理の非同期化](https://wiki.mozilla.org/Firefox/Projects/Asynchronous_Location_Bar)
+* Perf:
+	* TraceMonkey on Chrome
+	* Places DB をアイドル時に VACCUM
+	*[ロケーションバーやセッションリストア処理の非同期化](https://wiki.mozilla.org/Firefox/Projects/Asynchronous_Location_Bar)
 * **軽量テーマ Personas**
-* Video: [フルスクリーン表示](http://design-noir.de/log/2009/10/firefox-3-6-plays-html5-videos-full-screen/),
-  [libtheora 1.1 でシーク速度 2 倍](http://hacks.mozilla.org/2009/09/theora-1-1-released/)
+* Video:
+	* [フルスクリーン表示](http://design-noir.de/log/2009/10/firefox-3-6-plays-html5-videos-full-screen/)
+	* [libtheora 1.1 でシーク処理速度 2 倍](http://hacks.mozilla.org/2009/09/theora-1-1-released/)
 * Security: プラグインアップデートの確認ページ
 * other: about:support 導入, 新規タブの開く位置を「一番右」から「右隣」へと変更, マウスホイールスクロール量増加＠Win/Mac, JS Alert で音が出るように
 
-* HTML: \<video poster>, [初の HTML5 parser (デフォルトオフ)](http://blog.whatwg.org/test-html5-parsing),
-  \<input type=file multiple>, <checkbox checked=indeterminate>, 
+* HTML:
+	* [初の HTML5 parser (デフォルトオフ)](http://blog.whatwg.org/test-html5-parsing)
+	* \<video poster>
+	* \<input type=file multiple>
+	* <checkbox checked=indeterminate>
 * CSS: **WOFF**, 
-  [Linear](https://developer.mozilla.org/ja/CSS/-moz-linear-gradient)/[Radial Gradient](https://developer.mozilla.org/ja/CSS/-moz-radial-gradient),
-  [multiple background](https://developer.mozilla.org/en/CSS/-moz-background-size),
-  [pointer-events](https://developer.mozilla.org/en/CSS/pointer-events),
-  rem, [classList](https://developer.mozilla.org/en/DOM/element.classList)
-* JS API: [File API](http://hacks.mozilla.org/2009/10/font_dragr-a-drag-and-drop-preview-tool-for-fonts/), **加速度センサー (MozOrientation)**
-* JavaScript 1.8.2: Date.parse(YYYY-MM-DD), js-ctypes
+	* [線形グラデーション `-moz-linear-gradient`](https://developer.mozilla.org/ja/CSS/-moz-linear-gradient) & [放射グラデーション `-moz-radial-gradient`](https://developer.mozilla.org/ja/CSS/-moz-radial-gradient)
+	* [multiple background](https://developer.mozilla.org/en/CSS/-moz-background-size)
+	* [`pointer-events`](https://developer.mozilla.org/en/CSS/pointer-events)
+	* `rem` 単位
+	* [`element.classList`](https://developer.mozilla.org/en/DOM/element.classList)
+* WebAPI: [File API](http://hacks.mozilla.org/2009/10/font_dragr-a-drag-and-drop-preview-tool-for-fonts/), **加速度センサー (MozOrientation)**
+* JavaScript 1.8.2: `Date.parse(YYYY-MM-DD)`, js-ctypes
 * Platform: Maemo, WinCE サポート
 
 * Firefox 3.6.4 (Lorentz) で[プロセス分離を導入](http://mozlinks-jp.blogspot.com/2010/04/firefox-364-lorentz-beta.html)
@@ -527,9 +581,9 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.5
 * Perf: **TraceMonkey**, **DNS prefetch**, **Speculative parsing**
 
 * HTML: \<audio>, \<video>, SVG Filter for HTML
-* CSS: WebFont (@font-face), Media Queries, CSS Transforms, text-shadow, -moz-box-shadow, -moz-border-image,
+* CSS: WebFont (@font-face), Media Queries, CSS Transforms, `text-shadow`, `-moz-box-shadow`, `-moz-border-image`
 * JS API: localStorage, Web Workers, Geolocation
-* JavaScript 1.8.1: Object.getPrototypeOf(), JSON, String.trim()
+* JavaScript 1.8.1: `Object.getPrototypeOf()`, `JSON`, `String.trim()`
 * WebDev: ICC Color Profile デフォルトオン ([qcms 導入](http://muizelaar.blogspot.com/2009/10/qcms-now-faster.html)、ICCv2まで)
 
 
@@ -545,7 +599,7 @@ https://developer.mozilla.org/ja/New_in_JavaScript_1.8
 * ロケーションバー: 大きい戻るボタン, EVSSLで運営者表示
 
 * \<script> タグはHTML仕様に従って閉じタグ必須となる
-* JavaScript 1.8: 式クロージャ、ジェネレータ式、Array.reduce(), Array.reduceRight()
+* JavaScript 1.8: 式クロージャ、ジェネレータ式、`Array.reduce()`, `Array.reduceRight()`
 
 * WebDev: [ICC Color Profile 対応](http://bholley.wordpress.com/2008/09/12/so-many-colors/) (ICCv4 まで、ただし遅いのでデフォルトオフ)
 
