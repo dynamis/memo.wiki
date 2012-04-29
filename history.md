@@ -1,3 +1,79 @@
+## World Wide Web History
+
+### 1989
+* World Wide Web
+	* by Thimothy John Berners-Lee
+	* HTTP+URL+HTML
+
+* 世界初のブラウザも World Wide Web
+	* 後に Nexus と改名
+	* 表示だけでなくエディタ機能も備えていた
+
+### 1993
+* NCSA Mosaic
+	* by Marc Andreessen
+	* 画像のインライン表示
+	* クロスプラットフォーム
+	* 標準化よりも機能向上競争に
+
+### 1994
+* Netscape Navigator 1.0
+	* by Netscape Communications
+	* Mosaic のコードを書き直した
+	* 高速描画
+	* FTP/News/Gopher プロトコル対応
+	* 初の商業ベースブラウザ
+	* コードネームは Mozilla
+
+### 1995
+* Netscape Navigator 2.0
+	* JavaScript をサポート (Web にスクリプティングを)
+	* Java, フレーム, フォント色などもサポート
+	* 当時の Netscape シェアは 80〜85%
+	* Netscape バブル時代
+
+### 1997
+* Netscape Navigator 4.0
+	* Dynamic HTML をサポート (動的なページを作成可能に)
+	* Web アプリケーションプラットフォームの起源
+	* CSS サポート
+
+* Internet Explorer 4.0 を Windows 98 に統合
+	* これ以降急速に IE のシェアが拡大する
+
+* HTML 4.0 勧告
+
+### 1998
+* mozilla.org
+	* Netscape のコードをオープンソースとして公開
+	* Gecko ベースでリデザイン
+	* XML ベース UI 言語 XUL の導入
+
+* IE 5.0 with Windows 2000
+
+* XML 1.0 勧告
+* DOM 1 勧告
+	* W3C を中心に相互運用性のあるデータ形式への動きが高まる
+
+### 1999
+* Netscape が RSS 0.9 を開発
+	* 現在のテクノロジーの多くはこの時期に生まれた
+
+### 2000
+* XHTML 2.0 勧告
+
+* IE 5.5
+	* この時期ブラウザ戦争は事実上の終焉を迎えた
+
+### 2005
+* Web 2.0 と Ajax の用語が定義される
+	* Google Maps, Google Suggest が注目される
+	* 実用的な Web Application の始まり
+	* 1997〜2000 あたりから存在する技術に基づく
+
+
+
+
 ## JavaScript History
 ### 参考ドキュメント:
 * Brendan Eich
@@ -128,10 +204,12 @@ Unix ハッカーで、Perl が出た後も細々した雑用に awk を使っ�
 * 6月 ECMAScript 5.1 リリース。ISO/IEC 16262:2011 に合わせた更新
 
 ### 2012
+* 
 
 
 
-## HTML5 History
+
+## HTML History
 ### 参考ドキュメント:
 * [Dive Into HTML5](http://diveintohtml5.info/past.html)
 * [Interview with Ian Hickson](http://www.webstandards.org/2009/05/13/interview-with-ian-hickson-editor-of-the-html-5-specification/)
@@ -168,43 +246,43 @@ W3C は HTML の成長、拡張はここで終わりとすることに決定 (ht
 
 ### 1999
 * HTML 4.01 勧告 http://www.w3.org/TR/1999/PR-html40-19990824/
- * 修正を加えられたのみで発展はない
+	* 修正を加えられたのみで発展はない
 
 ### 2000
 * XHTML 1.0 勧告 http://www.w3.org/TR/2000/REC-xhtml1-20000126/
- * http://www.w3.org/TR/xhtml1/#guidelines
- * HTML4 を XML にしただけ。
- * 互換性のため text/html MIME type での送信を許可。
+	* http://www.w3.org/TR/xhtml1/#guidelines
+	* HTML4 を XML にしただけ。
+	* 互換性のため text/html MIME type での送信を許可。
 
 ### 2001
 * XHTML 1.1 勧告 http://www.w3.org/TR/2001/REC-xhtml11-20010531/
- * http://www.w3.org/TR/2001/REC-xhtml11-20010531/changes.html#a_changes
- * 修正は僅かだが、MIME type は application/xhtml+xml を要求
+	* http://www.w3.org/TR/2001/REC-xhtml11-20010531/changes.html#a_changes
+	* 修正は僅かだが、MIME type は application/xhtml+xml を要求
 * Internet Explorer 6
- * CSS, W3C DOM をサポート、XHTML はサポートせず。
+	* CSS, W3C DOM をサポート、XHTML はサポートせず。
 
 ### 2002
 
 ### 2003
 * XForms 1.0 勧告 (旧 XHTML Extended Forms) http://www.w3.org/TR/2003/REC-xforms-20031014/
 * XForms Basic草案 http://www.hixie.ch/specs/html/forms/xforms-basic-1
- * Web以外も含めた汎用のXFormsに対してWebブラウザ用にしたもの
+	* Web以外も含めた汎用のXFormsに対してWebブラウザ用にしたもの
 
 ### 2004
 * W3C Workshop で Mozilla & Opera が後方互換の提案をするが否決される
- * http://www.w3.org/2004/04/webapps-cdf-ws/
- * http://www.w3.org/2004/04/webapps-cdf-ws/papers/opera.html
- * http://www.w3.org/2004/04/webapps-cdf-ws/summary
- * Results: 8 voted Yes. 11 voted No.
- * Results: 8 voted Yes. 14 voted No.
+	* http://www.w3.org/2004/04/webapps-cdf-ws/
+	* http://www.w3.org/2004/04/webapps-cdf-ws/papers/opera.html
+	* http://www.w3.org/2004/04/webapps-cdf-ws/summary
+	* Results: 8 voted Yes. 11 voted No.
+	* Results: 8 voted Yes. 14 voted No.
 
 Brendan Eich 曰く:
 
 > The dream of a new web, based on XHTML+SVG+SMIL+XForms, is just that -- a dream. It won't come true no matter how many toy implementations there are... The best way to help the Web is to incrementally improve the existing web standards, with compatibility shims provided for IE, so that web content authors can actually deploy new formats interoperably... Mozilla is joining with Opera and others to explore the sort of incremental improvements to HTML proposed by us at the workshop.
 
 * WHATWG 設立 http://www.whatwg.org/news/start
- * Mozilla & Opera によって設立、Apple は直接参加せずというより応援的立場？
- * Google Suggest beta @ 2004-10
+	* Mozilla & Opera によって設立、Apple は直接参加せずというより応援的立場？
+	* Google Suggest beta @ 2004-10
 
 ### 2005
 * Google Maps beta
@@ -253,7 +331,7 @@ W3C 側が互換性を捨てた再出発は無理だと認める。この頃に�
 
 ### 2008
 * 2008/09/28	MS が Visual Studio に IntelliSense サポートを表明 http://weblogs.asp.net/scottgu/archive/2008/09/28/jquery-and-microsoft.aspx
- * MS & NokiaのjQueryサポート http://blog.jquery.com/2008/09/28/jquery-microsoft-nokia/
+	* MS & NokiaのjQueryサポート http://blog.jquery.com/2008/09/28/jquery-microsoft-nokia/
 
 ### 2009
 * 2009/01/14	jQuery 1.3 http://docs.jquery.com/Release:jQuery_1.3
@@ -263,7 +341,7 @@ W3C 側が互換性を捨てた再出発は無理だと認める。この頃に�
 ### 2010
 * 2010/03	MS が jQuery を primary technology にすると MIX にて表明 http://stephenwalther.com/blog/archive/2010/03/16/microsoft-jquery-and-templating.aspx
 * 2010/01/14	jQuery 1.4 http://jquery14.com/day-01/jquery-14
- * faster .css() .attr()
+	* faster .css() .attr()
 * 2010/05/19	AdobeがGoogle I/0にてHTML5サポートを表明
 * 2010/08/11	jQuery Mobile Project Announce http://jquerymobile.com/blog/2010/08/11/announcing-the-jquery-mobile-project/
 * 2010/10/16	jQuery Mobile Alpha 1 http://jquerymobile.com/blog/2010/10/16/jquery-mobile-alpha-1-released/
@@ -271,11 +349,11 @@ W3C 側が互換性を捨てた再出発は無理だと認める。この頃に�
 
 ### 2011
 * 2011/01/31	jQuery 1.5 http://blog.jquery.com/2011/01/31/jquery-15-released/
- * .ajax rewrite, Deferred, .sub(), faster traversal .children() .prev() .next(), UglifyJS 採用
+	* .ajax rewrite, Deferred, .sub(), faster traversal .children() .prev() .next(), UglifyJS 採用
 * 2011/04	Dreamweaver CS 5.5 で jQuery Mobile に対応 (PhoneGapも)
 * 2011/05/03	jQuery 1.6 http://blog.jquery.com/2011/05/03/jquery-16-released/
 * 2011/05/13	jQuery 1.6.1 http://blog.jquery.com/2011/05/12/jquery-1-6-1-released/
- * .prop(), .attr() 挙動変更
+	* .prop(), .attr() 挙動変更
 * 2011/06/20	jQuery Mobile Beta 1 http://jquerymobile.com/blog/2011/06/20/jquery-mobile-beta-1-released/
 * 2011/06/30	jQuery 1.6.2 http://blog.jquery.com/2011/06/30/jquery-162-released/
 * 2011/08/03	jQuery Mobile Beta 2 http://jquerymobile.com/blog/2011/08/03/jquery-mobile-beta-2-released/
@@ -283,7 +361,7 @@ W3C 側が互換性を捨てた再出発は無理だと認める。この頃に�
 * 2011/09/08	jQuery Mobile Beta 3 http://jquerymobile.com/blog/2011/09/08/jquery-mobile-beta-3-released/
 * 2011/09/12	jQuery 1.6.4 http://blog.jquery.com/2011/09/12/jquery-1-6-4-released/
 * 2011/09/28	jQuery 1.7b1 http://blog.jquery.com/2011/09/28/jquery-1-7-beta-1-released/
- * .on(), .off() 追加 - bind(), live(), delegate() などに別れていたのを統一APIで扱えるようになって楽。Nodeとも類似API
+	* .on(), .off() 追加 - bind(), live(), delegate() などに別れていたのを統一APIで扱えるようになって楽。Nodeとも類似API
 * 2011/09/29	jQuery Mobile 1.0 RC1 http://jquerymobile.com/blog/2011/09/29/jquery-mobile-1-0rc1-released/
 * 2011/10/13	jQuery 1.7b2 http://blog.jquery.com/2011/10/13/jquery-1-7-beta-2-released/
 * 2011/10/19	jQuery Mobile 1.0 RC2 http://jquerymobile.com/blog/2011/10/19/jquery-mobile-1-0rc2-released/

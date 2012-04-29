@@ -1,6 +1,21 @@
 ## 関連リンク
 * [リリース予定日カレンダー](https://wiki.mozilla.org/RapidRelease/Calendar)
 
+## Firefox の果たしてきた役割
+* Netscape - 将来のビジョンを打ち出した
+	* JavaScript, Dynamic HTML, RSS etc...
+* Firefox 1 - ブラウザに選択肢を提供
+	* IE による独占市場に変化を
+* Firefox 2 - ブラウザの革新をリード
+	* IE 独占による技術革新の停滞を打破
+* Firefox 3 - Web をプラットフォームに
+	* JavaScript 高速化など基盤技術の革新
+* Firefox 3.5 - Open Web を支えるプラットフォーム
+* Firefox 3.6 - 
+* Firefox 4 - 連続的に進化を続ける Web へ
+	* Rapid Release
+
+
 ## <a name="notyet"/>Firefox not yet
 Features https://wiki.mozilla.org/Features  
 Release Tracking https://wiki.mozilla.org/Features/Release_Tracking  
@@ -29,8 +44,10 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 * Android:
 	* [Safe Browsing](http://code.google.com/intl/ja/apis/safebrowsing/) への[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=741808)
 
+* [Mac OS 10.5 Leopard サポート終了](http://groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a) - 13 に向けて議論されたが延期中
 
-## <a name="firefox18"/> Firefox 18 (2013/01/01？)
+
+## <a name="firefox18"/> Firefox 18 (2013/01/01??)
 ## <a name="firefox17"/> Firefox 17 = ESR 17 (2012/11/20)
 ## <a name="firefox16"/> Firefox 16 (2012/10/09)
 ## <a name="firefox15"/> Firefox 15 (2012/08/28)
@@ -41,6 +58,7 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 * UI: [設定画面をコンテンツ領域に](https://wiki.mozilla.org/In-content_preferences) - [mockup](http://stephenhorlander.com/pages/incontent-ui-mockups/incontent-ui-mockups.html) ？
 
 * ？？？ Locationbar: [ブックマークもインライン自動補完の対象に含める](https://bugzilla.mozilla.org/show_bug.cgi?id=731560)
+* ？？？ [`keyword.url` をカスタマイズしている状態でキーワード検索すると、検索サービスをデフォルトに戻すか確認する通知バーを表示](https://bugzilla.mozilla.org/show_bug.cgi?id=718088) - アドオンやマルウェアなどでユーザが意図せず変えられてしまっているケースがあるため -> Fx13 に入ったがバックアウトされた
 
 * ？？？ Codec: [Opus Codec](http://opus-codec.org/) を[デフォルトオフでサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674225)
 
@@ -91,9 +109,9 @@ http://hacks.mozilla.org/2012/03/firefox-aurora-13-is-out-spdy-on-by-default-and
 http://hacks.mozilla.org/2012/03/firefox-aurora-13-developer-tools-updates/  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0  
 http://beta.elchi3.de/doctracker/#list=fx&version=13.0  
+http://blog.mozilla.org/futurereleases/2012/04/26/ready-for-download-and-testing-new-firefox-beta-makes-navigating-the-web-faster-and-easier/  
 
 * [VisualC++2010 への移行に伴い **Windows 2000, XP SP1 のサポート終了**](https://bugzilla.mozilla.org/show_bug.cgi?id=563318) XP SP2 以降のサポートへ - [NewsGroup での告知](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/ab0164a039e425e4)
-* ？ [Mac OS 10.5 Leopard サポート終了](http://groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a)
 
 * Lion (OS X 10.7): [新規ウィンドウを開く時にズームインアニメーション](https://bugzilla.mozilla.org/show_bug.cgi?id=674370)
 
@@ -105,14 +123,13 @@ http://beta.elchi3.de/doctracker/#list=fx&version=13.0
 	* [開発中のものからデザインの更新もされている](https://bugzilla.mozilla.org/show_bug.cgi?id=729878)
 * Locationbar:
 	* [**URL のインライン自動補完**](https://bugzilla.mozilla.org/show_bug.cgi?id=566489) - [ユーザが入力した URL だけが補完対象](https://bugzilla.mozilla.org/show_bug.cgi?id=720258)
-	* [`keyword.url` をカスタマイズしている状態でキーワード検索すると、検索サービスをデフォルトに戻すか確認する通知バーを表示](https://bugzilla.mozilla.org/show_bug.cgi?id=718088) - アドオンやマルウェアなどでユーザが意図せず変えられてしまっているケースがあるため
 * [ユーザデータを残して**プロファイルリセット**](https://bugzilla.mozilla.org/show_bug.cgi?id=717070)
 * **[起動時の連続クラッシュ(6時間以内)でセーフモード起動](https://bugzilla.mozilla.org/show_bug.cgi?id=294260)**
 * [デスクトップの Open Web Apps API サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=697006)
 * [スムーズスクロールアルゴリズムの改善](https://bugzilla.mozilla.org/show_bug.cgi?id=206438)
 
 * Startup:
-	* [**復元したタブを選択するまで読み込まない設定がデフォルトに**](https://bugzilla.mozilla.org/show_bug.cgi?id=711193)
+	* [**復元したタブを選択するまで読み込まない設定がデフォルトに**](https://bugzilla.mozilla.org/show_bug.cgi?id=711193) - 設定自体は Fx8 で導入されたもの
 	* 最適化や遅延読み込みを積み重ねて [Windows での起動時間を高速化](http://www.brianbondy.com/blog/id/127/)
 
 * Perf:
@@ -120,10 +137,10 @@ http://beta.elchi3.de/doctracker/#list=fx&version=13.0
 	* [CSS 子孫セレクタについて一部短絡処理で高速化](https://bugzilla.mozilla.org/show_bug.cgi?id=705877)
 	* [ライブブックマークをオンデマンドな非同期処理に](https://bugzilla.mozilla.org/show_bug.cgi?id=613588)
 
-* Memory: [3分以上使用していないプラグインプロセスを終了](https://bugzilla.mozilla.org/show_bug.cgi?id=501485)
+* Memory: [3分以上使用していないプラグインをアンロード](https://bugzilla.mozilla.org/show_bug.cgi?id=501485)
 
 * Network:
-	* [**SPDY デフォルト有効に**](https://bugzilla.mozilla.org/show_bug.cgi?id=724563)
+	* [**SPDY デフォルト有効に**](https://bugzilla.mozilla.org/show_bug.cgi?id=724563) - Fx11 からデフォルトオフで導入
 	* [Workers でも XMLHttpRequest のタイムアウトに対応](https://bugzilla.mozilla.org/show_bug.cgi?id=498998)
 	* [XMLHttpRequest の data URL で `content-type` ヘッダも利用可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=727530)
 
@@ -150,6 +167,7 @@ http://beta.elchi3.de/doctracker/#list=fx&version=13.0
 * WebDev:
 	* HTML5 標準に含まれなかった **[`globalStorage`](https://developer.mozilla.org/en/DOM/Storage#globalStorage) の[サポート廃止](https://bugzilla.mozilla.org/show_bug.cgi?id=687579)**。`localStorage` を使いましょう。
 	* [Unicode 6.1](https://bugzilla.mozilla.org/show_bug.cgi?id=723509)
+	* [CSS Multi Column レイアウト](http://www.w3.org/TR/css3-multicol/#cf) の [`column-fill: balance`](https://developer.mozilla.org/en/CSS/column-fill) で**多段レイアウトの均等流し込みをサポート**
 	* [CSS で角度の単位に `turn` をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=716628) 
 	* [`background-repeat`](https://developer.mozilla.org/en/CSS/background-repeat) で [X/Y 方向別の値を指定する 2-value syntax をサポート](https://developer.mozilla.org/en/CSS/background-repeat)
 	* [`background-position`](https://developer.mozilla.org/en/CSS/background-position) で [左上以外の角からの位置を指定可能な 4-value syntac をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=522607)
@@ -162,7 +180,7 @@ http://beta.elchi3.de/doctracker/#list=fx&version=13.0
 
 * Harmoney:
 	* [**for-of ループ**をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=699565)
-	* [ECMA Harmony の **simple map/set**](https://bugzilla.mozilla.org/show_bug.cgi?id=697479) - 12 の Nightly で実装されたが[12ベータで無効化された](https://bugzilla.mozilla.org/show_bug.cgi?id=723219)
+	* [ECMA Harmony の **simple map/set**](https://bugzilla.mozilla.org/show_bug.cgi?id=697479) - 12 の Nightly で実装されたが[12 Beta で無効化された](https://bugzilla.mozilla.org/show_bug.cgi?id=723219)。13 Beta でも無効化されそう。
 
 * ExtDev: [**バイナリコンポーネントで ASLR 必須に**](http://blog.kylehuey.com/post/18120485831/address-space-layout-randomization-now-mandatory-for)
 
