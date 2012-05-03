@@ -5,6 +5,7 @@
 
 * [jQuery](http://jquery.com/) - 何はともあれ互換対応の業界標準
 	* [Extending Your jQuery App with AmplifyJS](http://elijahmanor.github.com/talks/amplifyjs/#title-slide)
+* [zepto.js](http://zeptojs.com/) - jQuery とほぼ互換の軽量版ライブラリ
 * [Modernizr](http://modernizr.com/) - ブラウザのサポートする機能を CSS/JS から検出しやすく。たまに正しくないのは要注意。
 * [html5shim](http://code.google.com/p/html5shim/) - IE6~8 で HTML5 要素を認識させる
 * [IE7.js, IE8.js, IE9.js](http://code.google.com/p/ie7-js/) - IE の各種バグをある程度修正
@@ -106,6 +107,8 @@ Web フォント周りのサービスやツール
 
 * [allow any origin](http://allow-any-origin.appspot.com/) - XHRv2 Public Proxy. 任意コンテンツに Access-Control-Allow-Origin: * 付与
 
+
+
 ## Multimedia
 画像、音声、動画などのツールやライブラリ
 
@@ -151,9 +154,6 @@ Canvas を使っていろいろ描く
 * [EaselJS](http://easeljs.com/) - Canvas ライブラリ。アニメーションその他
 * [Algorithm Ink](http://azarask.in/projects/algorithm-ink/)
 	* [ContextFree.js](http://code.google.com/p/contextfree/source/browse/trunk/contextfree.js)
-* [graph.tk](http://graph.tk/) - 数式を Canvas に描画する
-* [JavaScript InfoVis Toolkit](http://thejit.org/) - データの可視化
-
 
 
 ## SVG
@@ -163,7 +163,20 @@ SVG を使っていろいろ描く
 	* [gRaphaël](http://g.raphaeljs.com/) - グラフ描画機能を追加
 	* ex: [Nissan Leaf](http://www.nissanusa.com/leaf-electric-car/)
 * [d3.js](http://mbostock.github.com/d3/) - SVG でデータ可視化に
+
+
+
+## Graph
+グラフ描画系ライブラリ
+
 * [Highcharts.js](www.highcharts.com) - インタラクティブグラフを生成
+	* 非営利組織、学生、大学、非商用個人サイトでなければ[ライセンスの購入](http://shop.highsoft.com/highcharts.html)が必要
+* [jqPlot](http://www.jqplot.com/) - jQuery プラグイン形式のグラフライブラリ
+* [graph.tk](http://graph.tk/) - 数式を Canvas に描画する
+* [JavaScript InfoVis Toolkit](http://thejit.org/) - データの可視化
+* [canvasChart](http://socketapi.com/jsbu/fileapi/chart/c-x.htm
+)
+* [ライブラリリスト by Daniel](http://my.opera.com/tagawa/blog/list-of-javascript-charting-libraries)
 
 
 
@@ -190,6 +203,11 @@ WebGL を使っていろいろ描く
 
 
 
+## Iinternationalization
+* [icu.js](http://www.localeplanet.com/api/auto/icu.html)
+
+
+
 ## Library for Documents
 * Tangle http://worrydream.com/Tangle/ - reactive documents 作成ライブラリ
 
@@ -207,7 +225,7 @@ WebGL を使っていろいろ描く
 
 
 ## MVC Framework
-* [J	avaScriptのMVCフレームワークと仲間たち](http://dev.classmethod.jp/ria/javascript-mvc-frameworks/)
+* [JavaScriptのMVCフレームワークと仲間たち](http://dev.classmethod.jp/ria/javascript-mvc-frameworks/)
 * [Backbone.js](http://documentcloud.github.com/backbone/)
 * [AGILITY.JS](http://agilityjs.com/)
 * [ActiveJS](http://www.activejs.org/)

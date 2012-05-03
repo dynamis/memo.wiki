@@ -60,15 +60,20 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 * ？？？ Locationbar: [ブックマークもインライン自動補完の対象に含める](https://bugzilla.mozilla.org/show_bug.cgi?id=731560)
 * ？？？ [`keyword.url` をカスタマイズしている状態でキーワード検索すると、検索サービスをデフォルトに戻すか確認する通知バーを表示](https://bugzilla.mozilla.org/show_bug.cgi?id=718088) - アドオンやマルウェアなどでユーザが意図せず変えられてしまっているケースがあるため -> Fx13 に入ったがバックアウトされた
 
-* ？？？ Codec: [Opus Codec](http://opus-codec.org/) を[デフォルトオフでサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674225)
+* Codec: [Opus Codec](http://opus-codec.org/) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674225) - media.opus.enabled=true で有効化？
 
-* ？？？ Android Apps: Native Install
+* ？？？ Android Apps: Native Install https://bugzilla.mozilla.org/show_bug.cgi?id=738546
+
+* WebDev:
+	* getModifierState() - [KeyboardEvent](https://bugzilla.mozilla.org/show_bug.cgi?id=630811) & [MouseEvent](https://bugzilla.mozilla.org/show_bug.cgi?id=731878) by masayuki
 
 
 
 ## <a name="firefox14"/> Firefox 14 (2012/07/17)
 https://developer.mozilla.org/en/Firefox_14_for_developers  
 http://beta.elchi3.de/doctracker/#list=fx&version=14.0  
+http://hacks.mozilla.org/2012/04/aurora-14-is-out-whats-new-in-it/  
+http://blog.mozilla.org/futurereleases/2012/04/27/firefoxaurora14/  
 
 * Silent Update: [background update](https://bugzilla.mozilla.org/show_bug.cgi?id=307181) 対応によりサイレントアップデート完了？
 
@@ -78,6 +83,7 @@ http://beta.elchi3.de/doctracker/#list=fx&version=14.0
 * ブラウザ組み込みの安全なリーダとして [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
 * Lion (OS X 10.7): [フルスクリーン機能をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=639705)
 * [ダウンロードマネージャがパネルに](https://bugzilla.mozilla.org/show_bug.cgi?id=564934)
+* Migration: [Safari のデータインポート刷新](https://bugzilla.mozilla.org/show_bug.cgi?id=710259) JS ベースになったと同時に引き継がれる設定なども増えた
 
 * Plugins: [Click to Play に対応。有効にするには plugins.click_to_play=true とする](http://msujaws.wordpress.com/2012/04/11/opting-in-to-plugins-in-firefox/)
 	* [Click to Play はサイト毎の設定も可能に](http://msujaws.wordpress.com/2012/04/20/site-specific-permissions-for-firefox-opt-in-plugins/)
@@ -87,10 +93,12 @@ http://beta.elchi3.de/doctracker/#list=fx&version=14.0
 * Network: [HTTP Status 308 (Permanent Redirect) をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=714302)
 
 * WebDev: 
+	* [Pointer Lock API](https://developer.mozilla.org/en/API/Pointer_Lock_API) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=633602)
 	* ？？？ [`border-image` を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995) - Fx12 に導入後バックアウトされていた
 
 * DevTools:
 	* [インスペクタツールバーのデザイン改善](https://bugzilla.mozilla.org/show_bug.cgi?id=717922) - HTML ボタンがアイコンに、パンくずリストの表示周りを変更
+	* Inspector の UI 改善 - 要素選択時に 要素名#id.class を表示する吹き出しの左右に再選択ボタンとメニューボタンが追加された。メニューには inner/outerHTML のコピー、ノードの削除、疑似クラスロックが含まれる(右クリックメニューでの疑似クラスロックは廃止)
 	* [Marionette が B2G からマージ](https://bugzilla.mozilla.org/show_bug.cgi?id=712643) - デフォルトのビルドでは無効
 
 * Android WebAPI: [Screen Orientation API のサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=673922) - [縦横方向のロック](https://bugzilla.mozilla.org/show_bug.cgi?id=740188) と [それ以外](https://bugzilla.mozilla.org/show_bug.cgi?id=720794)
