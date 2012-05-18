@@ -4,6 +4,10 @@
 * Firefox を使いこなそう http://mozilla.jp/firefox/central/
 	* Firefox 使いこなしガイド PDF 版 http://mozilla.jp/static/docs/firefox/firefox-ui-guide.pdf
 
+* ショートカット
+	* キーボード https://support.mozilla.org/ja/kb/Keyboard%20shortcuts
+	* マウス https://support.mozilla.org/ja/kb/Mouse%20shortcuts
+
 * オートスクロール
 	* 中ボタンクリック後マウスポインタを動かすと自動スクロール
 
@@ -89,6 +93,59 @@
 	* 名前空間は独立したサンドボックス。Web ページのグローバル変数を定義する時は window.foo=0; などと window 経由でアクセスする
 	* 実行コンテキストを Web ページから Chrome へと切り替えたい場合は `devtools.chrome.enabled=true` とすると「実行環境」メニューが追加され選択できるようになる
 	* [ヘルプメニューを追加](https://bugzilla.mozilla.org/show_bug.cgi?id=650760) - リンク先は [MDN のページ](https://developer.mozilla.org/ja/Tools/Scratchpad)
+
+* 足りない機能
+	* 
+	* [Websocket の送受信データ確認](http://updates.html5rocks.com/2012/05/Websocket-Frame-Inspection-now-in-Chrome-DevTools)
+
+
+
+## Firebug
+* 開発版のリリース情報: http://blog.getfirebug.com/
+
+* [1.10] 遅延読み込みにより Firefox 起動時間への影響も少なく、再起動不要でインストール可能になった
+
+* [1.10] 文字実体参照の表示切り替えをサポート
+	* ∫ or &int; or &#8747;
+* フォントのプレビュー
+	* [1.9] ダウンロードフォントは Net パネルにフォントビューアが組み込まれた
+	* [1.9] CSS パネルではフォント名にマウスホバーするとツールチップでプレビュー表示される
+* 利用されているフォントの確認には FireFontFamily が便利
+	* font-family スタイル指定のうち、使用されているフォントだけ青文字で他は灰色文字に
+
+* jQuery デバッグ
+	* FireQuery 拡張機能をインストールすれば jQuery オブジェクトを console.log() しても分かり易いログになる
+
+* 調査中の要素へのアクセス
+	* 選択している要素には $0, $1 ... または $n(index) でアクセス可能
+* CSS ルールの利用回数
+	* CSS Usage Firebug 拡張機能で確認可能
+
+* イベントモニタリング
+	* monitorEvents(elements, event-type); でモニタ可能
+	* unmonitorEvents(elemnets, event-type); でモニタ解除
+
+* Mutation ブレーク
+	* 要素の右クリックメニューから「属性変更時にブレーク」「子の追加または削除時にブレーク」「要素削除時にブレーク」
+
+* ネットワークモニタリング
+	* Net パネルのログは [NetExport](http://www.softwareishard.com/blog/har-12-spec/) を使えば JSON 形式でエクスポート可能
+	* エクスポートしたファイルは [HAR Viewer](http://www.softwareishard.com/blog/har-viewer/) [@github](https://github.com/janodvarko/harviewer) で閲覧可能 
+
+* コード実行中の変数書き換え
+	* debugger; 文でブレークして監視パネルにて値を変更
+
+* XHR でブレーク
+	* Net パネルで該当する XHR 行の左をクリックすると次回からブレークさせることが可能
+* XHR の条件付きブレークポイント
+	* 条件式では URL のパラメータに同じ変数名でアクセス可能 param == 1 なら /foo?param=1 でブレークするが /foo?param=2 ではブレークしない
+	* 条件式では $postBody で POST ボディの値にアクセス可能
+
+* Cookie 変更でブレーク
+	* Firecookies を使えば Cookie 変更時にブレーク可能
+* Cookie 変更の条件付きブレークポイント
+	* cookie.value == "some value"
+
 
 
 ## Firefox for Android

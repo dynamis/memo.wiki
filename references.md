@@ -22,9 +22,12 @@ Mozilla 系の情報源
 * test by robertnyman
 	* CSS3 http://robertnyman.com/css3/
 	* JavaScript http://robertnyman.com/javascript/
+* Browserscope http://www.browserscope.org/
+	* 主要なブラウザ機能確認テストの結果をまとめたサイト
 
 サポート機能の確認 (正確とは限らない)
 
+* RingMark http://rng.io/
 * The HTML5 Test http://html5test.com/
 	* 最新開発版 http://beta.html5test.com/
 * findmebyIP.com http://fmbip.com/

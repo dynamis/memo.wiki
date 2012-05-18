@@ -268,10 +268,21 @@ Web ゲーム開発に特化したフレームワーク
 ## Native App Framework
 iOS や Android などのモバイル向けネイティブアプリを開発するツール
 
-* [Titanium Mobile](http://www.appcelerator.com/products/titanium-mobile- application-development/) - iOS/Android 専用
+* [Titanium Mobile](http://www.appcelerator.com/products/titanium-mobile- application-development/) - iOS/Android (&BlackBerry) 専用
+	* UI 用の Widget は HTML でなく Widget の API を使って JavaScript から生成していく。
+	* 同じコードを実行しても iOS と Android の表示 UI が異なるものになるのに注意 - アイコン画像サイズも違ったりする
+	* 採用例: ココログ, サイボウズ Live, 積ん読本, AKBなんちゃら... 35000+ のアプリがマーケットで配布されている
+	* 図形の描画など画像処理、高 FPS アプリはあまり得意じゃない
+	* Module: Objective-C/Java で拡張するモジュールあり
+	* モジュール販売マーケットもある Open Mobile Marketplace
+
 * [PhoneGap](http://phonegap.com/) - iOS/Android 以外に BlackBerry なども
 	* [Adobe が開発元 Nitobi を買収](http://www.adobe.com/jp/aboutadobe/pressroom/pressreleases/20111004_AdobeAquiresNitobi.html)
-	* [Apache プロジェクトに](http://wiki.phonegap.com/w/page/46311152/apache-callback-proposal)
+	* [Apache プロジェクトに](http://wiki.phonegap.com/w/page/46311152/apache-callback-proposal) -> 名称は Apache Cordova に
+	* UI 用の Widget はなく HTML で書く。Native API のサポートがあるがプラットフォーム依存
+	* Plugin: Twitter, Facebook Notification などのプラグインもある
+	* 採用例: Tiny Terrors, Wikipedia etc... あまり多くない
+	* Deamwaever 連携: PhoneGap ビルドが可能
 
 
 

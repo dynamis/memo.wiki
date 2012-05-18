@@ -7,12 +7,16 @@ Window Size: 1024x768
 WebGL@Win: Google Inc. -- ANGLE (NVIDIA GeForce 320M) -- OpenGL ES 2.0  
 WebGL@Mac: NVIDIA Corporation -- NVIDIA GeForce 320M OpenGL Engine -- 2.1 NVIDIA-7.18.11  
 
+
+
 ## <a name="results"/>Bench Results
 * Firefox: https://github.com/dynamis/memo/wiki/bench-firefox
 * Nightly: https://github.com/dynamis/memo/wiki/bench-nightly
 * IE: https://github.com/dynamis/memo/wiki/bench-ie
 * Chrome: https://github.com/dynamis/memo/wiki/bench-chrome
 * Safari: https://github.com/dynamis/memo/wiki/bench-safari
+
+
 
 ## <a name="js"/>JavaScript Bench
 Kraken 1.1: http://krakenbenchmark.mozilla.org/  
@@ -23,9 +27,13 @@ V8 Bench v6: http://v8.googlecode.com/svn/data/benchmarks/v6/run.html
 Dromaeo: http://dromaeo.com/   
 Spinning Balls: http://v8.googlecode.com/svn/branches/bleeding_edge/benchmarks/spinning-balls/index.html
 
+
+
 ## Hardware Acceleration Bench
 Psychedelic Browsing: http://ie.microsoft.com/testdrive/performance/psychedelicbrowsing/Default.html
 Stress Test: http://demos.hacks.mozilla.org/openweb/HWACCEL/
+
+
 
 ## <a name="ms"/>MS Demo
 FishIETank: http://ie.microsoft.com/testdrive/Performance/FishIETank/Default.html  
@@ -40,6 +48,8 @@ Santa's Workshop: http://ie.microsoft.com/testdrive/Performance/SantasWorkshop/D
 WebWorkderFoundain: http://ie.microsoft.com/testdrive/Graphics/WorkerFountains/Default.html  
 Firefiles: http://ie.microsoft.com/testdrive/Performance/Fireflies/Default.html  
 
+
+
 ## <a name="other"/>Other Bench
 Peacekeeper (new): http://peacekeeper.futuremark.com/  
 Peacekeeper (old): http://clients.futuremark.com/peacekeeper/index.action  
@@ -50,10 +60,14 @@ Asteroids: http://www.kevs3d.co.uk/dev/asteroidsbench/
 JS Linux: http://bellard.org/jslinux/  
 enchart: http://www.4gamer.net/specials/enchant/bench/  
 
+
+
 ## <a name="mobile"/>Mobile Bench
 GUIMark3 - Bitmap: http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap.html  
 GUIMark3 - Vector: http://www.craftymind.com/factory/guimark3/vector/GM3_JS_Vector.html  
 GUIMark3 - Compute: http://www.craftymind.com/factory/guimark3/compute/GM3_JS_Compute.html  
+
+
 
 ## <a name="memory"/>Memory Bench
 Firefox のメモリ使用量は about:memory でチェック   
@@ -62,12 +76,18 @@ Membuster: http://m8y.org/tmp/membuster.html https://bugzilla.mozilla.org/show_b
 MemBench: http://gregor-wagner.com/tmp/mem   
 MemChrome: http://gregor-wagner.com/tmp/memChrome   
 
+
+
 ## <a name="android"/>Android Apps
 * Vellamo Mobile Web Benchmark https://market.android.com/details?id=com.quicinc.vellamo  
 * Quadrant Standard Edition https://market.android.com/details?id=com.aurorasoftworks.quadrant.ui.standard  
 
+
+
 ## <a name="css"/>CSS Check
 * CSS3Test http://css3test.com/
+
+
 
 ## <a name="browsers"/>ブラウザ比較
 * 多数(150)のタブを開く場合のメモリと速度 Firefox vs Chrome http://gregor-wagner.com/?p=79
