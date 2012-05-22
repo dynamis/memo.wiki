@@ -59,10 +59,14 @@ GUIMark2 - Text Colum: http://www.craftymind.com/factory/guimark2/HTML5TextTest.
 Asteroids: http://www.kevs3d.co.uk/dev/asteroidsbench/  
 JS Linux: http://bellard.org/jslinux/  
 enchart: http://www.4gamer.net/specials/enchant/bench/  
+PerfMarks: https://github.com/sibblingz/PerfMarks  
 
 
 
 ## <a name="mobile"/>Mobile Bench
+IE9 Test Drive: http://ie.microsoft.com/testdrive/mobile/
+FishIE Tank: http://ie.microsoft.com/testdrive/mobile/Performance/FishIETank/Default.html
+Speed Reading: http://ie.microsoft.com/testdrive/mobile/Performance/SpeedReading/Default.html
 GUIMark3 - Bitmap: http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap.html  
 GUIMark3 - Vector: http://www.craftymind.com/factory/guimark3/vector/GM3_JS_Vector.html  
 GUIMark3 - Compute: http://www.craftymind.com/factory/guimark3/compute/GM3_JS_Compute.html  

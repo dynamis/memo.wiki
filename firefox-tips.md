@@ -150,6 +150,9 @@
 
 ## Firefox for Android
 * Firefox for Androidで使用するフォントは about:config の font.name.sans-serif.ja で変更可能。海外端末などで変な中華フォントが使われてしまう場合には Droid Sans Fallback とか設定する
+* モバイル向け or PC 向けサイトの切り替えは UserAgent によるものが大半なのでそれを変更するアドオンを導入する
+	* https://addons.mozilla.org/ja/mobile/addon/phony/
+
 
 ## FAQ
 * [高速リリースサイクルに関するよくある質問](http://mozilla.jp/firefox/preview/faq/)

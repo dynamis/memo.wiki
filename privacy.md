@@ -25,9 +25,8 @@ http://itpro.nikkeibp.co.jp/article/NEWS/20090511/329805/
 * 第二次提言の配慮原則:
 	* 1 広報、普及・啓発活動の推進	* 2 透明性の確保	* 3 利用者関与の機会の確保	* 4 適正な手段による取得の確保	* 5 適切な安全管理の確保	* 6 苦情・質問への対応体制の確保
 
-* 2010/12/01	プライバシーレポートで Endorses “Do Not Track” to Facilitate Consumer Choice About Online Tracking
-http://www.ftc.gov/opa/2010/12/privacyreport.shtm
-米国商務省が12月、オンライン・プライバシー権利法の制定と、消費者データを扱い、Webユーザーを追跡するインターネット企業を対象とした拘束力のある行動規範の制定を提唱している。
+* 2010/12/01	[FTC(米国商務省) がプライバシーレポート](http://www.ftc.gov/opa/2010/12/privacyreport.shtm) を発表
+	* Endorses “Do Not Track” to Facilitate Consumer Choice About Online Tracking
 
 * 2010/12/07	IE9 が “Tracking Protection Lists” によるオプトイン型の Tracking Protection を導入
 http://blogs.msdn.com/b/ie/archive/2010/12/07/ie9-and-privacy-introducing-tracking-protection-v8.aspx
@@ -43,20 +42,20 @@ http://firstpersoncookie.wordpress.com/2011/01/23/more-choice-and-control-over-o
 * 2011/01/23	Google Keep My Opt-Outs アドオンを公開
 http://googlepublicpolicy.blogspot.jp/2011/01/keep-your-opt-outs.html
 
-* 2011/02/24	MS の Web Tracking Protection 仕様を W3C の Member Submission として提出
-http://www.w3.org/Submission/web-tracking-protection/
+* 2011/02/24	MS の Web Tracking Protection 仕様を W3C の [Member Submission](http://www.w3.org/Submission/web-tracking-protection/) として提出
 
-* 2011/03 ?	    AP News Registry が最初の大規模 DNT 対応。
-* 2011/03 ?	Digital Advertising Alliance (DAA) が DNT ヘッダへの対応を模索。d
-http://firstpersoncookie.wordpress.com/2011/03/30/industry-adoption-of-dnt-underway/
+* 2011/03/07	Mozilla が DNT ヘッダによるオプトアウト仕様を [IETF に提出](http://datatracker.ietf.org/doc/draft-mayer-do-not-track/) - その後 W3C で標準化する方向となりこちらは期限切れに
 
-* 2011/05 ?	Chitika が DNT ヘッダのオプトアウトに対応
-
-http://chitika.com/privacy
+* 2011/03 ?	AP News Registry が最初の大規模 DNT 対応。
+* 2011/03 ?	[Digital Advertising Alliance (DAA) が DNT ヘッダへの対応を模索。d](http://firstpersoncookie.wordpress.com/2011/03/30/industry-adoption-of-dnt-underway/)
+* 2011/05?		Chitika が DNT ヘッダのオプトアウトに対応 http://chitika.com/privacy
+* 2011/09/21	W3C で [Tracking Protection WG](http://www.w3.org/2011/tracking-protection/) を設立し DNT 仕様標準化開始
+* 2011/10/03	[AdTruth が Do Not Track のサポートを表明](http://blog.mozilla.org/privacy/2011/10/03/adtruth-dnt/) - [Announcement PDF](http://adtruth.com/docs/iab_release10-11.pdf)
 
 * 2012/02/23	米ホワイトハウスが Consumer Privacy Bill of Rights（消費者プライバシー権利章典）の草案を公開
 http://internet.watch.impress.co.jp/docs/news/20120224_514376.html
 米政府はオンラインにおける消費者のプライバシー保護を目的とした新法案「Consumer Privacy Bill of Rights（消費者プライバシー権利章典）」を発表している。この法案は消費者が自分の個人情報を自分で管理できるようにすることを目指したもの。ただし、米GoogleやFacebookなどのインターネット関連企業には自主規制を求めるにとどまっている。
+* 2012/02/28	Third Party Cookie を用いたトラッキングを可視化する Firefox アドオン [Collusion を公開](http://www.mozilla.org/en-US/collusion/)
 
 * 2012/03/26	FTC が Protecting Consumer Privacy in an Era of Rapid Change： Recommendations For Businesses and Policymakers の最終報告書を公開
 http://www.ftc.gov/opa/2012/03/privacyframework.shtm
@@ -89,7 +88,7 @@ http://arstechnica.com/tech-policy/news/2010/12/youporn-targeted-for-using-javas
 	* http://internet.kill.jp/wiki/index.php?%B5%BB%BD%D1%2Fmixi%C2%AD%A4%A2%A4%C8%A5%ED%A5%B0%CC%E4%C2%EA%A4%DE%A4%C8%A4%E1%A5%B5%A5%A4%A5%C8 
 	* http://internet.kill.jp/d/200502.html#d14_t2 
 
-* はてなのブックマークボタンでトラッキングされる問題
+* はてなのブックマークボタンでのトラッキング情報を第三者提供
 	* はてなが提供する「はてなブックマークボタン」がターゲティング広告のためにトラッキングを行い、その情報を第三者（マイクロアド）に提供していたことが問題になった
 	* http://hatena.g.hatena.ne.jp/hatenabookmark/20120313/1331629463 はてなブックマークボタンが取得した行動情報の第三者への送信を停止しました
 	* http://d.hatena.ne.jp/mala/20120308/1331193381
@@ -132,6 +131,18 @@ http://dnt.mozilla.org/
 * DNT ヘッダを尊重しているベンダー:
 http://donottrack.us/implementations
 
+
+* 2011/03 ?	AP News Registry が最初の大規模 DNT 対応。
+* 2011/03 ?	Digital Advertising Alliance (DAA) が DNT ヘッダへの対応を模索。d
+http://firstpersoncookie.wordpress.com/2011/03/30/industry-adoption-of-dnt-underway/
+
+* 2011/05 ?	Chitika が DNT ヘッダのオプトアウトに対応
+
+http://chitika.com/privacy
+
+
+* 2011/05/18 [Effective Measure が DNT への対応を表明](http://blog.privacychoice.org/2011/05/18/guest-post-effective-measure-ceo-on-how-they-are-implementing-do-not-track/)
+	* DNT ヘッダを送ってきたユーザはすべての計測対象外とする。匿名ユーザとしてのデータ収集も行わない
 * 2012/02/23 [Google も DNT の業界サポートを歓迎](http://googlepublicpolicy.blogspot.jp/2012/02/google-welcomes-broad-industry.html)
 	* Chrome でのサポートも表明したが、この時点では具体的に何も対応していない
 * 2012/03/29 [Yahoo! が DNT をグローバルサポート](http://ycorpblog.com/2012/03/29/yahoo-do-not-track/)
@@ -232,6 +243,7 @@ http://samy.pl/evercookie/
 	* Firefox 3.6 では ForceTLS なども https://addons.mozilla.org/ja/firefox/addon/force-tls/
 
 
+
 ## ブラウザ以外のソフトウェア
 
 ### AVG - AVG Anti-virus Free Edition
@@ -271,6 +283,20 @@ http://www.ftc.gov/opa/2011/03/google.shtm
 FTCが問題視していたのは2点です。ひとつは、Gmailユーザに Google Buzz への参加を促す画面を表示しながら、参加を拒否しても一部のユーザで Buzz の機能が利用できる状態になっていたこと。もうひとつは、Google Buzzを利用しはじめると、各ユーザがGmailで誰とよく連絡をとっているか、デフォルトで公開されてしまう設定になっていたこと。これらの点については多くのユーザから批判を集めており、Googleは直後にデザインや初期設定の変更を行いましたが、Googleが自らに課すセキュリティポリシーにも反していたこともあって、FTCが調査を行っていました。
 
 ### ヨーロッパ
+* 1995 [EU データ保護指令](http://ec.europa.eu/justice/data-protection/index_en.htm)
+	* [HTML 版](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31995L0046:EN:HTML)
+	* 指令 (Directive) であるからそれ自体が各国で直接適用されるわけではなく、EU 加盟各国に対して国内法の制定を求めるもの。国内法の制定において各国に一定の裁量権がある。
+	* Directive 95/46/EC of the European Parliament and of the Council of 24 October 1995 on the protection of individuals with regard to the processing of personal data and on the free movement of such data 
+
+* 2011/11 EU データ保護規則の草案公開  - [解説](http://www.itlawgroup.com/resources/articles/229-proposed-data-protection-regulation-unveiled-by-eu-commission.html)
+	* 規則 (Regulation) であるので、EU 加盟国全体に対して直接適用されることとなる。各国の政府機関への通知などが必要だったのが、自社メインオフィス所在こくの担当政府機関への通知だけで良くなる。
+	* 対象となるのは EU 域内に在住する個人に関するもの。データの処理や保存が行われる地域は問わない。
+	* 個人データの取り扱いに関するデータ主体の同意は、推定的なものでは足りず、**明示的なものでなければならない**
+	* センシティブデータの取り扱いは、本人の同意があった場合その他法定の例外がある場合以外は行ってはならない
+	* 忘れられる権利やデータポータビリティの権利も明記
+	* 罰金上限は 100万ユーロまたは企業であれば全世界での年間粗利益の 2%
+* 2012/02/25 [EU データ保護規則の草案更新](http://ec.europa.eu/justice/newsroom/data-protection/news/120125_en.htm)
+* [2015 年までにデータ保護規則を確定、施行される見込み](http://www.itlawgroup.com/resources/articles/230-proposed-eu-data-protection-regulation-january-25-2012-draft-what-us-companies-should-know-.html)
 
 
 
