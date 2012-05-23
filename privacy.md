@@ -1,11 +1,4 @@
-プライバシーについて
-
-### オンラインプライバシー勉強会 ～ 行動追跡の現状とブラウザ業界の動向 ～
-* http://mozilla.jp/blog/entry/8004/
-* http://mozilla.jp/events/2012/privacy-workshop-1/
-* http://www.slideshare.net/dynamis/privacy-dnt
-
-
+オンラインプライバシーに関連する私的メモ
 
 ## Timeline
 
@@ -13,60 +6,81 @@
 https://www.donotcall.gov/
 FTCの管理するレジストリに電話番号を登録しておけば勧誘電話がかかってこなくなるというもの
 
-* 2009/04/28	総務省が「利用者視点を踏まえたICTサービスに係る諸問題に関する研究会」の下に「ライフログ活用サービス ワーキンググループ」を発足
-http://itpro.nikkeibp.co.jp/article/NEWS/20090511/329805/
-実質的に「ライフログ活用サービス」=「行動ターゲティング広告」だが、行動ターゲティング広告では、基本的に利用者に無断で行おうとするものだから、当然配慮が必要
+* 1995 [EU データ保護指令](http://ec.europa.eu/justice/data-protection/index_en.htm)
 
-ライフログ = インターネット上で授受される生存する個人に関する情報
-「利用者のネット内外の活動記録（行動履歴）が、パソコンや携帯端末等を通じて取得・蓄積された情報」であるとし、「閲覧履歴」や「電子商取引による購買・決済履歴」、「位置情報」等が該当
-生存する個人に関する情報であって、当該情報に含まれる 氏名、生年月日その他の記述等により特定の個人を識別することができるもの
+### 2009
 
-* 2010/05 総務省が第二次提言をまとめる
-* 第二次提言の配慮原則:
+* 2009/04/28	総務省が「利用者視点を踏まえたICTサービスに係る諸問題に関する研究会」の下に「ライフログ活用サービス ワーキンググループ」を発足 - [解説記事](http://itpro.nikkeibp.co.jp/article/NEWS/20090511/329805/)
+	* 実質的に「ライフログ活用サービス」=「行動ターゲティング広告」だが、行動ターゲティング広告では、基本的に利用者に無断で行おうとするものだから、当然配慮が必要
+	* ライフログ = インターネット上で授受される生存する個人に関する情報
+	* 「利用者のネット内外の活動記録（行動履歴）が、パソコンや携帯端末等を通じて取得・蓄積された情報」であるとし、「閲覧履歴」や「電子商取引による購買・決済履歴」、「位置情報」等が該当生存する個人に関する情報であって、当該情報に含まれる 氏名、生年月日その他の記述等により特定の個人を識別することができるもの
+
+### 2010
+
+* 2010/05 総務省が第二次提言をまとめる - それ以降目立った動きなし？
+	* 第二次提言の配慮原則:
 	* 1 広報、普及・啓発活動の推進	* 2 透明性の確保	* 3 利用者関与の機会の確保	* 4 適正な手段による取得の確保	* 5 適切な安全管理の確保	* 6 苦情・質問への対応体制の確保
 
 * 2010/12/01	[FTC(米国商務省) がプライバシーレポート](http://www.ftc.gov/opa/2010/12/privacyreport.shtm) を発表
 	* Endorses “Do Not Track” to Facilitate Consumer Choice About Online Tracking
 
-* 2010/12/07	IE9 が “Tracking Protection Lists” によるオプトイン型の Tracking Protection を導入
-http://blogs.msdn.com/b/ie/archive/2010/12/07/ie9-and-privacy-introducing-tracking-protection-v8.aspx
+* 2010/12/07	[IE9 が "Tracking Protection Lists" によるオプトイン型の Tracking Protection を導入](http://blogs.msdn.com/b/ie/archive/2010/12/07/ie9-and-privacy-introducing-tracking-protection-v8.aspx)
 
-* 2011/01/12	Draft Privacy & Data Operating Principles
-http://blog.mozilla.org/privacy/2011/01/12/mozillas-privacy-data-operating-principles/
-http://firstpersoncookie.wordpress.com/2011/01/12/mozillas-draft-privacy-data-operating-principles/
+### 2011
 
-* 2011/01/23	Mozilla DNT HTTP Header 提唱
-More Choice and Control Over Online Tracking
-http://firstpersoncookie.wordpress.com/2011/01/23/more-choice-and-control-over-online-tracking/
+* 2011/01/12	Mozilla は [Draft Privacy & Data Operating Principles を公開](http://blog.mozilla.org/privacy/2011/01/12/mozillas-privacy-data-operating-principles/)
 
-* 2011/01/23	Google Keep My Opt-Outs アドオンを公開
-http://googlepublicpolicy.blogspot.jp/2011/01/keep-your-opt-outs.html
+* 2011/01/23	[Mozilla DNT HTTP Header 提唱](http://blog.mozilla.org/privacy/2011/01/23/more-choice-and-control-over-online-tracking/)
 
-* 2011/02/24	MS の Web Tracking Protection 仕様を W3C の [Member Submission](http://www.w3.org/Submission/web-tracking-protection/) として提出
+* 2011/01/23	Google が [Keep My Opt-Outs](https://chrome.google.com/webstore/detail/hhnjdplhmcnkiecampfdgfjilccfpfoe) アドオンを[公開](http://googlepublicpolicy.blogspot.jp/2011/01/keep-your-opt-outs.html) - その後 1 年以上何も目立った動きなし
+
+* 2011/02/24	MS の Web Tracking Protection 仕様を W3C の [Member Submission](http://www.w3.org/Submission/web-tracking-protection/) として提出 - 他に採用するブラウザなし
 
 * 2011/03/07	Mozilla が DNT ヘッダによるオプトアウト仕様を [IETF に提出](http://datatracker.ietf.org/doc/draft-mayer-do-not-track/) - その後 W3C で標準化する方向となりこちらは期限切れに
 
+* 2011/03/22	DNT に対応した Firefox 4 がリリース
+
 * 2011/03 ?	AP News Registry が最初の大規模 DNT 対応。
+
 * 2011/03 ?	[Digital Advertising Alliance (DAA) が DNT ヘッダへの対応を模索。d](http://firstpersoncookie.wordpress.com/2011/03/30/industry-adoption-of-dnt-underway/)
+
 * 2011/05?		Chitika が DNT ヘッダのオプトアウトに対応 http://chitika.com/privacy
+
+* 2011/05/18 [Effective Measure が DNT への対応を表明](http://blog.privacychoice.org/2011/05/18/guest-post-effective-measure-ceo-on-how-they-are-implementing-do-not-track/)
+	* DNT ヘッダを送ってきたユーザはすべての計測対象外とする。匿名ユーザとしてのデータ収集も行わない
+
 * 2011/09/21	W3C で [Tracking Protection WG](http://www.w3.org/2011/tracking-protection/) を設立し DNT 仕様標準化開始
+
 * 2011/10/03	[AdTruth が Do Not Track のサポートを表明](http://blog.mozilla.org/privacy/2011/10/03/adtruth-dnt/) - [Announcement PDF](http://adtruth.com/docs/iab_release10-11.pdf)
 
-* 2012/02/23	米ホワイトハウスが Consumer Privacy Bill of Rights（消費者プライバシー権利章典）の草案を公開
-http://internet.watch.impress.co.jp/docs/news/20120224_514376.html
-米政府はオンラインにおける消費者のプライバシー保護を目的とした新法案「Consumer Privacy Bill of Rights（消費者プライバシー権利章典）」を発表している。この法案は消費者が自分の個人情報を自分で管理できるようにすることを目指したもの。ただし、米GoogleやFacebookなどのインターネット関連企業には自主規制を求めるにとどまっている。
+* 2011/11 EU データ保護規則の草案公開
+
+### 2012
+
+* 2012/02/23	米ホワイトハウスが Consumer Privacy Bill of Rights（消費者プライバシー権利章典）の草案を公開 - [解説記事](http://internet.watch.impress.co.jp/docs/news/20120224_514376.html)
+	* 米政府はオンラインにおける消費者のプライバシー保護を目的とした新法案「Consumer Privacy Bill of Rights（消費者プライバシー権利章典）」を発表している。この法案は消費者が自分の個人情報を自分で管理できるようにすることを目指したもの。ただし、米GoogleやFacebookなどのインターネット関連企業には自主規制を求めるにとどまっている。
+
+* 2012/02/23	[Google も DNT の業界サポートを歓迎](http://googlepublicpolicy.blogspot.jp/2012/02/google-welcomes-broad-industry.html)
+	* Chrome でのサポートも表明したが、この時点では具体的に何もしていない
+
+* 2012/02/25	[EU データ保護規則の草案更新](http://ec.europa.eu/justice/newsroom/data-protection/news/120125_en.htm)
+
 * 2012/02/28	Third Party Cookie を用いたトラッキングを可視化する Firefox アドオン [Collusion を公開](http://www.mozilla.org/en-US/collusion/)
 
-* 2012/03/26	FTC が Protecting Consumer Privacy in an Era of Rapid Change： Recommendations For Businesses and Policymakers の最終報告書を公開
-http://www.ftc.gov/opa/2012/03/privacyframework.shtm
-http://blogos.com/article/35142/?axis=b:7348
-http://internet.watch.impress.co.jp/docs/news/20120329_522359.html
+* 2012/03/01	[Google がプライバシーポリシーを改訂](http://googlepublicpolicy.blogspot.com/2012/01/changing-our-privacy-policies-not-our.html)
 
-* 2012/03/29	Yahoo! が Global で DNT ヘッダに対応を表明
-http://pressroom.yahoo.net/pr/ycorp/231249.aspx
+* 2012/03/26	FTC が Protecting Consumer Privacy in an Era of Rapid Change： Recommendations For Businesses and Policymakers の[最終報告書を公開](http://www.ftc.gov/opa/2012/03/privacyframework.shtm) - [解説記事](http://blogos.com/article/35142/?axis=b:7348), [解説記事](http://internet.watch.impress.co.jp/docs/news/20120329_522359.html)
 
-* 2012/04/19	Facebook の広告最適化が強化される
-http://jp.techcrunch.com/archives/20120418facebook-ads-downstream-conversions/
+* 2012/03/29 [Yahoo! が DNT をグローバルサポート表明](http://ycorpblog.com/2012/03/29/yahoo-do-not-track/)
+	* ユーザの行動から興味スコアづけして広告やコンテンツの表示をカスタマイズしない
+	* [Ad Interest Manager](http://info.yahoo.com/privacy/us/yahoo/opt_out/targeting/)
+
+* 2012/04/19	Facebook が[広告最適化を強化](http://jp.techcrunch.com/archives/20120418facebook-ads-downstream-conversions/)
+
+* 2012/05/17 [Twitter が DNT に対応](http://blog.jp.twitter.com/2012/05/blog-post_18.html)
+	* Twitter ボタンやウィジェット掲載サイトの履歴をベースとした「おすすめユーザのカスタマイズ」を無効化
+
+* 2012/05/19	[Linux GNOME 標準ブラウザ Epiphany も DNT サポート](http://blogs.gnome.org/xan/2012/05/19/do-not-track-support-in-epiphany/)
 
 
 
@@ -128,29 +142,8 @@ http://dnt.mozilla.org/
 
 
 ## DNT への対応
-* DNT ヘッダを尊重しているベンダー:
+* DNT ヘッダを尊重しているベンダー(一部):
 http://donottrack.us/implementations
-
-
-* 2011/03 ?	AP News Registry が最初の大規模 DNT 対応。
-* 2011/03 ?	Digital Advertising Alliance (DAA) が DNT ヘッダへの対応を模索。d
-http://firstpersoncookie.wordpress.com/2011/03/30/industry-adoption-of-dnt-underway/
-
-* 2011/05 ?	Chitika が DNT ヘッダのオプトアウトに対応
-
-http://chitika.com/privacy
-
-
-* 2011/05/18 [Effective Measure が DNT への対応を表明](http://blog.privacychoice.org/2011/05/18/guest-post-effective-measure-ceo-on-how-they-are-implementing-do-not-track/)
-	* DNT ヘッダを送ってきたユーザはすべての計測対象外とする。匿名ユーザとしてのデータ収集も行わない
-* 2012/02/23 [Google も DNT の業界サポートを歓迎](http://googlepublicpolicy.blogspot.jp/2012/02/google-welcomes-broad-industry.html)
-	* Chrome でのサポートも表明したが、この時点では具体的に何も対応していない
-* 2012/03/29 [Yahoo! が DNT をグローバルサポート](http://ycorpblog.com/2012/03/29/yahoo-do-not-track/)
-	* ユーザの行動から興味スコアづけして広告やコンテンツの表示をカスタマイズしない
-	* [Ad Interest Manager](http://info.yahoo.com/privacy/us/yahoo/opt_out/targeting/)
-* 2012/05/17 [Twitter が DNT に対応](http://blog.jp.twitter.com/2012/05/blog-post_18.html)
-	* Twitter ボタンやウィジェット掲載サイトの履歴をベースとした「おすすめユーザのカスタマイズ」を無効化
-
 
 * http://donottrack.us/application ヘッダを判断する
 
@@ -270,6 +263,7 @@ http://www.abine.com/googlesharing/
 
 
 ## 海外動向
+
 ### アメリカ
 * FTC - FTCそのものがルールを決定して強制はできないが、業界団体が定めて遵守を表明したルールに違反した場合、不公正で消費者を欺く行為として取り締まる権限がある
 
@@ -282,7 +276,9 @@ http://www.ftc.gov/opa/2011/03/google.shtm
 
 FTCが問題視していたのは2点です。ひとつは、Gmailユーザに Google Buzz への参加を促す画面を表示しながら、参加を拒否しても一部のユーザで Buzz の機能が利用できる状態になっていたこと。もうひとつは、Google Buzzを利用しはじめると、各ユーザがGmailで誰とよく連絡をとっているか、デフォルトで公開されてしまう設定になっていたこと。これらの点については多くのユーザから批判を集めており、Googleは直後にデザインや初期設定の変更を行いましたが、Googleが自らに課すセキュリティポリシーにも反していたこともあって、FTCが調査を行っていました。
 
+
 ### ヨーロッパ
+
 * 1995 [EU データ保護指令](http://ec.europa.eu/justice/data-protection/index_en.htm)
 	* [HTML 版](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31995L0046:EN:HTML)
 	* 指令 (Directive) であるからそれ自体が各国で直接適用されるわけではなく、EU 加盟各国に対して国内法の制定を求めるもの。国内法の制定において各国に一定の裁量権がある。
@@ -295,7 +291,9 @@ FTCが問題視していたのは2点です。ひとつは、Gmailユーザに G
 	* センシティブデータの取り扱いは、本人の同意があった場合その他法定の例外がある場合以外は行ってはならない
 	* 忘れられる権利やデータポータビリティの権利も明記
 	* 罰金上限は 100万ユーロまたは企業であれば全世界での年間粗利益の 2%
+
 * 2012/02/25 [EU データ保護規則の草案更新](http://ec.europa.eu/justice/newsroom/data-protection/news/120125_en.htm)
+
 * [2015 年までにデータ保護規則を確定、施行される見込み](http://www.itlawgroup.com/resources/articles/230-proposed-eu-data-protection-regulation-january-25-2012-draft-what-us-companies-should-know-.html)
 
 
@@ -459,26 +457,25 @@ http://d.hatena.ne.jp/Hamachiya2/20120323/google
 
 
 
+## イベント
+### Mozilla Japan
+* 2012/04/20	[オンラインプライバシー勉強会 ～ 行動追跡の現状とブラウザ業界の動向 ～](http://mozilla.jp/events/2012/privacy-workshop-1/
+	* http://www.slideshare.net/dynamis/privacy-dnt
 
 
 ## 資料
-* Display Advertising Technology Landscape
-http://www.adexchanger.com/venture-capital/ecosystem-map-luma-partners-kawaja/
+* [Display Advertising Technology Landscape](http://www.adexchanger.com/venture-capital/ecosystem-map-luma-partners-kawaja/)
 米国の投資銀行家、テレンス・カワジャ氏（@tkawaja 元GCA Savvian、現LUMA Patners代表）が作成
-http://www.adexchanger.com/wp-content/uploads/2010/09/LUMA-Display-Ad-Tech-Landscape-for-AdExchanger.jpg
-http://www.slideshare.net/tkawaja/luma-display-ad-tech-landscape-2010-1231
+	* http://www.adexchanger.com/wp-content/uploads/2010/09/LUMA-Display-Ad-Tech-Landscape-for-AdExchanger.jpg
+	* http://www.slideshare.net/tkawaja/luma-display-ad-tech-landscape-2010-1231
 
-* オンライン広告に関する研究論文
-www.rotman.utoronto.ca/%7Eagoldfarb/GoldfarbTucker-intrusiveness.pdf
-トロント大学のAvi Goldfar教授とMITのCatherine Tucker教授が2011年に共同発表したオンライン広告の効果に関する研究論文
-
-広告自体の視覚的な派手さ・押しつけがましさ（obtrusiveness）という2つの要素について調べたところ、この二つを組み合わせた広告の効果が一番低かったという。
+* [オンライン広告に関する研究論文](http://www.rotman.utoronto.ca/%7Eagoldfarb/GoldfarbTucker-intrusiveness.pdf)
+	* トロント大学のAvi Goldfar教授とMITのCatherine Tucker教授が2011年に共同発表したオンライン広告の効果に関する研究論文
+	* 広告自体の視覚的な派手さ・押しつけがましさ（obtrusiveness）という2つの要素について調べたところ、この二つを組み合わせた広告の効果が一番低かった
 
 * Tracking 広告の市場は 2009 年時点で US のオンライン広告の 4% に過ぎない
 http://cyberlaw.stanford.edu/node/6592
 
 * 「支払い履歴」と同じ道をたどる「オンライン行動履歴」
-連邦政府は個人が年に1度、自分のクレジット・レポートを無料で閲覧できる権利を認める「公正かつ正確な信用取引のための法律（Fair and Accurate Credit Transactions Act (FACTA)」を2003年に制定している。
-http://www.ftc.gov/bcp/menus/consumer/credit/rights.shtm
-
+	* 連邦政府は個人が年に1度、自分のクレジット・レポートを無料で閲覧できる権利を認める[「公正かつ正確な信用取引のための法律（Fair and Accurate Credit Transactions Act (FACTA)」を2003年に制定](http://www.ftc.gov/bcp/menus/consumer/credit/rights.shtm)
 

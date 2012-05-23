@@ -20,7 +20,7 @@
 
 
 
-## Google - Google Play (旧 Android Market)
+## Google - [Google Play](https://play.google.com/store) (旧 Android Market)
 * 販売手数料: [30%](https://support.google.com/androidmarket/developer/bin/answer.py?hl=ja&answer=112622&topic=15867&ctx=topic)
 * アプリ内課金手数料: [30%](https://support.google.com/androidmarket/developer/bin/answer.py?hl=ja&answer=1153481)
 * 認証手段: Google アカウント
@@ -71,7 +71,7 @@ https://developers.facebook.com/blog/post/2012/05/09/introducing-the-app-center/
 
 
 
-## Docomo - Docomo Market
+## Docomo - [Docomo Market](http://smt.docomo.ne.jp/)
 * 販売手数料: 20%
 * 価格設定: 継続課金 10〜525/月 or 都度課金 10〜5250円
 
@@ -87,7 +87,7 @@ https://developers.facebook.com/blog/post/2012/05/09/introducing-the-app-center/
 
 
 
-## KDDI - au market (旧 au one market)
+## KDDI - [au market](http://web-market.auone.jp/) (旧 au one market)
 * 販売手数料: 12% + 10000/月 (デジタルコンテンツ配信)
 	* 12年5月まで基本料無料、物販やサービスについては 5.8%
 * 広告配信: [au Market アドプログラム (mediba ad)](http://medibaad.com/advertiser/index.html)
@@ -99,6 +99,7 @@ https://developers.facebook.com/blog/post/2012/05/09/introducing-the-app-center/
 
 * [Android 向けアプリケーション開発者さま用技術情報](http://web.archive.org/web/20110523045555/http://www.au.kddi.com/android/index.html)
 
+* サービスリニューアル: ｢au one Market｣は2012年3月1日に｢au Market｣にサービス名称を変更し、「auスマートパス」の「アプリ取り放題」の提供をメインとするサービスにリニューアルいたしました。
 
 
 ## Softbank
