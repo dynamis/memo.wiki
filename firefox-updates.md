@@ -52,6 +52,10 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 ## <a name="firefox17"/> Firefox 17 = ESR 17 (2012/11/20)
 ## <a name="firefox16"/> Firefox 16 (2012/10/09)
 
+
+* ？？？ Persona: [Firefox へのサインイン (BrowserIDサポートの組み込み)](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)
+* ？？？ Apps In The Cloud
+
 * UserAgent: 
 	* デスクトップ版でも [Gecko/<date> を Gecko/<version> に変更](https://bugzilla.mozilla.org/show_bug.cgi?id=588909) - Android には Fennec 11 で導入済み
 	* Mozilla/5.0 (Windows NT 6.1; rv:15.0) **Gecko/15.0** Firefox/15.0
@@ -61,9 +65,7 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 
 
 ## <a name="firefox15"/> Firefox 15 (2012/08/28)
-
-* ？？？ Persona: [Firefox へのサインイン (BrowserIDサポートの組み込み)](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)
-* ？？？ Apps In The Cloud
+https://developer.mozilla.org/en/Firefox_15_for_developers  
 
 * Startup:
 	* [セッション復元の高速化](https://bugzilla.mozilla.org/show_bug.cgi?id=744934) ？
@@ -85,9 +87,12 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 * Codec:
 	* [Opus Codec](http://opus-codec.org/) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674225) - media.opus.enabled=true で有効化？
 
-* Accessibility: [Mac で Voice Over の基本サポート](http://www.marcozehe.de/2012/04/30/initial-voiceover-support-now-in-firefox-nightly-builds-for-mac-os-x/)
+* Accessibility:
+	* [Mac で Voice Over の基本サポート](http://www.marcozehe.de/2012/04/30/initial-voiceover-support-now-in-firefox-nightly-builds-for-mac-os-x/)
+	* [HTML5 Forms の placeholder を空のフォームにフォーカスしている時も表示](https://bugzilla.mozilla.org/show_bug.cgi?id=673873)
 
 * WebDev:
+	* [SPDY v3 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=737470)
 	* [TypedArray の DataView](https://developer.mozilla.org/en/JavaScript_typed_arrays/DataView) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=575688)
 	* [form/file のアップロードでファイルの種類を指定する accept 属性をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=377624)
 	* getModifierState() - [KeyboardEvent](https://bugzilla.mozilla.org/show_bug.cgi?id=630811) & [MouseEvent](https://bugzilla.mozilla.org/show_bug.cgi?id=731878) by masayuki
@@ -249,6 +254,7 @@ https://hacks.mozilla.org/2012/05/getting-snappy-performance-optimisations-in-fi
 * ExtDev: [**バイナリコンポーネントで ASLR 必須に**](http://blog.kylehuey.com/post/18120485831/address-space-layout-randomization-now-mandatory-for)
 
 * HotFixAddon: [Firefox 13 で Windows 2000 のサポート終了などする旨を Fx10~12 に HotFix アドオンに依って通知](https://bugzilla.mozilla.org/show_bug.cgi?id=741004)
+
 
 
 ## <a name="firefox12"/> Firefox 12 (2012/04/24)
