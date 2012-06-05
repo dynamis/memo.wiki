@@ -39,7 +39,6 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 * Memory (Memshrink Project): 
 	* [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
 * Responsiveness ([Snappy Project](https://wiki.mozilla.org/Performance/Snappy)):
-* [Clean up User Profile](https://wiki.mozilla.org/Support/Firefox_Features/Clean_up_user_profile)
 
 * Security: [JIT Hardenig](https://bugzilla.mozilla.org/show_bug.cgi?id=677272)
 
@@ -47,18 +46,29 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 	* [Safe Browsing](http://code.google.com/intl/ja/apis/safebrowsing/) への[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=741808)
 
 * [Mac OS 10.5 Leopard サポート終了](http://groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a) - 13 に向けて議論されたが延期中
-* UI: [設定画面をコンテンツ領域に](https://wiki.mozilla.org/In-content_preferences) - [mockup](http://stephenhorlander.com/pages/incontent-ui-mockups/incontent-ui-mockups.html) ？
 
 
 ## <a name="firefox18"/> Firefox 18 (2013/01/01??)
 ## <a name="firefox17"/> Firefox 17 = ESR 17 (2012/11/20)
 ## <a name="firefox16"/> Firefox 16 (2012/10/09)
+
+* UserAgent: 
+	* デスクトップ版でも [Gecko/<date> を Gecko/<version> に変更](https://bugzilla.mozilla.org/show_bug.cgi?id=588909) - Android には Fennec 11 で導入済み
+	* Mozilla/5.0 (Windows NT 6.1; rv:15.0) **Gecko/15.0** Firefox/15.0
+	* Mozilla/5.0 (Macintosh; Intel Mac OS X 10.7; rv:15.0) **Gecko/15.0** Firefox/15.0
+	* Mozilla/5.0 (X11; Linux i686; rv:15.0) **Gecko/15.0** Firefox/15.0
+
+
+
 ## <a name="firefox15"/> Firefox 15 (2012/08/28)
 
 * ？？？ Persona: [Firefox へのサインイン (BrowserIDサポートの組み込み)](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)
 * ？？？ Apps In The Cloud
 
-* Startup: [セッション復元の高速化](https://bugzilla.mozilla.org/show_bug.cgi?id=744934) ？
+* Startup:
+	* [セッション復元の高速化](https://bugzilla.mozilla.org/show_bug.cgi?id=744934) ？
+* Silent Update:
+	* [バックグラウンドアップデートに対応](https://bugzilla.mozilla.org/show_bug.cgi?id=307181) - これでサイレントアップデート化完了？、但し今のところデフォルト無効
 
 * [設定画面をタブで表示する](http://msujaws.wordpress.com/2012/05/10/in-content-preferences-are-now-available-in-firefox-nightly/) - [デフォルト有効化](https://bugzilla.mozilla.org/show_bug.cgi?id=738797) されるまでは `browser.preferences.inContent=true` 設定が必要
 
@@ -70,20 +80,12 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 	* 新しいタブページ用の[ページサムネイル生成は選択しているタブに限定](https://bugzilla.mozilla.org/show_bug.cgi?id=744152) - 一方でタイムアウト時間は 2s -> 1s に短縮
 
 * Memory:
-	* ？？？[Incremental GC](https://bugzilla.mozilla.org/show_bug.cgi?id=735099) - [Fx13 で実装された](https://bugzilla.mozilla.org/show_bug.cgi?id=641025)がすぐ[バックアウトされた](https://bugzilla.mozilla.org/show_bug.cgi?id=734946)
+	* [Incremental GC](https://bugzilla.mozilla.org/show_bug.cgi?id=735099) - [Fx13 で投入された](https://bugzilla.mozilla.org/show_bug.cgi?id=641025)がすぐ[バックアウトされていた](https://bugzilla.mozilla.org/show_bug.cgi?id=734946)
 
-* ？？？ Locationbar: [ブックマークもインライン自動補完の対象に含める](https://bugzilla.mozilla.org/show_bug.cgi?id=731560)
-* ？？？ [`keyword.url` をカスタマイズしている状態でキーワード検索すると、検索サービスをデフォルトに戻すか確認する通知バーを表示](https://bugzilla.mozilla.org/show_bug.cgi?id=718088) - アドオンやマルウェアなどでユーザが意図せず変えられてしまっているケースがあるため -> Fx13 に入ったがバックアウトされた
-
-* Codec: [Opus Codec](http://opus-codec.org/) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674225) - media.opus.enabled=true で有効化？
+* Codec:
+	* [Opus Codec](http://opus-codec.org/) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674225) - media.opus.enabled=true で有効化？
 
 * Accessibility: [Mac で Voice Over の基本サポート](http://www.marcozehe.de/2012/04/30/initial-voiceover-support-now-in-firefox-nightly-builds-for-mac-os-x/)
-
-* UserAgent: 
-	* デスクトップ版でも [Gecko/<date> を Gecko/<version> に変更](https://bugzilla.mozilla.org/show_bug.cgi?id=588909) - Android には Fennec 11 で導入済み
-	* Mozilla/5.0 (Windows NT 6.1; rv:15.0) **Gecko/15.0** Firefox/15.0
-	* Mozilla/5.0 (Macintosh; Intel Mac OS X 10.7; rv:15.0) **Gecko/15.0** Firefox/15.0
-	* Mozilla/5.0 (X11; Linux i686; rv:15.0) **Gecko/15.0** Firefox/15.0
 
 * WebDev:
 	* [TypedArray の DataView](https://developer.mozilla.org/en/JavaScript_typed_arrays/DataView) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=575688)
@@ -91,11 +93,20 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 	* getModifierState() - [KeyboardEvent](https://bugzilla.mozilla.org/show_bug.cgi?id=630811) & [MouseEvent](https://bugzilla.mozilla.org/show_bug.cgi?id=731878) by masayuki
 	* [Unicode 仕様通りの text-transform サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=744357) - 以前はドイツ語の ß->SS だけだった
 
-* WebAPI:
-	* [近接センサー (device proximity)](https://bugzilla.mozilla.org/show_bug.cgi?id=738131)
+* DevTools:
+	* [**レスポンシブモード**を搭載](https://bugzilla.mozilla.org/show_bug.cgi?id=749628)
+	* インスペクタに[**レイアウトビュー**を追加](https://bugzilla.mozilla.org/show_bug.cgi?id=683954) - Fx14 からデフォルトオフで入っていた
 
+* WebAPI:
+	* [**近接センサー** (device proximity)](https://bugzilla.mozilla.org/show_bug.cgi?id=738131)
+	* [**光センサー**](https://bugzilla.mozilla.org/show_bug.cgi?id=738465)
+	* [**MediaStorage** API](https://bugzilla.mozilla.org/show_bug.cgi?id=717103)
+
+* JavaScript:
+	* [ECMA Harmony の**関数デフォルトパラメータ**](https://bugzilla.mozilla.org/show_bug.cgi?id=757676)
 * Kilimanjaro:
 	* ？？？ Android Apps: Native Install https://bugzilla.mozilla.org/show_bug.cgi?id=738546
+	* [B2G で H.264/MP3 のハードウェアでコード対応](https://bugzilla.mozilla.org/show_bug.cgi?id=714408) - [解説](http://www.bluishcoder.co.nz/2012/06/02/h264-aac-mp3-support-for-b2g.html)
 
 
 
@@ -110,48 +121,56 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 
 **NativeUI 版最初のリリース**
 
-* Apps: [デスクトップに Web アプリをインストール(chromeless runtime)](https://bugzilla.mozilla.org/show_bug.cgi?id=737571) - [Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=739636), [Windows](https://bugzilla.mozilla.org/show_bug.cgi?id=731541)
+* Apps:
+	* [**デスクトップに Web アプリをインストール** (chromeless runtime)](https://bugzilla.mozilla.org/show_bug.cgi?id=737571) - [Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=739636), [Windows](https://bugzilla.mozilla.org/show_bug.cgi?id=731541)
 
 * ブラウザ組み込みの安全なリーダとして [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
 * Lion (OS X 10.7): [フルスクリーン機能をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=639705)
 * [ダウンロードマネージャがパネルに](https://bugzilla.mozilla.org/show_bug.cgi?id=564934)
 * Migration: [Safari のデータインポート刷新](https://bugzilla.mozilla.org/show_bug.cgi?id=710259) JS ベースになったと同時に引き継がれる設定なども増えた
 * Locationbar:
-	* [**URL のインライン自動補完**](https://bugzilla.mozilla.org/show_bug.cgi?id=566489) - [ユーザが入力した URL だけが補完対象](https://bugzilla.mozilla.org/show_bug.cgi?id=720258)
+	* [**URL のインライン自動補完**](https://bugzilla.mozilla.org/show_bug.cgi?id=566489) - [ユーザが入力した URL だけが補完対象](https://bugzilla.mozilla.org/show_bug.cgi?id=720258) - [ユーザが以前入力したものでなければ、ブックマークも補完対象外](https://bugzilla.mozilla.org/show_bug.cgi?id=731560)
+	* [HTTP, HTTP/SSL mixed, SSL, EV SSL に応じたロケーションバーデザインの変更(Site Identity Update)](http://msujaws.wordpress.com/2012/04/23/an-update-to-site-identity-in-desktop-firefox/) - **ロケーションバーへの favicon 表示を廃止し、接続の種類に応じたアイコンに変更**、[HTTP/SSL mixed content でのアイコン変更](https://bugzilla.mozilla.org/show_bug.cgi?id=747090)、背景色なし、文字色変更
 
 * Privacy:
 	* [**Google で HTTPS を利用**](https://bugzilla.mozilla.org/show_bug.cgi?id=633773) - HTTPS だと検索キーワードが Google 以外に知られることがなくなる。HTTPS で検索しても http://www.google... トラッキングリンクが使われることで Referer ヘッダは送信されるが、検索キーワードのクエリ文字列は q= のように含まれないようになる。
 
-* Plugins: [Click to Play に対応。有効にするには plugins.click_to_play=true とする](http://msujaws.wordpress.com/2012/04/11/opting-in-to-plugins-in-firefox/)
+* Plugins:
+	* [**Click to Play** に対応。有効にするには plugins.click_to_play=true とする](http://msujaws.wordpress.com/2012/04/11/opting-in-to-plugins-in-firefox/)
 	* [Click to Play はサイト毎の設定も可能に](http://msujaws.wordpress.com/2012/04/20/site-specific-permissions-for-firefox-opt-in-plugins/)
 
 * [Linux で環境変数 $LANG に応じてスペルチェック辞書を選択](https://bugzilla.mozilla.org/show_bug.cgi?id=746148) - 現ロケールのが見つからなかった場合、en-US の前に $LANG を探すという挙動
 
-* Network: [HTTP Status 308 (Permanent Redirect) をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=714302)
+* Network:
+	* [HTTP Status 308 (Permanent Redirect) をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=714302)
 	* [CSP の report-uri でリダイレクトを認めない](https://bugzilla.mozilla.org/show_bug.cgi?id=650386)
 
 * Perf:
 	* [サムネイル画像の生成は選択タブだけに](https://bugzilla.mozilla.org/show_bug.cgi?id=744152)
 
 * WebDev: 
-	* [Pointer Lock API](https://developer.mozilla.org/en/API/Pointer_Lock_API) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=633602)
+	* [**Pointer Lock API**](https://developer.mozilla.org/en/API/Pointer_Lock_API) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=633602)
 	* [`border-image` を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995) - Fx12 に導入後バックアウトされていた
+	* [**High Resolusion Time**](http://www.w3.org/TR/hr-time/) の [window.performance.now() をサポート](devtools.layoutview.enabled)
 
 * DevTools:
 	* [インスペクタツールバーのデザイン改善](https://bugzilla.mozilla.org/show_bug.cgi?id=717922) - HTML ボタンがアイコンに、パンくずリストの表示周りを変更
 	* Inspector の UI 改善 - 要素選択時に 要素名#id.class を表示する吹き出しの左右に再選択ボタンとメニューボタンが追加された。メニューには inner/outerHTML のコピー、ノードの削除、疑似クラスロックが含まれる(右クリックメニューでの疑似クラスロックは廃止)
-	* Inspector に[レイアウトビューが搭載](https://bugzilla.mozilla.org/show_bug.cgi?id=683954) - デフォルトオフだが devtools.layoutview.enabled=true にすると利用可能
+	* Inspector に[レイアウトビューを搭載](https://bugzilla.mozilla.org/show_bug.cgi?id=683954) - デフォルトオフだが devtools.layoutview.enabled=true にすると利用可能
 	* [Marionette が B2G からマージ](https://bugzilla.mozilla.org/show_bug.cgi?id=712643) - デフォルトのビルドでは無効
 
-* Android WebAPI: [Screen Orientation API のサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=673922) - [縦横方向のロック](https://bugzilla.mozilla.org/show_bug.cgi?id=740188) と [それ以外](https://bugzilla.mozilla.org/show_bug.cgi?id=720794)
-* Android WebTools: [Remote Debugger サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=739966)
+* Android WebAPI:
+	* [Screen Orientation API のサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=673922) - [縦横方向のロック](https://bugzilla.mozilla.org/show_bug.cgi?id=740188) と [それ以外](https://bugzilla.mozilla.org/show_bug.cgi?id=720794)
+* Android WebTools:
+	* [Remote Debugger サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=739966)
 
 * NativeUI:
 	* Maple ブランチで開発されていた [Off-Main-Thread-Compsiting (OMTC, GL-layers) をマージ](https://bugzilla.mozilla.org/show_bug.cgi?id=725095) 
 	* Tegra 2 の Android 2.3 端末では [Flash 無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=703056)
+	* WebGL 動作しない
 
 * B2G:
-	* [WebContacts (Contacts+, `mozContact`)](https://wiki.mozilla.org/WebAPI/ContactsAPI) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674720)
+	* [**WebContacts** (Contacts+, `mozContact`)](https://wiki.mozilla.org/WebAPI/ContactsAPI) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674720)
 
 
 
@@ -217,7 +236,7 @@ https://hacks.mozilla.org/2012/05/getting-snappy-performance-optimisations-in-fi
 	* [`background-repeat`](https://developer.mozilla.org/en/CSS/background-repeat) で [X/Y 方向別の値を指定する 2-value syntax をサポート](https://developer.mozilla.org/en/CSS/background-repeat)
 	* [`background-position`](https://developer.mozilla.org/en/CSS/background-position) で [左上以外の角からの位置を指定可能な 4-value syntac をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=522607)
 	* [`border-radius*`](https://developer.mozilla.org/en/CSS/border-radius) と `box-shadow` は[接頭辞ありのサポート終了](https://bugzilla.mozilla.org/show_bug.cgi?id=693510)
-	* [Blob.mozSlice() の接頭辞削除して Blob.slice() へ](https://bugzilla.mozilla.org/show_bug.cgi?id=725289)
+	* [Blob.mozSlice() の接頭辞削除して Blob.slice() へ](https://bugzilla.mozilla.org/show_bug.cgi?id=725289) - 結局 [Blob.mozSlice() も deprecated だが暫く存続することに](https://bugzilla.mozilla.org/show_bug.cgi?id=757284)
 	* [Blob](http://dev.w3.org/2006/webapi/FileAPI/#blob) を[コンストラクタとしても利用可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=721569)
 	* [`Node.cloneNode` の引数を省略可能に(デフォルト true なので注意)](https://bugzilla.mozilla.org/show_bug.cgi?id=698381)
 
@@ -742,15 +761,36 @@ https://developer.mozilla.org/ja/Firefox_3_for_developers
 https://developer.mozilla.org/ja/Updating_web_applications_for_Firefox_3  
 https://developer.mozilla.org/ja/Updating_extensions_for_Firefox_3  
 https://developer.mozilla.org/ja/New_in_JavaScript_1.8  
+http://level.s69.xrea.com/mozilla/index.cgi?id=20080211_Firefox3  
+http://level.s69.xrea.com/mozilla/index.cgi?id=Firefox30new  
 
 * CodeName: Gran Paradiso
 * Design: テーマ刷新
 * ロケーションバー: 大きい戻るボタン, EVSSLで運営者表示
+* Usability:
+	* フルページズーム
+	* スペルチェックを [MySpell から HunSpell へ](https://bugzilla.mozilla.org/show_bug.cgi?id=319778)
+	* [検索プラグインへのスマートキーワード設定](https://bugzilla.mozilla.org/show_bug.cgi?id=378553)
+* Security:
+	* プラグインのブラックリストをサポート
+	* EV SSL サポート
+	* SSL 証明書 OSCP プロトコル
+	* [Camellia 暗号化のサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=361025) - NTT が開発した暗号化、[RFC4132](http://www.ietf.org/rfc/rfc4132.txt) - [解説記事](http://itpro.nikkeibp.co.jp/article/NEWS/20070905/281204/), [解説記事](http://internet.watch.impress.co.jp/cda/news/2005/07/20/8483.html)
 
 * \<script> タグはHTML仕様に従って閉じタグ必須となる
-* JavaScript 1.8: 式クロージャ、ジェネレータ式、`Array.reduce()`, `Array.reduceRight()`
+* JavaScript 1.8:
+	* 式クロージャ、ジェネレータ式
+	* `Array.reduce()`, `Array.reduceRight()`
+	* Native JSON
 
-* WebDev: [ICC Color Profile 対応](http://bholley.wordpress.com/2008/09/12/so-many-colors/) (ICCv4 まで、ただし遅いのでデフォルトオフ)
+* WebDev:
+	* [オフライン機能のサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=367447)
+	* [rbga, hsla による半透明色のサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=147017)
+	* [APNG サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=257197#c102)
+	* [ICC Color Profile 対応](http://bholley.wordpress.com/2008/09/12/so-many-colors/) (ICCv4 まで、ただし遅いのでデフォルトオフ)
+	* [Microformat サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=384186)
+	* DOM Inspector は拡張機能として分離
+	* [サーバ毎や全体の同時接続数を増やした](https://bugzilla.mozilla.org/show_bug.cgi?id=423377)
 
 
 

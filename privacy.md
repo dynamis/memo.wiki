@@ -59,6 +59,7 @@ FTCの管理するレジストリに電話番号を登録しておけば勧誘�
 
 * 2012/02/23	米ホワイトハウスが Consumer Privacy Bill of Rights（消費者プライバシー権利章典）の草案を公開 - [解説記事](http://internet.watch.impress.co.jp/docs/news/20120224_514376.html)
 	* 米政府はオンラインにおける消費者のプライバシー保護を目的とした新法案「Consumer Privacy Bill of Rights（消費者プライバシー権利章典）」を発表している。この法案は消費者が自分の個人情報を自分で管理できるようにすることを目指したもの。ただし、米GoogleやFacebookなどのインターネット関連企業には自主規制を求めるにとどまっている。
+	* [MS の反応](http://blogs.technet.com/b/microsoft_on_the_issues/archive/2012/02/23/white-house-announcement-sets-course-for-privacy.aspx)
 
 * 2012/02/23	[Google も DNT の業界サポートを歓迎](http://googlepublicpolicy.blogspot.jp/2012/02/google-welcomes-broad-industry.html)
 	* Chrome でのサポートも表明したが、この時点では具体的に何もしていない
@@ -79,9 +80,19 @@ FTCの管理するレジストリに電話番号を登録しておけば勧誘�
 
 * 2012/05/17 [Twitter が DNT に対応](http://blog.jp.twitter.com/2012/05/blog-post_18.html)
 	* Twitter ボタンやウィジェット掲載サイトの履歴をベースとした「おすすめユーザのカスタマイズ」を無効化
+	* [Tracking オプトアウト Twitter ボタンの設定も可能](https://dev.twitter.com/docs/tweet-button#optout)
 
 * 2012/05/19	[Linux GNOME 標準ブラウザ Epiphany も DNT サポート](http://blogs.gnome.org/xan/2012/05/19/do-not-track-support-in-epiphany/)
 
+* 2012/05/31	[IE10 では DNT:1 をデフォルト送信すると発表](http://blogs.technet.com/b/microsoft_on_the_issues/archive/2012/05/31/advancing-consumer-trust-and-privacy-internet-explorer-in-windows-8.aspx)
+	* [ユーザによる意思を表すという DNT の基本に反すると Mozilla は反対](http://blog.mozilla.org/privacy/2012/05/31/do-not-track-its-the-users-voice-that-matters/)
+	* [当然広告業界団体 DAA も反対](http://www.businesswire.com/news/home/20120531006914/en/Digital-Advertising-Alliance-DAA-Comments-Microsoft-Decision)
+
+* 2012/06/03	[Piwik 1.8 が DNT ヘッダを受け取るとユーザ追跡しない機能をデフォルトオンで搭載](http://piwik.org/blog/2012/06/piwik-1-8-release-new-features-screenshots-overview/)
+
+
+
+http://www.businesswire.com/news/home/20120531006914/en/Digital-Advertising-Alliance-DAA-Comments-Microsoft-Decision
 
 
 ## 過去の事例

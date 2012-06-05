@@ -12,6 +12,7 @@
 * 審査: スタッフによる審査が必須。競合サービスアプリの排除や SDK 利用規約による制限あり
 	* 国内の音楽配信事業者は「アップルに何度、自社の音楽配信アプリを申請しても許可が下りない」 - 日経産業新聞 2012/02/22
 	* 毎年クリスマスシーズン直前になるとアプリ出品を締め切ってしまう
+	* 2010年 インタープリタ不可という規約により [Scratch アプリも削除](http://mobilewikiserver.com/Scratch.html)、その後ローカルファイルのインタープリタは許可されたがソースのダウンロードは不可のまま
 
 * 取引: 日本国内の売り上げは日本国内法人 iTunes KK が代理店として販売代行(代理店経由販売)
 * 表示価格: 税込み価格
@@ -23,6 +24,7 @@
 ## Google - [Google Play](https://play.google.com/store) (旧 Android Market)
 * 販売手数料: [30%](https://support.google.com/androidmarket/developer/bin/answer.py?hl=ja&answer=112622&topic=15867&ctx=topic)
 * アプリ内課金手数料: [30%](https://support.google.com/androidmarket/developer/bin/answer.py?hl=ja&answer=1153481)
+* アプリ内定期課金手数料: [30%](http://developer.android.com/guide/market/billing/billing_subscriptions.html) - Subscription
 * 認証手段: Google アカウント
 * 決済手段: Google Wallet
 	* クレジットカードまたはキャリア決済
