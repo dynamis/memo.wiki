@@ -45,7 +45,7 @@ New: VisualC++2010 に切り替え
 ## Mac OS X Lion
 Kraken 1.1: 5238.9ms http://bit.ly/KP4sLg  
 SunSpider 0.9.1 x50: 237.8ms http://bit.ly/Mi6LTm  
-V8 Bench v6: **4186**  
+**V8 Bench v6: 4186**  
 Spinning Balls: 8000/320 17(max = 99) ms 3412 frames Score 51  
 FishBowl: 9fps@5, 8fps@10, 8fps@25  
 WebVizBench: 3120 - 5.57fps  
@@ -54,7 +54,7 @@ Peacekeeper (new): 1317 http://bit.ly/Kh8ZDW
 GUIMark2 - Vector Charting: 22.4fps  
 GUIMark2 - Text Column: 20.75  
 Asteroids: 1489 - 32fps  
-JS Linux: **4.808s**  
+**JS Linux: 4.808s**  
 
 ## Windows 7
 
