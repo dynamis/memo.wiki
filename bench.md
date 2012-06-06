@@ -4,13 +4,12 @@ Macbook Air 2010 (MacBookAir3,2)
 CPU: 2.13GHz Intel Core 2 Duo  
 Memory: 4GB 1067 MHz DDR3  
 GPU: NVIDIA GeForce 320M 256MB  
+Display: 1440x900  
 
 # Windows 7
-Window Size: 1024x768  
 WebGL@Win: Google Inc. -- ANGLE (NVIDIA GeForce 320M) -- OpenGL ES 2.0  
 
 # Mac OS X Lion
-Window Size: 1440x900
 WebGL@Mac: NVIDIA Corporation -- NVIDIA GeForce 320M OpenGL Engine -- 2.1 NVIDIA-7.18.11  
 
 
