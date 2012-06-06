@@ -96,7 +96,6 @@ JS Linux:
 
 
 # Firefox 11:
-
 ## Mac OS X Lion:
 Kraken 1.1: 5400.6ms http://bit.ly/zaUOVA   
 SunSpider 0.9.1 x50: 248.2ms http://bit.ly/wf9oU1   
@@ -110,6 +109,8 @@ Asteroids: 790 - 17fps
 JS Linux: 12.436s  
 
 ## Windows 7
+Window Size: 1024x768  
+
 Kraken 1.1: 4892.4ms http://bit.ly/wdMbNZ  
 SunSpider 0.9.1 x50: 258.6ms http://bit.ly/z1sCXN  
 V8 Bench v6: 4468  
