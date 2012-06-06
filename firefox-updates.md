@@ -62,6 +62,9 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 	* Mozilla/5.0 (Macintosh; Intel Mac OS X 10.7; rv:15.0) **Gecko/15.0** Firefox/15.0
 	* Mozilla/5.0 (X11; Linux i686; rv:15.0) **Gecko/15.0** Firefox/15.0
 
+* Kilimanjaro:
+	* ？？？ Android Apps: Native Install https://bugzilla.mozilla.org/show_bug.cgi?id=738546
+
 
 
 ## <a name="firefox15"/> Firefox 15 (2012/08/28)
@@ -76,13 +79,15 @@ https://developer.mozilla.org/en/Firefox_15_for_developers
 
 * Perf:
 	* [**Chrome から Content へのメモリリークが不可能に**](http://blog.kylehuey.com/post/21892343371/fixing-the-memory-leak) - [bug 695480](https://bugzilla.mozilla.org/show_bug.cgi?id=695480) - 閉じたページのオブジェクトが解放されない問題のかなりのケースが解決
+	* **JavaScript PGO ビルド**
+	* **Content でも Azure**
 	* [**画像のレイヤーを分離して GPU で拡大縮小処理**](https://bugzilla.mozilla.org/show_bug.cgi?id=650988) - [単純な背景画像についても同様](https://bugzilla.mozilla.org/show_bug.cgi?id=750172)
 	* [画像拡大縮小時の linear vs nearest の選択も賢くなった](https://bugzilla.mozilla.org/show_bug.cgi?id=750598)
 	* [角丸ビデオでも GPU アクセラレーション有効に](https://bugzilla.mozilla.org/show_bug.cgi?id=716439)
 	* 新しいタブページ用の[ページサムネイル生成は選択しているタブに限定](https://bugzilla.mozilla.org/show_bug.cgi?id=744152) - 一方でタイムアウト時間は 2s -> 1s に短縮
 
 * Memory:
-	* [Incremental GC](https://bugzilla.mozilla.org/show_bug.cgi?id=735099) - [Fx13 で投入された](https://bugzilla.mozilla.org/show_bug.cgi?id=641025)がすぐ[バックアウトされていた](https://bugzilla.mozilla.org/show_bug.cgi?id=734946)
+	* [Incremental GC](https://bugzilla.mozilla.org/show_bug.cgi?id=735099) - [Fx13 で投入された](https://bugzilla.mozilla.org/show_bug.cgi?id=641025)がすぐ[バックアウトされていた](https://bugzilla.mozilla.org/show_bug.cgi?id=734946) about:support で表示されるのはバイナリアドオンのために無効化されているかどうかであって、[設定で無効化されているケースでも Incremental GC: 1 となる](https://bugzilla.mozilla.org/show_bug.cgi?id=734946#c10)
 
 * Codec:
 	* [Opus Codec](http://opus-codec.org/) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674225) - media.opus.enabled=true で有効化？
@@ -110,7 +115,6 @@ https://developer.mozilla.org/en/Firefox_15_for_developers
 * JavaScript:
 	* [ECMA Harmony の**関数デフォルトパラメータ**](https://bugzilla.mozilla.org/show_bug.cgi?id=757676)
 * Kilimanjaro:
-	* ？？？ Android Apps: Native Install https://bugzilla.mozilla.org/show_bug.cgi?id=738546
 	* [B2G で H.264/MP3 のハードウェアでコード対応](https://bugzilla.mozilla.org/show_bug.cgi?id=714408) - [解説](http://www.bluishcoder.co.nz/2012/06/02/h264-aac-mp3-support-for-b2g.html)
 
 
@@ -212,14 +216,15 @@ https://hacks.mozilla.org/2012/05/getting-snappy-performance-optimisations-in-fi
 	* [CSS 子孫セレクタについて一部短絡処理で高速化](https://bugzilla.mozilla.org/show_bug.cgi?id=705877)
 	* [ライブブックマークをオンデマンドな非同期処理に](https://bugzilla.mozilla.org/show_bug.cgi?id=613588)
 
-* Memory: [3分以上使用していないプラグインをアンロード](https://bugzilla.mozilla.org/show_bug.cgi?id=501485)
+* Memory:
+	* [3分以上使用していないプラグインをアンロード](https://bugzilla.mozilla.org/show_bug.cgi?id=501485)
 
 * Network:
 	* [**SPDY デフォルト有効に**](https://bugzilla.mozilla.org/show_bug.cgi?id=724563) - Fx11 からデフォルトオフで導入
 	* [Workers でも XMLHttpRequest のタイムアウトに対応](https://bugzilla.mozilla.org/show_bug.cgi?id=498998)
 	* [XMLHttpRequest の data URL で `content-type` ヘッダも利用可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=727530)
 
-* DevTools: 
+* [DevTools](http://hacks.mozilla.org/2012/03/firefox-aurora-13-developer-tools-updates/): 
 	* [インスペクタで要素名の吹き出しの右クリックメニューにクラスロックが追加](https://bugzilla.mozilla.org/show_bug.cgi?id=707740)
 	* Style Inspector (インスペクタのスタイルペイン)で[スタイルを右クリックしてコピーできるようになった](https://bugzilla.mozilla.org/show_bug.cgi?id=703643)
 	* Style Inspector で**不正なルールは警告アイコン**が付くようになった
@@ -249,7 +254,7 @@ https://hacks.mozilla.org/2012/05/getting-snappy-performance-optimisations-in-fi
 
 * Harmoney:
 	* [**for-of ループ**をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=699565)
-	* [ECMA Harmony の **simple map/set**](https://bugzilla.mozilla.org/show_bug.cgi?id=697479) - 12 の Nightly で実装されたが[12 Beta で無効化された](https://bugzilla.mozilla.org/show_bug.cgi?id=723219)。13 Beta でも無効化されそう。
+	* [ECMA Harmony の **simple map/set**](https://bugzilla.mozilla.org/show_bug.cgi?id=697479) - 12 の Nightly で実装されたが[12 Beta で無効化された](https://bugzilla.mozilla.org/show_bug.cgi?id=723219)
 
 * ExtDev: [**バイナリコンポーネントで ASLR 必須に**](http://blog.kylehuey.com/post/18120485831/address-space-layout-randomization-now-mandatory-for)
 
@@ -281,7 +286,8 @@ http://hacks.mozilla.org/2012/02/aurora-12-is-out-improvements-and-updated-devel
 
 * Network: [XMLHttpRequest でも data URL が利用可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=702820) - Fx10 で Workers の Data URL 許したのでこちらも
 
-* DevTools: [**ソースコードに行番号表示**](https://bugzilla.mozilla.org/show_bug.cgi?id=246620)
+* [DevTools](http://hacks.mozilla.org/2012/02/aurora-12-is-out-improvements-and-updated-developer-tools/):
+	* [**ソースコードに行番号表示**](https://bugzilla.mozilla.org/show_bug.cgi?id=246620)
 	* Web Console: [**コンソールを開く前の `console.log()` も記録**され開いたときに表示]
 	* Web Soncole で補完対象がない時にタブキー押してもフォーカス移動せず no result メッセージを表示
 
@@ -343,7 +349,7 @@ https://dev.mozilla.jp/2012/02/firefox11/
 	* (ESR12+のUA) Mozilla/5.0 (Android; **Mobile**; rv:10.0.4) **Gecko/10.0.4** Firefox/10.0.4 **Fennec/10.0.4**
 	* (以前のUA) Mozilla/5.0 (Android; **Linux armv7l**; rv:10.0) **Gecko/20100101** Firefox/10.0 **Fennec/10.0**
 
-* Devtools:
+* [Devtools](http://hacks.mozilla.org/2011/12/new-developer-tools-in-firefox-11-aurora/):
 	* [**Style Editor**](https://bugzilla.mozilla.org/show_bug.cgi?id=583041)
 	* [**Tilt** (インスペクタの 3D ボタンで起動)](https://bugzilla.mozilla.org/show_bug.cgi?id=689920)
 	* [ソース表示のパーサを HTML5 Parserに](http://hsivonen.iki.fi/view-source/)
@@ -421,7 +427,8 @@ http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/
 * Startup: [終了時にアップデート](https://bugzilla.mozilla.org/show_bug.cgi?id=307181)
 * Snappy: [応答性プロファイラ導入](https://developer.mozilla.org/en/Performance/Profiling_with_the_Built-in_Profiler)
 
-* DevTools: **インスペクタを搭載**
+* [DevTools](http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/):
+	* **インスペクタを搭載**
 	* [Highlighter](https://wiki.mozilla.org/DevTools/Features/Highlighter
 	* [CSS Rules View](https://wiki.mozilla.org/DevTools/Features/RulesView)
 	* [Style Inspector](https://wiki.mozilla.org/DevTools/Features/StyleInspector) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=582596)

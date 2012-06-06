@@ -1,10 +1,16 @@
-### ベンチ実行環境
+## ベンチ実行環境
+### Hardware
 Macbook Air 2010 (MacBookAir3,2)  
 CPU: 2.13GHz Intel Core 2 Duo  
 Memory: 4GB 1067 MHz DDR3  
 GPU: NVIDIA GeForce 320M 256MB  
+
+# Windows 7
 Window Size: 1024x768  
 WebGL@Win: Google Inc. -- ANGLE (NVIDIA GeForce 320M) -- OpenGL ES 2.0  
+
+# Mac OS X Lion
+Window Size: 1440x900
 WebGL@Mac: NVIDIA Corporation -- NVIDIA GeForce 320M OpenGL Engine -- 2.1 NVIDIA-7.18.11  
 
 
@@ -20,6 +26,7 @@ WebGL@Mac: NVIDIA Corporation -- NVIDIA GeForce 320M OpenGL Engine -- 2.1 NVIDIA
 
 ## <a name="js"/>JavaScript Bench
 Kraken 1.1: http://krakenbenchmark.mozilla.org/  
+Kraken 1.1 mirror: http://kraken-mirror.googlecode.com/svn/trunk/kraken/hosted/index.html  
 SunSpider 0.9.1: http://www2.webkit.org/perf/sunspider/sunspider.html   
 SunSpider 0.9.1x50: http://sunspider-mod.googlecode.com/svn/data/hosted/sunspider.html   
 V8 Bench v7: http://v8.googlecode.com/svn/data/benchmarks/v7/run.html   
@@ -64,9 +71,9 @@ PerfMarks: https://github.com/sibblingz/PerfMarks
 
 
 ## <a name="mobile"/>Mobile Bench
-IE9 Test Drive: http://ie.microsoft.com/testdrive/mobile/
-FishIE Tank: http://ie.microsoft.com/testdrive/mobile/Performance/FishIETank/Default.html
-Speed Reading: http://ie.microsoft.com/testdrive/mobile/Performance/SpeedReading/Default.html
+IE9 Test Drive: http://ie.microsoft.com/testdrive/mobile/  
+FishIE Tank: http://ie.microsoft.com/testdrive/mobile/Performance/FishIETank/Default.html  
+Speed Reading: http://ie.microsoft.com/testdrive/mobile/Performance/SpeedReading/Default.html  
 GUIMark3 - Bitmap: http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap.html  
 GUIMark3 - Vector: http://www.craftymind.com/factory/guimark3/vector/GM3_JS_Vector.html  
 GUIMark3 - Compute: http://www.craftymind.com/factory/guimark3/compute/GM3_JS_Compute.html  
@@ -74,7 +81,8 @@ GUIMark3 - Compute: http://www.craftymind.com/factory/guimark3/compute/GM3_JS_Co
 
 
 ## <a name="memory"/>Memory Bench
-Firefox のメモリ使用量は about:memory でチェック   
+Firefox のメモリ使用量は about:memory でチェック  
+
 Tools for MemShrink: https://bugzilla.mozilla.org/show_bug.cgi?id=640791   
 Membuster: http://m8y.org/tmp/membuster.html https://bugzilla.mozilla.org/show_bug.cgi?id=631705   
 MemBench: http://gregor-wagner.com/tmp/mem   
