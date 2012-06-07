@@ -65,6 +65,8 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 * Kilimanjaro:
 	* ？？？ Android Apps: Native Install https://bugzilla.mozilla.org/show_bug.cgi?id=738546
 
+* ？？？[ダウンロードマネージャがパネルに](https://bugzilla.mozilla.org/show_bug.cgi?id=564934) - 最初 Fx14 で実装されたが当面 Nightly だけに
+
 
 
 ## <a name="firefox15"/> Firefox 15 (2012/08/28)
@@ -132,13 +134,13 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 **NativeUI 版最初のリリース**
 
 * Apps:
-	* [**デスクトップに Web アプリをインストール** (chromeless runtime)](https://bugzilla.mozilla.org/show_bug.cgi?id=737571) - [Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=739636), [Windows](https://bugzilla.mozilla.org/show_bug.cgi?id=731541)
+	* [**デスクトップに Web アプリをインストール** (chromeless runtime)](https://bugzilla.mozilla.org/show_bug.cgi?id=737571) - [Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=739636), [Windows](https://bugzilla.mozilla.org/show_bug.cgi?id=731541) - ただし Mozilla Marketplace では当面 Nightly でだけインストールボタンを有効化
 
 * ブラウザ組み込みの安全なリーダとして [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
 * Lion (OS X 10.7):
 	* [**フルスクリーン機能をサポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=639705)
-* [ダウンロードマネージャがパネルに](https://bugzilla.mozilla.org/show_bug.cgi?id=564934)
-* Migration: [Safari のデータインポート刷新](https://bugzilla.mozilla.org/show_bug.cgi?id=710259) JS ベースになったと同時に引き継がれる設定なども増えた
+* Migration:
+	* [Safari のデータインポート刷新](https://bugzilla.mozilla.org/show_bug.cgi?id=710259) JS ベースになったと同時に引き継がれる設定なども増えた
 * Locationbar:
 	* [**URL のインライン自動補完**](https://bugzilla.mozilla.org/show_bug.cgi?id=566489) - [ユーザが入力した URL だけが補完対象](https://bugzilla.mozilla.org/show_bug.cgi?id=720258) - [ユーザが以前入力したものでなければ、ブックマークも補完対象外](https://bugzilla.mozilla.org/show_bug.cgi?id=731560)
 	* [HTTP, HTTP/SSL mixed, SSL, EV SSL に応じたロケーションバーデザインの変更(Site Identity Update)](http://msujaws.wordpress.com/2012/04/23/an-update-to-site-identity-in-desktop-firefox/) - **ロケーションバーへの favicon 表示を廃止し、接続の種類に応じたアイコンに変更**、[HTTP/SSL mixed content でのアイコン変更](https://bugzilla.mozilla.org/show_bug.cgi?id=747090)、背景色なし、文字色変更
