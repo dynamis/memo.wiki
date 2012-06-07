@@ -102,6 +102,7 @@ https://developer.mozilla.org/en/Firefox_15_for_developers
 	* [form/file のアップロードでファイルの種類を指定する accept 属性をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=377624)
 	* getModifierState() - [KeyboardEvent](https://bugzilla.mozilla.org/show_bug.cgi?id=630811) & [MouseEvent](https://bugzilla.mozilla.org/show_bug.cgi?id=731878) by masayuki
 	* [Unicode 仕様通りの text-transform サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=744357) - 以前はドイツ語の ß->SS だけだった
+	* [**High Resolusion Time**](http://www.w3.org/TR/hr-time/) の [window.performance.now() をサポート](https://bugzilla.mozilla.org/show_bug.cgi/showdependencytree.cgi?id=539095)
 
 * DevTools:
 	* [**レスポンシブモード**を搭載](https://bugzilla.mozilla.org/show_bug.cgi?id=749628)
@@ -134,7 +135,8 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 	* [**デスクトップに Web アプリをインストール** (chromeless runtime)](https://bugzilla.mozilla.org/show_bug.cgi?id=737571) - [Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=739636), [Windows](https://bugzilla.mozilla.org/show_bug.cgi?id=731541)
 
 * ブラウザ組み込みの安全なリーダとして [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
-* Lion (OS X 10.7): [フルスクリーン機能をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=639705)
+* Lion (OS X 10.7):
+	* [**フルスクリーン機能をサポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=639705)
 * [ダウンロードマネージャがパネルに](https://bugzilla.mozilla.org/show_bug.cgi?id=564934)
 * Migration: [Safari のデータインポート刷新](https://bugzilla.mozilla.org/show_bug.cgi?id=710259) JS ベースになったと同時に引き継がれる設定なども増えた
 * Locationbar:
@@ -160,7 +162,6 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 * WebDev: 
 	* [**Pointer Lock API**](https://developer.mozilla.org/en/API/Pointer_Lock_API) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=633602)
 	* [`border-image` を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995) - Fx12 に導入後バックアウトされていた
-	* [**High Resolusion Time**](http://www.w3.org/TR/hr-time/) の [window.performance.now() をサポート](devtools.layoutview.enabled)
 
 * DevTools:
 	* [インスペクタツールバーのデザイン改善](https://bugzilla.mozilla.org/show_bug.cgi?id=717922) - HTML ボタンがアイコンに、パンくずリストの表示周りを変更
@@ -176,7 +177,7 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 * NativeUI:
 	* Maple ブランチで開発されていた [Off-Main-Thread-Compsiting (OMTC, GL-layers) をマージ](https://bugzilla.mozilla.org/show_bug.cgi?id=725095) 
 	* Tegra 2 の Android 2.3 端末では [Flash 無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=703056)
-	* WebGL 動作しない
+	* WebGL かなり不安定
 
 * B2G:
 	* [**WebContacts** (Contacts+, `mozContact`)](https://wiki.mozilla.org/WebAPI/ContactsAPI) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674720)
