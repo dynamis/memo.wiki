@@ -136,9 +136,9 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 * Apps:
 	* [**デスクトップに Web アプリをインストール** (chromeless runtime)](https://bugzilla.mozilla.org/show_bug.cgi?id=737571) - [Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=739636), [Windows](https://bugzilla.mozilla.org/show_bug.cgi?id=731541) - ただし Mozilla Marketplace では当面 Nightly でだけインストールボタンを有効化
 
-* ブラウザ組み込みの安全なリーダとして [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
 * Lion (OS X 10.7):
 	* [**フルスクリーン機能をサポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=639705)
+* ブラウザ組み込みの安全なリーダとして [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
 * Migration:
 	* [Safari のデータインポート刷新](https://bugzilla.mozilla.org/show_bug.cgi?id=710259) JS ベースになったと同時に引き継がれる設定なども増えた
 * Locationbar:
@@ -163,7 +163,7 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 
 * WebDev: 
 	* [**Pointer Lock API**](https://developer.mozilla.org/en/API/Pointer_Lock_API) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=633602)
-	* [`border-image` を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995) - Fx12 に導入後バックアウトされていた
+	* [`border-image` を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995) - [詳しい解説と活用例](http://dbaron.org/log/20120612-border-image) Fx12 に導入後バックアウトされていた
 
 * DevTools:
 	* [インスペクタツールバーのデザイン改善](https://bugzilla.mozilla.org/show_bug.cgi?id=717922) - HTML ボタンがアイコンに、パンくずリストの表示周りを変更
@@ -197,18 +197,24 @@ https://hacks.mozilla.org/2012/05/getting-snappy-performance-optimisations-in-fi
 
 * [VisualC++2010 への移行に伴い **Windows 2000, XP SP1 のサポート終了**](https://bugzilla.mozilla.org/show_bug.cgi?id=563318) XP SP2 以降のサポートへ - [NewsGroup での告知](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/ab0164a039e425e4)
 
-* Lion (OS X 10.7): [新規ウィンドウを開く時にズームインアニメーション](https://bugzilla.mozilla.org/show_bug.cgi?id=674370)
-
 * Home: **ホームページ下部にメニューが追加** - ダウンロード、履歴、ブックマーク、アドオン、Sync、オプション
 * NewTab: [**新しいタブページ**](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page) によく見るサイトのサムネイルリンクを表示
 	* サムネイルの表示・非表示は右上のボタンでオンオフ切り替え可能
 	* 新規タブに読み込むページは `browser.newtab.url` 設定で指定する。デフォルトは about:newtab
 	* もっと高機能なものが良ければ [New Tab King アドオン](https://addons.mozilla.org/en-US/firefox/addon/new-tab-king/) とか
 	* [開発中のものからデザインの更新もされている](https://bugzilla.mozilla.org/show_bug.cgi?id=729878)
+
+* Lion (OS X 10.7):
+	* [新規ウィンドウを開く時にズームインアニメーション](https://bugzilla.mozilla.org/show_bug.cgi?id=674370)
+* [**スムーズスクロール**をデフォルトオンに](https://bugzilla.mozilla.org/show_bug.cgi?id=198964)
+	* [スムーズスクロールアルゴリズムの改善](https://bugzilla.mozilla.org/show_bug.cgi?id=206438)	
+	* 遅いと感じる人は general.smoothScroll.mouseWheel.durationMaxMS=200, general.smoothScroll.mouseWheel.durationMinMS=100 あたりにすると良い
+
+* [Firefox からのデータインポート](https://bugzilla.mozilla.org/show_bug.cgi?id=273874)
 * [ユーザデータを残して**プロファイルリセット**](https://bugzilla.mozilla.org/show_bug.cgi?id=717070)
+
 * **[起動時の連続クラッシュ(6時間以内)でセーフモード起動](https://bugzilla.mozilla.org/show_bug.cgi?id=294260)**
 * [デスクトップの Open Web Apps API サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=697006)
-* [スムーズスクロールアルゴリズムの改善](https://bugzilla.mozilla.org/show_bug.cgi?id=206438)
 
 * Startup:
 	* [**復元したタブを選択するまで読み込まない設定がデフォルトに**](https://bugzilla.mozilla.org/show_bug.cgi?id=711193) - 設定自体は Fx8 で導入されたもの
@@ -276,7 +282,6 @@ http://hacks.mozilla.org/2012/02/aurora-12-is-out-improvements-and-updated-devel
 * NewTab: 開発中の[新規タブページ](https://bugzilla.mozilla.org/show_bug.cgi?id=455553) がデフォルトオフで搭載
 * UI:
 	* [タブ一覧ボタンはタブが増えてオーバーフローした時にだけ表示](https://bugzilla.mozilla.org/show_bug.cgi?id=714281)
-	* [**スムーズスクロール**をデフォルトオンに](https://bugzilla.mozilla.org/show_bug.cgi?id=198964)
 	* [ダウンロードマネージャに URL をペーストしてダウンロード](https://bugzilla.mozilla.org/show_bug.cgi?id=712421),
 	* [about:memory のツリー折り畳み可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=719335)
 * Perf:

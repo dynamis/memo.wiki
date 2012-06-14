@@ -11,6 +11,10 @@
 * オートスクロール
 	* 中ボタンクリック後マウスポインタを動かすと自動スクロール
 
+* スムーズスクロール
+	* Firefox 13 からデフォルトオンになった
+	* 動きが遅いとか引っかかりを感じる場合は general.smoothScroll.mouseWheel.durationMaxMS=200, general.smoothScroll.mouseWheel.durationMinMS=100 あたりに設定変更すると良い
+
 * ブロック単位の範囲選択
 	* ダブルクリックで Word 単位の範囲選択を、トリプルクリックで段落単位の範囲選択が可能
 
