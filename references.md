@@ -35,6 +35,9 @@ Mozilla 系の情報源
 
 * IE9 の PC 版と Windows Phone 版の違い http://blogs.msdn.com/b/aonishi/archive/2011/07/04/10182765.aspx
 
+Polyfill
+* https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills
+
 ## <a id="spec"/>Spec
 仕様書。
 

@@ -90,9 +90,8 @@ FTCの管理するレジストリに電話番号を登録しておけば勧誘�
 
 * 2012/06/03	[Piwik 1.8 が DNT ヘッダを受け取るとユーザ追跡しない機能をデフォルトオンで搭載](http://piwik.org/blog/2012/06/piwik-1-8-release-new-features-screenshots-overview/)
 
+* 2012/06/14	[Opera 12 が DNT ヘッダ対応でリリース](http://www.opera.com/press/releases/2012/06/14/) - 設定 -> 詳細設定 -> セキュリティ -> ウェブサイトによるトラッキングを許可しない (英語では Ask websites not to track me であり日本語は意味合い少し変わってる)
 
-
-http://www.businesswire.com/news/home/20120531006914/en/Digital-Advertising-Alliance-DAA-Comments-Microsoft-Decision
 
 
 ## 過去の事例

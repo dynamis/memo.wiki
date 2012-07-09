@@ -28,7 +28,6 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 * Services https://wiki.mozilla.org/Features/Services
 	* [他のマシンのタブを](https://bugzilla.mozilla.org/show_bug.cgi?id=652040) [Panorama のグループに](https://bugzilla.mozilla.org/show_bug.cgi?id=589336)
 	* [Send Tab to Device](https://addons.mozilla.org/en-US/firefox/addon/send-tab-to-device/) - 他のマシンにタブを開く
-	* [Firefox ボタンに Sync アカウント名を表示](https://bugzilla.mozilla.org/show_bug.cgi?id=592914)
 
 * Perf: [CSS Border/Gradients が厳密に処理しすぎ＆キャッシュせず遅い](http://blog.mozilla.org/tglek/2012/05/01/pushing-the-borders-out-of-firefox-performance/) -> 最終的には UI の HTML 化もあり？
 
@@ -44,12 +43,16 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 
 * Android:
 	* [Safe Browsing](http://code.google.com/intl/ja/apis/safebrowsing/) への[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=741808)
-
-* [Mac OS 10.5 Leopard サポート終了](http://groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a) - 13 に向けて議論されたが延期中
+	* ？？？[閉じたタブを復元](https://bugzilla.mozilla.org/show_bug.cgi?id=701725) 機能を復元
 
 
 ## <a name="firefox18"/> Firefox 18 (2013/01/01??)
 ## <a name="firefox17"/> Firefox 17 = ESR 17 (2012/11/20)
+
+
+* ？？？[Mac OS 10.5 Leopard サポート終了](http://groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a) - 13 に向けて議論されたが延期中
+
+
 ## <a name="firefox16"/> Firefox 16 (2012/10/09)
 
 
@@ -58,9 +61,34 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 
 * UserAgent: 
 	* デスクトップ版でも [Gecko/<date> を Gecko/<version> に変更](https://bugzilla.mozilla.org/show_bug.cgi?id=588909) - Android には Fennec 11 で導入済み
-	* Mozilla/5.0 (Windows NT 6.1; rv:15.0) **Gecko/15.0** Firefox/15.0
-	* Mozilla/5.0 (Macintosh; Intel Mac OS X 10.7; rv:15.0) **Gecko/15.0** Firefox/15.0
-	* Mozilla/5.0 (X11; Linux i686; rv:15.0) **Gecko/15.0** Firefox/15.0
+	* [Firefox バージョンを Firefox/16.X.Y でなく Firefox/16.X だけに](https://bugzilla.mozilla.org/show_bug.cgi?id=728831) - Gecko バージョンの方は Firefox 11 で導入済み
+	* Mozilla/5.0 (Windows NT 6.1; rv:16.0) **Gecko/16.0** **Firefox/16.0**
+	* Mozilla/5.0 (Macintosh; Intel Mac OS X 10.7; rv:16.0) **Gecko/16.0** **Firefox/16.0**
+	* Mozilla/5.0 (X11; Linux i686; rv:16.0) **Gecko/16.0** **Firefox/16.0**
+
+
+* DevTools:
+	* ？？？ 開発者ツールバーがデフォルト有効に
+	* **リモートデバッガ**を搭載 - デフォルト無効なので devtools.debugger.remote-enabled=true でオンに
+
+* WebDev:
+	* [Microdata API サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=591467)
+	* CSS Animations の [animation-direction](https://developer.mozilla.org/ja/CSS/animation-direction) で [reverse に対応](https://bugzilla.mozilla.org/show_bug.cgi?id=655920)
+	* [CSS transforms](https://bugzilla.mozilla.org/show_bug.cgi?id=745523), [CS Transitions](https://bugzilla.mozilla.org/show_bug.cgi?id=762303) を接頭辞なしに - 接頭辞付はエイリアスに
+
+* WebAPI:
+	* [Battery Status API](http://www.w3.org/TR/battery-status/) と [Vibration API](http://dev.w3.org/2009/dap/vibration/) を[接頭辞なしに](https://bugzilla.mozilla.org/show_bug.cgi?id=769571)
+	* [Idle API](https://wiki.mozilla.org/WebAPI/IdleAPI) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=715041)
+	* [IndexedDB を接頭辞なしに](https://bugzilla.mozilla.org/show_bug.cgi?id=726378)
+
+* Android:
+	* **テキストを範囲選択してコピー**
+	* **Reading List** に対応
+	* タブ一覧で左右にスライドするとタブを閉じられるようになった
+	* Migration: [**Android 標準ブラウザからのブックマークインポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=710330)
+	* [**Request Desktop Site**](https://bugzilla.mozilla.org/show_bug.cgi?id=766406) - ドメイン名が m であるときに移動、UserAgent 変更、YouTube 向け対応など
+		* `Mozilla/5.0 (X11; Linux x86_64; rv:16.0) Gecko/20100101 Firefox/16.0` のように Linux の UA に切り替わる
+	* Accessibility: [**キーボードナビゲーション**に対応](http://www.marcozehe.de/2012/06/13/quick-navigation-keys-now-in-nightly-builds-of-firefox-native-for-android/)
 
 * Kilimanjaro:
 	* ？？？ Android Apps: Native Install https://bugzilla.mozilla.org/show_bug.cgi?id=738546
@@ -82,7 +110,7 @@ https://developer.mozilla.org/en/Firefox_15_for_developers
 * Perf:
 	* [**Chrome から Content へのメモリリークが不可能に**](http://blog.kylehuey.com/post/21892343371/fixing-the-memory-leak) - [bug 695480](https://bugzilla.mozilla.org/show_bug.cgi?id=695480) - 閉じたページのオブジェクトが解放されない問題のかなりのケースが解決
 	* **JavaScript PGO ビルド**
-	* **Content でも Azure**
+	* **[Content でも Azure](https://bugzilla.mozilla.org/show_bug.cgi?id=715768)** - 但し [Azure-Thebes Wrapper なので高速化はあまりない](https://wiki.mozilla.org/Platform/GFX/AzureConversion)
 	* [**画像のレイヤーを分離して GPU で拡大縮小処理**](https://bugzilla.mozilla.org/show_bug.cgi?id=650988) - [単純な背景画像についても同様](https://bugzilla.mozilla.org/show_bug.cgi?id=750172)
 	* [画像拡大縮小時の linear vs nearest の選択も賢くなった](https://bugzilla.mozilla.org/show_bug.cgi?id=750598)
 	* [角丸ビデオでも GPU アクセラレーション有効に](https://bugzilla.mozilla.org/show_bug.cgi?id=716439)
@@ -109,14 +137,24 @@ https://developer.mozilla.org/en/Firefox_15_for_developers
 * DevTools:
 	* [**レスポンシブモード**を搭載](https://bugzilla.mozilla.org/show_bug.cgi?id=749628)
 	* インスペクタに[**レイアウトビュー**を追加](https://bugzilla.mozilla.org/show_bug.cgi?id=683954) - Fx14 からデフォルトオフで入っていた
+	* JavaScript デバッガがデフォルト有効に (devtools.debugger.enabled=true)
+	* 開発者ツールバー (GCLI + ツール起動ボタン) を搭載 - devtools.toolbar.enabled=true にすると有効に - [Mozilla Links の解説記事](http://mozillalinks.org/2012/06/meet-firefoxs-web-developer-command-line-and-toolbar/)
+
 
 * WebAPI:
 	* [**近接センサー** (device proximity)](https://bugzilla.mozilla.org/show_bug.cgi?id=738131)
 	* [**光センサー**](https://bugzilla.mozilla.org/show_bug.cgi?id=738465)
-	* [**MediaStorage** API](https://bugzilla.mozilla.org/show_bug.cgi?id=717103)
+	* [**MediaStorage (DeviceStorage)** API](https://wiki.mozilla.org/WebAPI/DeviceStorageAPI) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=717103) - device.storage.enabled=true にすると有効に
 
 * JavaScript:
 	* [ECMA Harmony の**関数デフォルトパラメータ**](https://bugzilla.mozilla.org/show_bug.cgi?id=757676)
+	* ECMAScript 6th の [rest parameter](https://developer.mozilla.org/en/JavaScript/Reference/rest_parameters)
+	
+* Android:
+	* **ページ内検索**に対応 - メニュー -> その他 -> Find in Page
+	* タブが1つの時でも右上のボタンをクリックするとタブ一覧画面が表示されるようになった
+	* タブ一覧画面の表示がスライドアニメーションして出てくるように
+
 * Kilimanjaro:
 	* [B2G で H.264/MP3 のハードウェアでコード対応](https://bugzilla.mozilla.org/show_bug.cgi?id=714408) - [解説](http://www.bluishcoder.co.nz/2012/06/02/h264-aac-mp3-support-for-b2g.html)
 
@@ -131,7 +169,7 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 
 * Silent Update: [background update](https://bugzilla.mozilla.org/show_bug.cgi?id=307181) 対応によりサイレントアップデート完了？
 
-**NativeUI 版最初のリリース**
+**NativeUI 版最初のリリース**  
 
 * Apps:
 	* [**デスクトップに Web アプリをインストール** (chromeless runtime)](https://bugzilla.mozilla.org/show_bug.cgi?id=737571) - [Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=739636), [Windows](https://bugzilla.mozilla.org/show_bug.cgi?id=731541) - ただし Mozilla Marketplace では当面 Nightly でだけインストールボタンを有効化
@@ -143,7 +181,7 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 	* [Safari のデータインポート刷新](https://bugzilla.mozilla.org/show_bug.cgi?id=710259) JS ベースになったと同時に引き継がれる設定なども増えた
 * Locationbar:
 	* [**URL のインライン自動補完**](https://bugzilla.mozilla.org/show_bug.cgi?id=566489) - [ユーザが入力した URL だけが補完対象](https://bugzilla.mozilla.org/show_bug.cgi?id=720258) - [ユーザが以前入力したものでなければ、ブックマークも補完対象外](https://bugzilla.mozilla.org/show_bug.cgi?id=731560)
-	* [HTTP, HTTP/SSL mixed, SSL, EV SSL に応じたロケーションバーデザインの変更(Site Identity Update)](http://msujaws.wordpress.com/2012/04/23/an-update-to-site-identity-in-desktop-firefox/) - **ロケーションバーへの favicon 表示を廃止し、接続の種類に応じたアイコンに変更**、[HTTP/SSL mixed content でのアイコン変更](https://bugzilla.mozilla.org/show_bug.cgi?id=747090)、背景色なし、文字色変更
+	* [HTTP, HTTP/SSL mixed, SSL, EV SSL に応じたロケーションバーデザインの変更(Site Identity Update)](http://msujaws.wordpress.com/2012/04/23/an-update-to-site-identity-in-desktop-firefox/) - **ロケーションバーへの favicon 表示を廃止し、接続の種類に応じたアイコンに変更**、背景色なし、文字色変更 - mixed content で警告マークになるのは[中止された](https://bugzilla.mozilla.org/show_bug.cgi?id=766985)
 
 * Privacy:
 	* [**Google で HTTPS を利用**](https://bugzilla.mozilla.org/show_bug.cgi?id=633773) - HTTPS だと検索キーワードが Google 以外に知られることがなくなる。HTTPS で検索しても http://www.google... トラッキングリンクが使われることで Referer ヘッダは送信されるが、検索キーワードのクエリ文字列は q= のように含まれないようになる。
@@ -164,6 +202,7 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 * WebDev: 
 	* [**Pointer Lock API**](https://developer.mozilla.org/en/API/Pointer_Lock_API) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=633602)
 	* [`border-image` を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995) - [詳しい解説と活用例](http://dbaron.org/log/20120612-border-image) Fx12 に導入後バックアウトされていた
+	* [DOM 4 Core の Mutation Observer](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html#mutation-observers) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=641821)
 
 * DevTools:
 	* [インスペクタツールバーのデザイン改善](https://bugzilla.mozilla.org/show_bug.cgi?id=717922) - HTML ボタンがアイコンに、パンくずリストの表示周りを変更
@@ -173,13 +212,18 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 
 * Android WebAPI:
 	* [Screen Orientation API のサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=673922) - [縦横方向のロック](https://bugzilla.mozilla.org/show_bug.cgi?id=740188) と [それ以外](https://bugzilla.mozilla.org/show_bug.cgi?id=720794)
+	* [Mobile Connection API サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=729173)
+
 * Android WebTools:
-	* [Remote Debugger サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=739966)
+	* [Remote Debugger サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=739966) - 操作する側の GUI ツールはまだ
 
 * NativeUI:
+	* 次の機能については一旦または恒久的に廃止: ページ内検索、範囲選択してコピー、画像を表示しない設定、JavaScriptを有効化しない設定
+	* 既知のバグ: 一部の IME でパスワードフィールド入力時に 2 文字ずつ入力される
 	* Maple ブランチで開発されていた [Off-Main-Thread-Compsiting (OMTC, GL-layers) をマージ](https://bugzilla.mozilla.org/show_bug.cgi?id=725095) 
 	* Tegra 2 の Android 2.3 端末では [Flash 無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=703056)
 	* WebGL かなり不安定
+	* about:apps ページを追加
 
 * B2G:
 	* [**WebContacts** (Contacts+, `mozContact`)](https://wiki.mozilla.org/WebAPI/ContactsAPI) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674720)
@@ -196,6 +240,7 @@ http://blog.mozilla.org/futurereleases/2012/04/26/ready-for-download-and-testing
 https://hacks.mozilla.org/2012/05/getting-snappy-performance-optimisations-in-firefox-13/  
 
 * [VisualC++2010 への移行に伴い **Windows 2000, XP SP1 のサポート終了**](https://bugzilla.mozilla.org/show_bug.cgi?id=563318) XP SP2 以降のサポートへ - [NewsGroup での告知](http://groups.google.com/group/mozilla.dev.apps.firefox/browse_thread/thread/ab0164a039e425e4)
+* [Android 2.1 のサポート終了](https://bugzilla.mozilla.org/show_bug.cgi?id=662891) - NativeUI からは Android 2.2 以降のサポートに
 
 * Home: **ホームページ下部にメニューが追加** - ダウンロード、履歴、ブックマーク、アドオン、Sync、オプション
 * NewTab: [**新しいタブページ**](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page) によく見るサイトのサムネイルリンクを表示
@@ -242,7 +287,6 @@ https://hacks.mozilla.org/2012/05/getting-snappy-performance-optimisations-in-fi
 	* Style Editor & Scratchpad で行番号をクリックするとその行のコードを選択
 	* [Scrachpad と StyleEditor のデザインをテーマがカスタマイズ可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=721324)
 	* [ソース表示のリンクコンテキストメニューに「リンクのURLをコピー」が追加](https://bugzilla.mozilla.org/show_bug.cgi?id=469434)
-	* JavaScript デバッガのベースコードが入る ｰ devtools.debugger.enabled=true で有効化されるが、一部機能のみの実装でまだ未完成
 	* [ゾンビコンパートメント](https://developer.mozilla.org/en/Zombie_Compartments)を発見しやすくするため [about:compartments ページ追加](https://bugzilla.mozilla.org/show_bug.cgi?id=702300)
 
 * Apps: [Web Apps JS API](https://developer.mozilla.org/en/Apps/Apps_JavaScript_API) [をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=697006)
@@ -602,11 +646,17 @@ https://dev.mozilla.jp/2011/07/firefox-7-compat-looking-to-8/
 * DevTools: about:memory で**ページ毎のメモリ**表示
 
 * CSS: **`text-overflow: ellipsis`**
+
 * DOM: [image.x/y 削除](https://bugzilla.mozilla.org/show_bug.cgi?id=587021)
-* JS: [Navigation Timing](http://www.w3.org/TR/navigation-timing/) (Web Timing, window.performance.timing) に[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=570341) - IE9/Chrome 実装済み
-* WebAPI: [`FileReader.readAsArrayBuffer()`](https://bugzilla.mozilla.org/show_bug.cgi?id=632255)
+
+* [Navigation Timing](http://www.w3.org/TR/navigation-timing/) (Web Timing, window.performance.timing) に[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=570341) - IE9/Chrome 実装済み
+
+* WebAPI:
+	* [`FileReader.readAsArrayBuffer()`](https://bugzilla.mozilla.org/show_bug.cgi?id=632255)
+
 * WebSocket: [ietf-10](https://bugzilla.mozilla.org/show_bug.cgi?id=663871) (MozWebSocket, 08~10 互換)
 * IPv6: [happy eyeballs](https://bugzilla.mozilla.org/show_bug.cgi?id=621558) (IPv6/IPv4 dual stackでの長時間タイムアウト防止) -> 問題あり[デフォルト無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=679090)
+
 * other: window.openで開かれた単一タブウィンドウ以外は[サイズ変更禁止](https://bugzilla.mozilla.org/show_bug.cgi?id=565541#c24)
 
 * Android:

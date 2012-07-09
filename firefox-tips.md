@@ -75,6 +75,8 @@
 	* Ctrl+Shift+E でタブグループを表示
 	* タブのタイトルや URL での検索も可能
 
+* 新規タブページ
+	* 背景画像の設定方法 http://mozillalinks.org/2012/06/wallpaper-your-firefox-new-tab-page/
 
 ## DevTools
 * ソース表示

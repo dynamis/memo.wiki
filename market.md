@@ -25,6 +25,7 @@
 * 販売手数料: [30%](https://support.google.com/androidmarket/developer/bin/answer.py?hl=ja&answer=112622&topic=15867&ctx=topic)
 * アプリ内課金手数料: [30%](https://support.google.com/androidmarket/developer/bin/answer.py?hl=ja&answer=1153481)
 * アプリ内定期課金手数料: [30%](http://developer.android.com/guide/market/billing/billing_subscriptions.html) - Subscription
+	* 2012/05 開始 http://android-developers.blogspot.jp/2012/05/in-app-subscriptions-in-google-play.html
 * 認証手段: Google アカウント
 * 決済手段: Google Wallet
 	* クレジットカードまたはキャリア決済
