@@ -57,37 +57,43 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 
 
 * ？？？ Persona: [Firefox へのサインイン (BrowserIDサポートの組み込み)](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)
+* **about:apps ページを実装**
 * ？？？ Apps In The Cloud
+* [Social API のベースが入った](https://bugzilla.mozilla.org/show_bug.cgi?id=765874) - 未完、デフォルトオフ
 
-* UserAgent: 
+* Perf:
+	* ？？？ [DLBI (Display List Based Invalidation)](https://bugzilla.mozilla.org/show_bug.cgi?id=539356) - 投入後バックアウト
+
+* DevTools:
+	* ？？？ 開発者ツールバーがデフォルト有効に
+	* **リモートデバッガ**を搭載 - デフォルト無効なので devtools.debugger.remote-enabled=true でオンに
+	* [GCLI にコマンドを追加](https://bugzilla.mozilla.org/show_bug.cgi?id=771555) - addon, resize, restart, cookie, pagemanip
+
+* UserAgent:
 	* デスクトップ版でも [Gecko/<date> を Gecko/<version> に変更](https://bugzilla.mozilla.org/show_bug.cgi?id=588909) - Android には Fennec 11 で導入済み
 	* [Firefox バージョンを Firefox/16.X.Y でなく Firefox/16.X だけに](https://bugzilla.mozilla.org/show_bug.cgi?id=728831) - Gecko バージョンの方は Firefox 11 で導入済み
 	* Mozilla/5.0 (Windows NT 6.1; rv:16.0) **Gecko/16.0** **Firefox/16.0**
 	* Mozilla/5.0 (Macintosh; Intel Mac OS X 10.7; rv:16.0) **Gecko/16.0** **Firefox/16.0**
 	* Mozilla/5.0 (X11; Linux i686; rv:16.0) **Gecko/16.0** **Firefox/16.0**
 
-
-* DevTools:
-	* ？？？ 開発者ツールバーがデフォルト有効に
-	* **リモートデバッガ**を搭載 - デフォルト無効なので devtools.debugger.remote-enabled=true でオンに
-
 * WebDev:
 	* [Microdata API サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=591467)
 	* CSS Animations の [animation-direction](https://developer.mozilla.org/ja/CSS/animation-direction) で [reverse に対応](https://bugzilla.mozilla.org/show_bug.cgi?id=655920)
-	* [CSS transforms](https://bugzilla.mozilla.org/show_bug.cgi?id=745523), [CS Transitions](https://bugzilla.mozilla.org/show_bug.cgi?id=762303) を接頭辞なしに - 接頭辞付はエイリアスに
+	* [CSS transforms](https://bugzilla.mozilla.org/show_bug.cgi?id=745523), [CSS Transitions](https://bugzilla.mozilla.org/show_bug.cgi?id=762303), [CSS Animations](https://bugzilla.mozilla.org/show_bug.cgi?id=762302), [Gradients](https://bugzilla.mozilla.org/show_bug.cgi?id=752187), [calc()](https://bugzilla.mozilla.org/show_bug.cgi?id=771678) を接頭辞なしに - 接頭辞付はエイリアスに
+	* [メディアクエリーの解像度で dppx 単位](http://www.w3.org/TR/css3-values/#resolution)を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=741644)
 
 * WebAPI:
+	* WebRTC の一部である [Media Caputure & Stream](http://dev.w3.org/2011/webrtc/editor/getusermedia.html) を[サポート](https://hacks.mozilla.org/2012/07/getusermedia-is-ready-to-roll/) - Constraints API 未実装や独自拡張もあるし仕様がまだ不安定なので注意は必要
 	* [Battery Status API](http://www.w3.org/TR/battery-status/) と [Vibration API](http://dev.w3.org/2009/dap/vibration/) を[接頭辞なしに](https://bugzilla.mozilla.org/show_bug.cgi?id=769571)
 	* [Idle API](https://wiki.mozilla.org/WebAPI/IdleAPI) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=715041)
 	* [IndexedDB を接頭辞なしに](https://bugzilla.mozilla.org/show_bug.cgi?id=726378)
 
 * Android:
 	* **テキストを範囲選択してコピー**
-	* **Reading List** に対応
-	* タブ一覧で左右にスライドするとタブを閉じられるようになった
-	* Migration: [**Android 標準ブラウザからのブックマークインポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=710330)
+	* **Reading List** 機能を実装
 	* [**Request Desktop Site**](https://bugzilla.mozilla.org/show_bug.cgi?id=766406) - ドメイン名が m であるときに移動、UserAgent 変更、YouTube 向け対応など
 		* `Mozilla/5.0 (X11; Linux x86_64; rv:16.0) Gecko/20100101 Firefox/16.0` のように Linux の UA に切り替わる
+	* タブ一覧で左右にスライドするとタブを閉じられるようになった
 	* Accessibility: [**キーボードナビゲーション**に対応](http://www.marcozehe.de/2012/06/13/quick-navigation-keys-now-in-nightly-builds-of-firefox-native-for-android/)
 
 * Kilimanjaro:
@@ -99,11 +105,14 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 
 ## <a name="firefox15"/> Firefox 15 (2012/08/28)
 https://developer.mozilla.org/en/Firefox_15_for_developers  
+https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-firefox-aurora-15/
 
 * Startup:
 	* [セッション復元の高速化](https://bugzilla.mozilla.org/show_bug.cgi?id=744934) ？
 * Silent Update:
 	* [バックグラウンドアップデートに対応](https://bugzilla.mozilla.org/show_bug.cgi?id=307181) - これでサイレントアップデート化完了？、但し今のところデフォルト無効
+
+* [Linux にも Web アプリをインストール](https://bugzilla.mozilla.org/show_bug.cgi?id=744193) - Win/Mac は Firefox 14 で対応済み
 
 * [設定画面をタブで表示する](http://msujaws.wordpress.com/2012/05/10/in-content-preferences-are-now-available-in-firefox-nightly/) - [デフォルト有効化](https://bugzilla.mozilla.org/show_bug.cgi?id=738797) されるまでは `browser.preferences.inContent=true` 設定が必要
 
@@ -120,7 +129,7 @@ https://developer.mozilla.org/en/Firefox_15_for_developers
 	* [Incremental GC](https://bugzilla.mozilla.org/show_bug.cgi?id=735099) - [Fx13 で投入された](https://bugzilla.mozilla.org/show_bug.cgi?id=641025)がすぐ[バックアウトされていた](https://bugzilla.mozilla.org/show_bug.cgi?id=734946) about:support で表示されるのはバイナリアドオンのために無効化されているかどうかであって、[設定で無効化されているケースでも Incremental GC: 1 となる](https://bugzilla.mozilla.org/show_bug.cgi?id=734946#c10)
 
 * Codec:
-	* [Opus Codec](http://opus-codec.org/) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674225) - media.opus.enabled=true で有効化？
+	* [Opus Codec](http://opus-codec.org/) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674225) - media.opus.enabled=true で有効化 -> [デフォルト有効に](https://bugzilla.mozilla.org/show_bug.cgi?id=772341)
 
 * Accessibility:
 	* [Mac で Voice Over の基本サポート](http://www.marcozehe.de/2012/04/30/initial-voiceover-support-now-in-firefox-nightly-builds-for-mac-os-x/)
@@ -142,8 +151,8 @@ https://developer.mozilla.org/en/Firefox_15_for_developers
 
 
 * WebAPI:
-	* [**近接センサー** (device proximity)](https://bugzilla.mozilla.org/show_bug.cgi?id=738131)
-	* [**光センサー**](https://bugzilla.mozilla.org/show_bug.cgi?id=738465)
+	* [Senser API](http://dvcs.w3.org/hg/dap/raw-file/tip/sensor-api/Overview.html) の [**近接センサー** (deviceproximity イベント)](https://bugzilla.mozilla.org/show_bug.cgi?id=738131) に対応
+	* [Senser API](http://dvcs.w3.org/hg/dap/raw-file/tip/sensor-api/Overview.html) の [**光センサー** (devicelight イベント)](https://bugzilla.mozilla.org/show_bug.cgi?id=738465) に対応
 	* [**MediaStorage (DeviceStorage)** API](https://wiki.mozilla.org/WebAPI/DeviceStorageAPI) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=717103) - device.storage.enabled=true にすると有効に
 
 * JavaScript:
@@ -152,6 +161,7 @@ https://developer.mozilla.org/en/Firefox_15_for_developers
 	
 * Android:
 	* **ページ内検索**に対応 - メニュー -> その他 -> Find in Page
+	* Migration: [**Android 標準ブラウザからのブックマークインポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=710330)
 	* タブが1つの時でも右上のボタンをクリックするとタブ一覧画面が表示されるようになった
 	* タブ一覧画面の表示がスライドアニメーションして出てくるように
 
@@ -836,12 +846,16 @@ http://level.s69.xrea.com/mozilla/index.cgi?id=20080211_Firefox3
 http://level.s69.xrea.com/mozilla/index.cgi?id=Firefox30new  
 
 * CodeName: Gran Paradiso
+
 * Design: テーマ刷新
 * ロケーションバー: 大きい戻るボタン, EVSSLで運営者表示
 * Usability:
 	* フルページズーム
 	* スペルチェックを [MySpell から HunSpell へ](https://bugzilla.mozilla.org/show_bug.cgi?id=319778)
 	* [検索プラグインへのスマートキーワード設定](https://bugzilla.mozilla.org/show_bug.cgi?id=378553)
+* [Download](http://mozlinks-jp.blogspot.jp/2008/09/firefox-3.html):
+	* ダウンロードファイルの自動ウィルススキャン
+	* ダウンロードの中断とレジュームに対応
 * Security:
 	* プラグインのブラックリストをサポート
 	* EV SSL サポート

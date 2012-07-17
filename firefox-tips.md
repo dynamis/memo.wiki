@@ -159,6 +159,9 @@
 * モバイル向け or PC 向けサイトの切り替えは UserAgent によるものが大半なのでそれを変更するアドオンを導入する
 	* https://addons.mozilla.org/ja/mobile/addon/phony/
 
+* エラーは [adb logcat](http://developer.android.com/tools/debugging/debugging-log.html) を使って確認する。
+	> adb logcat | grep GeckoConsole	
+* エラーコンソールにもアクセス可能 chrome://global/content/console.xul
 
 ## FAQ
 * [高速リリースサイクルに関するよくある質問](http://mozilla.jp/firefox/preview/faq/)
