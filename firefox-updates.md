@@ -1,20 +1,6 @@
 ## 関連リンク
 * [リリース予定日カレンダー](https://wiki.mozilla.org/RapidRelease/Calendar)
 
-## Firefox の果たしてきた役割
-* Netscape - 将来のビジョンを打ち出した
-	* JavaScript, Dynamic HTML, RSS etc...
-* Firefox 1 - ブラウザに選択肢を提供
-	* IE による独占市場に変化を
-* Firefox 2 - ブラウザの革新をリード
-	* IE 独占による技術革新の停滞を打破
-* Firefox 3 - Web をプラットフォームに
-	* JavaScript 高速化など基盤技術の革新
-* Firefox 3.5 - Open Web を支えるプラットフォーム
-* Firefox 3.6 - 
-* Firefox 4 - 連続的に進化を続ける Web へ
-	* Rapid Release
-
 
 ## <a name="notyet"/>Firefox not yet
 Features https://wiki.mozilla.org/Features  
@@ -52,13 +38,15 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 
 * ？？？[Mac OS 10.5 Leopard サポート終了](http://groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a) - 13 に向けて議論されたが延期中
 
-
-## <a name="firefox16"/> Firefox 16 (2012/10/09)
-
-
+* ？？？ Startup:
+	* [セッション復元の高速化](https://bugzilla.mozilla.org/show_bug.cgi?id=744934)
 * ？？？ Persona: [Firefox へのサインイン (BrowserIDサポートの組み込み)](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)
 * **about:apps ページを実装**
 * ？？？ Apps In The Cloud
+
+
+## <a name="firefox16"/> Firefox 16 (2012/10/09)
+
 * [Social API のベースが入った](https://bugzilla.mozilla.org/show_bug.cgi?id=765874) - 未完、デフォルトオフ
 
 * Perf:
@@ -89,11 +77,9 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 	* [IndexedDB を接頭辞なしに](https://bugzilla.mozilla.org/show_bug.cgi?id=726378)
 
 * Android:
-	* **テキストを範囲選択してコピー**
 	* **Reading List** 機能を実装
 	* [**Request Desktop Site**](https://bugzilla.mozilla.org/show_bug.cgi?id=766406) - ドメイン名が m であるときに移動、UserAgent 変更、YouTube 向け対応など
 		* `Mozilla/5.0 (X11; Linux x86_64; rv:16.0) Gecko/20100101 Firefox/16.0` のように Linux の UA に切り替わる
-	* タブ一覧で左右にスライドするとタブを閉じられるようになった
 	* Accessibility: [**キーボードナビゲーション**に対応](http://www.marcozehe.de/2012/06/13/quick-navigation-keys-now-in-nightly-builds-of-firefox-native-for-android/)
 
 * Kilimanjaro:
@@ -105,10 +91,10 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 
 ## <a name="firefox15"/> Firefox 15 (2012/08/28)
 https://developer.mozilla.org/en/Firefox_15_for_developers  
-https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-firefox-aurora-15/
+https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-firefox-aurora-15/  
 
-* Startup:
-	* [セッション復元の高速化](https://bugzilla.mozilla.org/show_bug.cgi?id=744934) ？
+* ブラウザ組み込みの安全なリーダとして [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
+
 * Silent Update:
 	* [バックグラウンドアップデートに対応](https://bugzilla.mozilla.org/show_bug.cgi?id=307181) - これでサイレントアップデート化完了？、但し今のところデフォルト無効
 
@@ -142,6 +128,7 @@ https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-fi
 	* getModifierState() - [KeyboardEvent](https://bugzilla.mozilla.org/show_bug.cgi?id=630811) & [MouseEvent](https://bugzilla.mozilla.org/show_bug.cgi?id=731878) by masayuki
 	* [Unicode 仕様通りの text-transform サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=744357) - 以前はドイツ語の ß->SS だけだった
 	* [**High Resolusion Time**](http://www.w3.org/TR/hr-time/) の [window.performance.now() をサポート](https://bugzilla.mozilla.org/show_bug.cgi/showdependencytree.cgi?id=539095)
+	* [word-break](https://developer.mozilla.org/en/CSS/word-break) に対応
 
 * DevTools:
 	* [**レスポンシブモード**を搭載](https://bugzilla.mozilla.org/show_bug.cgi?id=749628)
@@ -160,13 +147,15 @@ https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-fi
 	* ECMAScript 6th の [rest parameter](https://developer.mozilla.org/en/JavaScript/Reference/rest_parameters)
 	
 * Android:
-	* **ページ内検索**に対応 - メニュー -> その他 -> Find in Page
+	* **テキストを範囲選択してコピー**に再対応
+	* **[ページ内検索](https://bugzilla.mozilla.org/show_bug.cgi?id=695172)**に再対応 - メニュー -> その他 -> Find in Page
 	* Migration: [**Android 標準ブラウザからのブックマークインポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=710330)
 	* タブが1つの時でも右上のボタンをクリックするとタブ一覧画面が表示されるようになった
+	* タブ一覧で左右にスライドするとタブを閉じられるようになった
 	* タブ一覧画面の表示がスライドアニメーションして出てくるように
 
 * Kilimanjaro:
-	* [B2G で H.264/MP3 のハードウェアでコード対応](https://bugzilla.mozilla.org/show_bug.cgi?id=714408) - [解説](http://www.bluishcoder.co.nz/2012/06/02/h264-aac-mp3-support-for-b2g.html)
+	* [B2G で H.264/MP3 のハードウェアデコード対応](https://bugzilla.mozilla.org/show_bug.cgi?id=714408) - [解説](http://www.bluishcoder.co.nz/2012/06/02/h264-aac-mp3-support-for-b2g.html)
 
 
 
@@ -177,21 +166,23 @@ http://hacks.mozilla.org/2012/04/aurora-14-is-out-whats-new-in-it/
 http://blog.mozilla.org/futurereleases/2012/04/27/firefoxaurora14/  
 http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-is-ready-for-testing/  
 
-* Silent Update: [background update](https://bugzilla.mozilla.org/show_bug.cgi?id=307181) 対応によりサイレントアップデート完了？
-
 **NativeUI 版最初のリリース**  
+* version:
+	* Android 版の Firefox 14.0 が 2012/06/26 リリース
+	* PC 版は Firefox 14.0.1 が最初で 2012/07/17 リリース
 
 * Apps:
 	* [**デスクトップに Web アプリをインストール** (chromeless runtime)](https://bugzilla.mozilla.org/show_bug.cgi?id=737571) - [Mac](https://bugzilla.mozilla.org/show_bug.cgi?id=739636), [Windows](https://bugzilla.mozilla.org/show_bug.cgi?id=731541) - ただし Mozilla Marketplace では当面 Nightly でだけインストールボタンを有効化
 
 * Lion (OS X 10.7):
 	* [**フルスクリーン機能をサポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=639705)
-* ブラウザ組み込みの安全なリーダとして [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
+
 * Migration:
 	* [Safari のデータインポート刷新](https://bugzilla.mozilla.org/show_bug.cgi?id=710259) JS ベースになったと同時に引き継がれる設定なども増えた
 * Locationbar:
 	* [**URL のインライン自動補完**](https://bugzilla.mozilla.org/show_bug.cgi?id=566489) - [ユーザが入力した URL だけが補完対象](https://bugzilla.mozilla.org/show_bug.cgi?id=720258) - [ユーザが以前入力したものでなければ、ブックマークも補完対象外](https://bugzilla.mozilla.org/show_bug.cgi?id=731560)
 	* [HTTP, HTTP/SSL mixed, SSL, EV SSL に応じたロケーションバーデザインの変更(Site Identity Update)](http://msujaws.wordpress.com/2012/04/23/an-update-to-site-identity-in-desktop-firefox/) - **ロケーションバーへの favicon 表示を廃止し、接続の種類に応じたアイコンに変更**、背景色なし、文字色変更 - mixed content で警告マークになるのは[中止された](https://bugzilla.mozilla.org/show_bug.cgi?id=766985)
+	* [ツールバーボタンのボーダーをなくした](https://bugzilla.mozilla.org/show_bug.cgi?id=735691)
 
 * Privacy:
 	* [**Google で HTTPS を利用**](https://bugzilla.mozilla.org/show_bug.cgi?id=633773) - HTTPS だと検索キーワードが Google 以外に知られることがなくなる。HTTPS で検索しても http://www.google... トラッキングリンクが使われることで Referer ヘッダは送信されるが、検索キーワードのクエリ文字列は q= のように含まれないようになる。

@@ -371,6 +371,8 @@ W3C 側が互換性を捨てた再出発は無理だと認める。この頃に�
 * 2012/03/06	jQuery Foundation 設立 http://blog.jquery.com/2012/03/06/announcing-the-jquery-foundation/
 * 2012/04/13  jQuery Mobile 1.1 http://jquerymobile.com/blog/2012/04/13/announcing-jquery-mobile-1-1-0/
 
+
+
 ## Mozilla History
 ### 1998
 * 1998/02/23 Netscape により Mozilla Organization 設立
@@ -408,3 +410,18 @@ W3C 側が互換性を捨てた再出発は無理だと認める。この頃に�
 
 ### 2012
 * 2012/03/18 H.264 の非サポートを断念 http://blog.lizardwrangler.com/2012/03/18/video-user-experience-and-our-mission/1234/
+
+
+## Firefox の果たしてきた役割
+* Netscape - 将来のビジョンを打ち出した
+	* JavaScript, Dynamic HTML, RSS etc...
+* Firefox 1 - ブラウザに選択肢を提供
+	* IE による独占市場に変化を
+* Firefox 2 - ブラウザの革新をリード
+	* IE 独占による技術革新の停滞を打破
+* Firefox 3 - Web をプラットフォームに
+	* JavaScript 高速化など基盤技術の革新
+* Firefox 3.5 - Open Web を支えるプラットフォーム
+* Firefox 3.6 - 
+* Firefox 4 - 連続的に進化を続ける Web へ
+	* Rapid Release
