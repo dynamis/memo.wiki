@@ -100,6 +100,11 @@
 	* 実行コンテキストを Web ページから Chrome へと切り替えたい場合は `devtools.chrome.enabled=true` とすると「実行環境」メニューが追加され選択できるようになる
 	* [ヘルプメニューを追加](https://bugzilla.mozilla.org/show_bug.cgi?id=650760) - リンク先は [MDN のページ](https://developer.mozilla.org/ja/Tools/Scratchpad)
 
+*レスポンシブデザインビュー
+	* プリセット値は devtools.responsiveUI.presets pref に JSON 文字列でカスタマイズ可能
+	* `[{"width": 320, "height": 480},{"width": 360, "height": 640},{"width": 480, "height": 800},
+{"width": 768, "height": 1024},{"width": 800, "height": 1280},{"width": 980, "height": 1280},{"width": 1280, "height": 600},{"width": 1920, "height": 900}]`
+
 * 足りない機能
 	* 
 	* [Websocket の送受信データ確認](http://updates.html5rocks.com/2012/05/Websocket-Frame-Inspection-now-in-Chrome-DevTools)
@@ -162,6 +167,12 @@
 * エラーは [adb logcat](http://developer.android.com/tools/debugging/debugging-log.html) を使って確認する。
 	> adb logcat | grep GeckoConsole	
 * エラーコンソールにもアクセス可能 chrome://global/content/console.xul
+
+* GPU をフル活用できる端末は direct texture whitelist にあるもの:
+	* https://bugzilla.mozilla.org/show_bug.cgi?id=721803
+	* http://mxr.mozilla.org/comm-central/source/mozilla/widget/android/AndroidGraphicBuffer.cpp#423
+
+	static const char* const sAllowedBoards[] = {	  "venus2",     // Motorola Droid Pro	  "tuna",       // Galaxy Nexus	  "omap4sdp",   // Amazon Kindle Fire	  "droid2",     // Motorola Droid 2	  "targa",      // Motorola Droid Bionic	  "spyder",     // Motorola Razr	  "shadow",     // Motorola Droid X	  "SGH-I897",   // Samsung Galaxy S	  "GT-I9100",   // Samsung Galaxy SII	  "sgh-i997",   // Samsung Infuse 4G	  "herring",    // Samsung Nexus S	  "sgh-t839",   // Samsung Sidekick 4G	  NULL	};
 
 ## FAQ
 * [高速リリースサイクルに関するよくある質問](http://mozilla.jp/firefox/preview/faq/)

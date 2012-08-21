@@ -20,6 +20,8 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 * WebDev:
 	* [HTML5 Video/Audio のコントロール UI 改善のまとめ](https://wiki.mozilla.org/Firefox/Features/Media_Controls_Refresh)
 	* [ポップアップは一度までに](https://bugzilla.mozilla.org/show_bug.cgi?id=675574)
+	* [Workers にも console を](https://bugzilla.mozilla.org/show_bug.cgi?id=620935)
+	* [Workers にも WebSocketを](https://bugzilla.mozilla.org/show_bug.cgi?id=504553)
 
 * Memory (Memshrink Project): 
 	* [使用されない関数が多いので遅延バイトコンパイルすべきか？](https://bugzilla.mozilla.org/show_bug.cgi?id=678037)
@@ -36,7 +38,8 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 ## <a name="firefox17"/> Firefox 17 = ESR 17 (2012/11/20)
 
 
-* ？？？[Mac OS 10.5 Leopard サポート終了](http://groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a) - 13 に向けて議論されたが延期中
+* [Mac OS 10.5 Leopard サポート終了](https://bugzilla.mozilla.org/show_bug.cgi?id=772682) - [当初は 13 に向けての議論だった](http://groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a)
+* [Mac のビルドを gcc 4.2 から clang でのビルドに切り替え](https://groups.google.com/forum/?fromgroups#!topic/mozilla.dev.platform/GCz92zrldn4) - [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=733905)
 
 * ？？？ Startup:
 	* [セッション復元の高速化](https://bugzilla.mozilla.org/show_bug.cgi?id=744934)
@@ -44,13 +47,38 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 * **about:apps ページを実装**
 * ？？？ Apps In The Cloud
 
+* Locationbar:
+	* テーマを[新しいデザイン](https://bug587909.bugzilla.mozilla.org/attachment.cgi?id=634747)に更新。入力文字列にマッチした部分を太字でなく背景色付きに、スターの位置や色を変更
+
+* Perf:
+	* [新規タブページのプリロード](http://timtaubert.de/blog/2012/08/snappy-fixing-new-tab-page-performance-regressions/) - browser.newtab.preload でオンに
+	* [CSS Animation 非同期化](https://bugzilla.mozilla.org/show_bug.cgi?id=706179)
+
+* Harmony:
+	* Map/Set が iterable に - for (let [key,val] of map){...} とかできるように
+
+* WebDev:
+	* [@supports サポート](http://mcc.id.au/blog/2012/08/supports)
+	
+
+* DevTools:
+	* [SouceMap](https://github.com/mozilla/source-map) の[バックエンド実装完了](https://bugzilla.mozilla.org/show_bug.cgi?id=669999) - [あとはデバッガへの統合](https://bugzilla.mozilla.org/show_bug.cgi?id=771597)
+
+* WebAPI:
+	* [Web Activities](https://wiki.mozilla.org/WebAPI/WebActivities) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=715814)
+
 
 ## <a name="firefox16"/> Firefox 16 (2012/10/09)
+
+* ？？？ [ARMv6 サポート？](http://blog.lassey.us/2012/07/25/armv6-support-on-aurora/)
 
 * [Social API のベースが入った](https://bugzilla.mozilla.org/show_bug.cgi?id=765874) - 未完、デフォルトオフ
 
 * Perf:
 	* ？？？ [DLBI (Display List Based Invalidation)](https://bugzilla.mozilla.org/show_bug.cgi?id=539356) - 投入後バックアウト
+
+* Memory:
+	* [Incremental GC](https://bugzilla.mozilla.org/show_bug.cgi?id=735099) - [Fx13 で投入された](https://bugzilla.mozilla.org/show_bug.cgi?id=641025)がすぐ[バックアウトされ](https://bugzilla.mozilla.org/show_bug.cgi?id=734946) また有効化されたが[15 では再度バックアウト](https://bugzilla.mozilla.org/show_bug.cgi?id=768688) - Compartment GC からの変更。about:support で表示されるのはバイナリアドオンのために無効化されているかどうかであって、[設定で無効化されているケースでも Incremental GC: 1 となる](https://bugzilla.mozilla.org/show_bug.cgi?id=734946#c10)
 
 * DevTools:
 	* ？？？ 開発者ツールバーがデフォルト有効に
@@ -58,7 +86,7 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 	* [GCLI にコマンドを追加](https://bugzilla.mozilla.org/show_bug.cgi?id=771555) - addon, resize, restart, cookie, pagemanip
 
 * UserAgent:
-	* デスクトップ版でも [Gecko/<date> を Gecko/<version> に変更](https://bugzilla.mozilla.org/show_bug.cgi?id=588909) - Android には Fennec 11 で導入済み
+	* ？？？ デスクトップ版でも [Gecko/<date> を Gecko/<version> に変更](https://bugzilla.mozilla.org/show_bug.cgi?id=588909) - Android には Fennec 11 で導入済み - 16でもバックアウトされるかも？
 	* [Firefox バージョンを Firefox/16.X.Y でなく Firefox/16.X だけに](https://bugzilla.mozilla.org/show_bug.cgi?id=728831) - Gecko バージョンの方は Firefox 11 で導入済み
 	* Mozilla/5.0 (Windows NT 6.1; rv:16.0) **Gecko/16.0** **Firefox/16.0**
 	* Mozilla/5.0 (Macintosh; Intel Mac OS X 10.7; rv:16.0) **Gecko/16.0** **Firefox/16.0**
@@ -80,6 +108,9 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 	* **Reading List** 機能を実装
 	* [**Request Desktop Site**](https://bugzilla.mozilla.org/show_bug.cgi?id=766406) - ドメイン名が m であるときに移動、UserAgent 変更、YouTube 向け対応など
 		* `Mozilla/5.0 (X11; Linux x86_64; rv:16.0) Gecko/20100101 Firefox/16.0` のように Linux の UA に切り替わる
+	* **ページ中の画像を長押しで共有**
+	* スマートバー長押しでメニューを表示(再実装) - 貼り付け、貼り付けて移動、共有、アドレスをコピー、ホーム画面に追加
+	* URL の `http://` は非表示に
 	* Accessibility: [**キーボードナビゲーション**に対応](http://www.marcozehe.de/2012/06/13/quick-navigation-keys-now-in-nightly-builds-of-firefox-native-for-android/)
 
 * Kilimanjaro:
@@ -92,6 +123,8 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 ## <a name="firefox15"/> Firefox 15 (2012/08/28)
 https://developer.mozilla.org/en/Firefox_15_for_developers  
 https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-firefox-aurora-15/  
+
+**Native UI Tablet**
 
 * ブラウザ組み込みの安全なリーダとして [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
 
@@ -110,9 +143,6 @@ https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-fi
 	* [画像拡大縮小時の linear vs nearest の選択も賢くなった](https://bugzilla.mozilla.org/show_bug.cgi?id=750598)
 	* [角丸ビデオでも GPU アクセラレーション有効に](https://bugzilla.mozilla.org/show_bug.cgi?id=716439)
 	* 新しいタブページ用の[ページサムネイル生成は選択しているタブに限定](https://bugzilla.mozilla.org/show_bug.cgi?id=744152) - 一方でタイムアウト時間は 2s -> 1s に短縮
-
-* Memory:
-	* [Incremental GC](https://bugzilla.mozilla.org/show_bug.cgi?id=735099) - [Fx13 で投入された](https://bugzilla.mozilla.org/show_bug.cgi?id=641025)がすぐ[バックアウトされていた](https://bugzilla.mozilla.org/show_bug.cgi?id=734946) about:support で表示されるのはバイナリアドオンのために無効化されているかどうかであって、[設定で無効化されているケースでも Incremental GC: 1 となる](https://bugzilla.mozilla.org/show_bug.cgi?id=734946#c10)
 
 * Codec:
 	* [Opus Codec](http://opus-codec.org/) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674225) - media.opus.enabled=true で有効化 -> [デフォルト有効に](https://bugzilla.mozilla.org/show_bug.cgi?id=772341)
@@ -133,7 +163,8 @@ https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-fi
 * DevTools:
 	* [**レスポンシブモード**を搭載](https://bugzilla.mozilla.org/show_bug.cgi?id=749628)
 	* インスペクタに[**レイアウトビュー**を追加](https://bugzilla.mozilla.org/show_bug.cgi?id=683954) - Fx14 からデフォルトオフで入っていた
-	* JavaScript デバッガがデフォルト有効に (devtools.debugger.enabled=true)
+	* **JavaScript デバッガ**がデフォルト有効に (devtools.debugger.enabled=true)
+	* リモートデバッガも devtools.debugger.remote-enabled=true で有効化可能
 	* 開発者ツールバー (GCLI + ツール起動ボタン) を搭載 - devtools.toolbar.enabled=true にすると有効に - [Mozilla Links の解説記事](http://mozillalinks.org/2012/06/meet-firefoxs-web-developer-command-line-and-toolbar/)
 
 
@@ -147,7 +178,8 @@ https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-fi
 	* ECMAScript 6th の [rest parameter](https://developer.mozilla.org/en/JavaScript/Reference/rest_parameters)
 	
 * Android:
-	* **テキストを範囲選択してコピー**に再対応
+	* [Android 3.x でも Flash 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=687267)
+	* **[テキストを範囲選択してコピー](https://bugzilla.mozilla.org/show_bug.cgi?id=695173)**に再対応
 	* **[ページ内検索](https://bugzilla.mozilla.org/show_bug.cgi?id=695172)**に再対応 - メニュー -> その他 -> Find in Page
 	* Migration: [**Android 標準ブラウザからのブックマークインポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=710330)
 	* タブが1つの時でも右上のボタンをクリックするとタブ一覧画面が表示されるようになった
@@ -216,7 +248,7 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 	* [Mobile Connection API サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=729173)
 
 * Android WebTools:
-	* [Remote Debugger サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=739966) - 操作する側の GUI ツールはまだ
+	* [**Remote Debugger** サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=739966) - 操作する側は PC 版の Firefox 15 以降が必要
 
 * NativeUI:
 	* 次の機能については一旦または恒久的に廃止: ページ内検索、範囲選択してコピー、画像を表示しない設定、JavaScriptを有効化しない設定
@@ -777,6 +809,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.6
 * [2012/04/23 にサポート終了](http://mozilla.jp/blog/entry/9135/)
 
 * CodeName: Namoroka (3.6.4~ は Lorentz)
+
 * Startup: [Cold Startup 10%短縮](https://wiki.mozilla.org/Firefox/Projects/Startup_Time_Improvements), [フォーカスしているタブを先に読み込む](http://itsp.keio.ac.jp/lecture/detail/28)
 * Perf:
 	* TraceMonkey on Chrome
@@ -848,6 +881,8 @@ http://level.s69.xrea.com/mozilla/index.cgi?id=Firefox30new
 	* ダウンロードファイルの自動ウィルススキャン
 	* ダウンロードの中断とレジュームに対応
 * Security:
+	* Safe Browsing
+	* 攻撃サイトテスト: http://www.mozilla.org/firefox/its-an-attack.html
 	* プラグインのブラックリストをサポート
 	* EV SSL サポート
 	* SSL 証明書 OSCP プロトコル
@@ -877,6 +912,10 @@ https://developer.mozilla.org/ja/JavaScript/New_in_JavaScript/1.7
 * CodeName: Bon Echo
 * JavaScript 1.7: ジェネレータ、イテレータ、配列内包、let、分割代入  
 
+* Security
+	* フィッシング詐欺サイトの検出
+		* 偽装サイトテスト: http://www.mozilla.org/firefox/its-a-trap.html
+
 
 
 ## <a name="firefox1.5"/> Firefox 1.5 (2005/11/29)
@@ -891,4 +930,66 @@ https://developer.mozilla.org/ja/Firefox_1.5_for_developers
 
 ## <a name="firefox1"/> Firefox 1.0 (2004/11/09)
 
-CodeName: 1.0 以前は [Wikipedia 参照](http://en.wikipedia.org/wiki/Firefox#Version_release_table)
+1.0 以前は [Wikipedia 参照](http://ja.wikipedia.org/wiki/Mozilla_Firefox%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%81%AE%E5%A4%89%E9%81%B7)
+
+## <a name="firefox1rc2"> Firefox 1.0 RC 2 (2004/11/3)
+
+* CodeName: Whangamata
+
+## <a name="firefox1rc1"> Firefox 1.0 RC 1 (2004/10/27)
+
+* CodeName: Mission Bay
+
+## <a name="firefox1pr"> Firefox 1.0 PR (2004/9/14)
+
+* CodeName: Greenlane
+
+## <a name="firefox0.9"> Firefox 0.9 (2004/6/15)
+
+* CodeName: One Tree Hill
+
+## <a name="firefox0.8"> Firefox 0.8 (2004/2/9)
+
+* CodeName: Royal Oak
+
+## <a name="firefox0.7.1"> Firebird 0.7.1 (2003/10/25)
+
+* CodeName: Three Kings
+
+## <a name="firefox0.7"> Firebird 0.7 (2003/10/14)
+
+* CodeName: Indio
+
+## <a name="firefox0.6.1"> Firebird 0.6.1 (2003/7/28)
+
+* CodeName: Glendale
+
+## <a name="firefox0.6"> Firebird 0.6 (2003/5/16)
+
+* CodeName: Glendale
+
+## <a name="firefox0.5"> Phoenix 0.5 (2002/12/7)
+
+* CodeName: Naples
+
+## <a name="firefox0.4"> Phoenix 0.4 (2002/10/21)
+
+* CodeName: Oceano
+
+## <a name="firefox0.3"> Phoenix 0.3 (2002/10/14)
+
+* CodeName: Lucia
+
+## <a name="firefox0.2"> Firefox 0.2 (2002/10/1)
+
+* CodeName: Santa Cruz
+
+## <a name="firefox0.1"> Firefox 0.1 (2002/9/23)
+
+* CodeName: Pescadero
+
+
+## see also:
+
+[Wikipedia](http://ja.wikipedia.org/wiki/Mozilla_Firefox) - [バージョン](http://ja.wikipedia.org/wiki/Mozilla_Firefox%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%81%AE%E5%A4%89%E9%81%B7)
+

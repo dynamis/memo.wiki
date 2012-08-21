@@ -3,7 +3,7 @@
 [dynamis](http://dynamis.jp/) の過去のプレゼンスライドは [Slideshare](http://www.slideshare.net/dynamis/presentations) をご覧ください。  
 [ツールやライブラリ](https://github.com/dynamis/memo/wiki/library)、[セキュリティやプライバシー](https://github.com/dynamis/memo/wiki/security)、[業界の歴史](https://github.com/dynamis/memo/wiki/history) についてはそれぞれ個別のページを参照してください。
 
-間違いの指摘などは [Twitter](https://twitter.com/#!/dynamitter) や [Facebook](https://www.facebook.com/dynamis) などでお願いします。m(_ _)m
+間違いの指摘などは [Twitter](https://twitter.com/dynamitter) や [Facebook](https://www.facebook.com/dynamis) などでお願いします。m(_ _)m
 
 ## <a id="mozilla"/>Mozilla
 Mozilla 系の情報源
@@ -159,17 +159,20 @@ HTML5 採用サイトなど
 デモサイトなど
 
 * Browser Vendors
- * Mozilla's Web O'(pen) Wonder https://demos.mozilla.org/ja/
- * HTML5 Rocks http://www.html5rocks.com/
- * Safari Technology Demos http://developer.apple.com/safaridemos/
- * IE Test Drive http://ie.microsoft.com/testdrive/
+	* Mozilla's Web O'(pen) Wonder https://demos.mozilla.org/ja/
+	* HTML5 Rocks http://www.html5rocks.com/
+	* Safari Technology Demos http://developer.apple.com/safaridemos/
+	* IE Test Drive http://ie.microsoft.com/testdrive/
 
 * Graphic
- * Parcycle - Canvas Particle System http://www.mrspeaker.net/dev/parcycle/
+	* Parcycle - Canvas Particle System http://www.mrspeaker.net/dev/parcycle/
+
+* CSS Transiitons
+	* Circle Hover Effects http://tympanus.net/Tutorials/CircleHoverEffects/
 
 * <a id="draw"/>お絵かき
- * deviantART http://muro.deviantart.com/
- * Sketchpad http://mugtug.com/sketchpad/
+	* deviantART http://muro.deviantart.com/
+	* Sketchpad http://mugtug.com/sketchpad/
 
 * <a id="docs"/>ドキュメント
 	* 280 Slides http://280slides.com/

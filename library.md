@@ -157,6 +157,9 @@ Canvas を使っていろいろ描く
 
 
 ## SVG
+SVG ファイルのライブラリ
+* http://iconmonstr.com
+
 SVG を使っていろいろ描く
 
 * [Raphaël](http://raphaeljs.com/) - JavaScript から簡単に SVG を生成
@@ -198,6 +201,11 @@ WebGL を使っていろいろ描く
 
 
 
+## DataBase
+* [IndexedDB Poyfill](http://nparashuram.com/IndexedDBShim/) - WebSQL
+
+
+
 ## 数値計算
 * [Numeric Javascript](http://numericjs.com/index.html)
 
@@ -226,22 +234,27 @@ WebGL を使っていろいろ描く
 
 ## MVC Framework
 * [JavaScriptのMVCフレームワークと仲間たち](http://dev.classmethod.jp/ria/javascript-mvc-frameworks/)
-* [Backbone.js](http://documentcloud.github.com/backbone/)
+
+* [Backbone.js](http://backbonejs.org/)
+	* 大人気の MVC フレームワーク
+* [Spine](http://spinejs.com/)
 * [AGILITY.JS](http://agilityjs.com/)
 * [ActiveJS](http://www.activejs.org/)
-* [Shipyard](https://github.com/seanmonstar/Shipyard) - Addon Builder でも採用予定？
+* [Shipyard](https://github.com/seanmonstar/Shipyard)
+	* Addon Builder でも採用予定？
+* [Ember.js](http://emberjs.com/)
+	* Sproutcore を元に作られた
+* [AngularJS](http://angularjs.org/)
+	* by Google として有名
 
 
-
-## Web App Framework
-Web アプリケーション開発用のフレームワーク
+## obsolete MVC Framework
 
 * [Cappuccino](http://objective-j.org/)
 * [Sproutcore](http://www.sproutcore.com/)
-	* [Facebook が開発元の Strobe を買収](http://blog.strobecorp.com/?p=304)
+	* Apple で使われてた。[Facebook が開発元の Strobe を買収](http://blog.strobecorp.com/?p=304)
 * [JavaScriptMVC](http://javascriptmvc.com/)
 * [Ample SDK](http://www.amplesdk.com/)
-
 
 
 ## Mobile App Framework
