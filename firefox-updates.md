@@ -17,6 +17,10 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 
 * Perf: [CSS Border/Gradients が厳密に処理しすぎ＆キャッシュせず遅い](http://blog.mozilla.org/tglek/2012/05/01/pushing-the-borders-out-of-firefox-performance/) -> 最終的には UI の HTML 化もあり？
 
+* Startup:
+	* [セッション復元の高速化](https://bugzilla.mozilla.org/show_bug.cgi?id=744934)
+
+
 * WebDev:
 	* [HTML5 Video/Audio のコントロール UI 改善のまとめ](https://wiki.mozilla.org/Firefox/Features/Media_Controls_Refresh)
 	* [ポップアップは一度までに](https://bugzilla.mozilla.org/show_bug.cgi?id=675574)
@@ -29,61 +33,103 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 
 * Security: [JIT Hardenig](https://bugzilla.mozilla.org/show_bug.cgi?id=677272)
 
+* Apps In The Cloud
+	* [Apps In The Cloud (Android)](https://bugzilla.mozilla.org/show_bug.cgi?id=744273)
+	* [Apps In The Cloud (PC)](https://bugzilla.mozilla.org/show_bug.cgi?id=744257)
+
+
 * Android:
 	* [Safe Browsing](http://code.google.com/intl/ja/apis/safebrowsing/) への[対応](https://bugzilla.mozilla.org/show_bug.cgi?id=741808)
 	* ？？？[閉じたタブを復元](https://bugzilla.mozilla.org/show_bug.cgi?id=701725) 機能を復元
 
 
-## <a name="firefox18"/> Firefox 18 (2013/01/01??)
+
+## <a name="firefox21"/> Firefox 21 (2013/05/14)
+https://developer.mozilla.org/ja/docs/Firefox_21_for_developers  
+## <a name="firefox20"/> Firefox 20 (2013/04/02)
+https://developer.mozilla.org/ja/docs/Firefox_20_for_developers  
+## <a name="firefox19"/> Firefox 19 (2013/02/18)
+https://developer.mozilla.org/ja/docs/Firefox_19_for_developers  
+
+
+* ？？？ [Android 版でタブ毎のプライベートブラウジング](https://bugzilla.mozilla.org/show_bug.cgi?id=582244)
+
+* ？？？ Persona: [Firefox へのサインイン (BrowserIDサポートの組み込み)](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)
+
+* ？？？[ダウンロードマネージャがパネルに](https://bugzilla.mozilla.org/show_bug.cgi?id=564934) - 最初 Fx14 で初期実装されたが当面 Nightly だけで、UI 改善とバグ修正継続中 - `browser.download.useToolkitUI`=true で有効化
+
+* locationbar:
+	* [任意サイトを検索エンジンとして登録](https://bugzilla.mozilla.org/show_bug.cgi?id=482229)
+
+* Perf:
+	* ？？？ [DLBI (Display List Based Invalidation)](https://bugzilla.mozilla.org/show_bug.cgi?id=539356) - 投入後バックアウト
+
+* security:
+	* [TLC 1.1 に対応](https://bugzilla.mozilla.org/show_bug.cgi?id=565047) - [デフォルトオンに](https://bugzilla.mozilla.org/show_bug.cgi?id=733647) するのはまだ
+
+
+## <a name="firefox18"/> Firefox 18 (week of 2013/01/06)
+https://developer.mozilla.org/ja/docs/Firefox_18_for_developers  
+
+6週間毎だと 2013/01/01 だが元日は不味いのでリリース日は一週間ほどずらす。以後また 6 週間毎にリリース予定。
+
+* perf:
+	* [Azure Canvas が全プラットフォームでデフォルト有効に](http://featherweightmusings.blogspot.de/2012/09/azure-canvas-on-by-default.html) - about:support で AzureBackend を確認可能
+
+* JavaScript:
+	* [**IonMonkey**](https://blog.mozilla.org/javascript/2012/09/12/ionmonkey-in-firefox-18/)
+
+* WebDev
+	* [**W3C Touch Event サポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=726615) - Windows 7~ のみ、MozTouch は廃止
+	* ？？？ E4X の廃止 (Fx17 で Content E4X 無効化)
+	* \<ol\> の [reversed 属性をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=601912)
+	* window.devicePixelRatio をサポート
+
+* Harmony
+	* [Direct Proxies](http://wiki.ecmascript.org/doku.php?id=harmony:direct_proxies) を [サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=703537)
+
+* DevTools:
+	* 右クリックメニューの要素をインスペクトを無効にする [devtools.inspector.enabled 設定の導入](https://bugzilla.mozilla.org/show_bug.cgi?id=736465)
+	* debugger protocol で [remote profiling サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=751034) - UI はまだ
+
+* WebAPI
+	* [Battery API - Mac OS X backend](https://bugzilla.mozilla.org/show_bug.cgi?id=696045) - これで一通りか
+	* [FM Radio サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=749053)
+	* [Web Payment (navigator.mozPay)](https://wiki.mozilla.org/WebAPI/WebPayment) を [サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=767818) - B2G only
+
+* Android
+	* [セーフブラウジングに最初に対応したブラウザ](http://www.morbo.org/2012/10/phishing-protection-on-mobile.html) リリース版としては [Opera Mobile 12.1 が先](http://www.opera.com/press/releases/2012/10/09/)
+	* タブの切り替えが高速に
+
+
+
 ## <a name="firefox17"/> Firefox 17 = ESR 17 (2012/11/20)
+https://developer.mozilla.org/ja/docs/Firefox_17_for_developers  
+https://hacks.mozilla.org/2012/08/aurora-17-is-out/  
+https://hacks.mozilla.org/2012/09/html-editing-and-other-improvements-in-firefox-17-developer-tools/  
 
 
 * [Mac OS 10.5 Leopard サポート終了](https://bugzilla.mozilla.org/show_bug.cgi?id=772682) - [当初は 13 に向けての議論だった](http://groups.google.com/group/mozilla.dev.planning/browse_thread/thread/ef440e54381b344a)
 * [Mac のビルドを gcc 4.2 から clang でのビルドに切り替え](https://groups.google.com/forum/?fromgroups#!topic/mozilla.dev.platform/GCz92zrldn4) - [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=733905)
 
-* ？？？ Startup:
-	* [セッション復元の高速化](https://bugzilla.mozilla.org/show_bug.cgi?id=744934)
-* ？？？ Persona: [Firefox へのサインイン (BrowserIDサポートの組み込み)](https://wiki.mozilla.org/Identity/Features/Sign_into_the_browser)
-* **about:apps ページを実装**
-* ？？？ Apps In The Cloud
+* **about:apps ページを仮実装**
+
+* Mountain Lion (OS X 10.8)
+	* [通知を Growl でなく通知センターに](https://bugzilla.mozilla.org/show_bug.cgi?id=728106)
 
 * Locationbar:
 	* テーマを[新しいデザイン](https://bug587909.bugzilla.mozilla.org/attachment.cgi?id=634747)に更新。入力文字列にマッチした部分を太字でなく背景色付きに、スターの位置や色を変更
+	* [タブの追加・削除・並べ替えがアニメーションされるように](http://www.youtube.com/watch?v=e6RqBX_VNAM)
+
+* [自動更新確認間隔を 24 時間から 12 時間に一度に](https://bugzilla.mozilla.org/show_bug.cgi?id=803181)
+
+* Security:
+	* [一部ドメインに対して HSTS をデフォルトオンに](https://blog.mozilla.org/security/2012/11/01/preloading-hsts/) - [Chrome のリスト](https://src.chromium.org/viewvc/chrome/trunk/src/net/base/transport_security_state_static.json) をベースにして調整
 
 * Perf:
 	* [新規タブページのプリロード](http://timtaubert.de/blog/2012/08/snappy-fixing-new-tab-page-performance-regressions/) - browser.newtab.preload でオンに
 	* [CSS Animation 非同期化](https://bugzilla.mozilla.org/show_bug.cgi?id=706179)
-
-* Harmony:
-	* Map/Set が iterable に - for (let [key,val] of map){...} とかできるように
-
-* WebDev:
-	* [@supports サポート](http://mcc.id.au/blog/2012/08/supports)
-	
-
-* DevTools:
-	* [SouceMap](https://github.com/mozilla/source-map) の[バックエンド実装完了](https://bugzilla.mozilla.org/show_bug.cgi?id=669999) - [あとはデバッガへの統合](https://bugzilla.mozilla.org/show_bug.cgi?id=771597)
-
-* WebAPI:
-	* [Web Activities](https://wiki.mozilla.org/WebAPI/WebActivities) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=715814)
-
-
-## <a name="firefox16"/> Firefox 16 (2012/10/09)
-
-* ？？？ [ARMv6 サポート？](http://blog.lassey.us/2012/07/25/armv6-support-on-aurora/)
-
-* [Social API のベースが入った](https://bugzilla.mozilla.org/show_bug.cgi?id=765874) - 未完、デフォルトオフ
-
-* Perf:
-	* ？？？ [DLBI (Display List Based Invalidation)](https://bugzilla.mozilla.org/show_bug.cgi?id=539356) - 投入後バックアウト
-
-* Memory:
-	* [Incremental GC](https://bugzilla.mozilla.org/show_bug.cgi?id=735099) - [Fx13 で投入された](https://bugzilla.mozilla.org/show_bug.cgi?id=641025)がすぐ[バックアウトされ](https://bugzilla.mozilla.org/show_bug.cgi?id=734946) また有効化されたが[15 では再度バックアウト](https://bugzilla.mozilla.org/show_bug.cgi?id=768688) - Compartment GC からの変更。about:support で表示されるのはバイナリアドオンのために無効化されているかどうかであって、[設定で無効化されているケースでも Incremental GC: 1 となる](https://bugzilla.mozilla.org/show_bug.cgi?id=734946#c10)
-
-* DevTools:
-	* ？？？ 開発者ツールバーがデフォルト有効に
-	* **リモートデバッガ**を搭載 - デフォルト無効なので devtools.debugger.remote-enabled=true でオンに
-	* [GCLI にコマンドを追加](https://bugzilla.mozilla.org/show_bug.cgi?id=771555) - addon, resize, restart, cookie, pagemanip
+	* [DOM から外れた画像は破棄するように](https://bugzilla.mozilla.org/show_bug.cgi?id=683290)
 
 * UserAgent:
 	* ？？？ デスクトップ版でも [Gecko/<date> を Gecko/<version> に変更](https://bugzilla.mozilla.org/show_bug.cgi?id=588909) - Android には Fennec 11 で導入済み - 16でもバックアウトされるかも？
@@ -91,6 +137,51 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 	* Mozilla/5.0 (Windows NT 6.1; rv:16.0) **Gecko/16.0** **Firefox/16.0**
 	* Mozilla/5.0 (Macintosh; Intel Mac OS X 10.7; rv:16.0) **Gecko/16.0** **Firefox/16.0**
 	* Mozilla/5.0 (X11; Linux i686; rv:16.0) **Gecko/16.0** **Firefox/16.0**
+
+* Harmony:
+	* Map/Set が iterable に - for (let [key,val] of map){...} とかできるように
+	* [Harmony の ParallelArray](http://wiki.ecmascript.org/doku.php?id=strawman:data_parallelism) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=778559) - 当初 [RiverTrail](https://github.com/rivertrail/rivertrail/wiki) と呼ばれていたもの。初期実装は IonMonkey 側だったが今回から Central に投入
+	* String が [startWith, endWith, contains メソッドをサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=772733)
+
+* WebDev:
+	* [@supports サポート](http://mcc.id.au/blog/2012/08/supports)
+	* [`<iframe sandbox=...>` のサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=341604)
+	* [E4X が Content でデフォルト無効化](https://bugzilla.mozilla.org/show_bug.cgi?id=778851) -  javascript.options.xml.content と javascript.options.xml.chrome で有効無効切り替えられる[設定を Fx 16 で導入済み](https://bugzilla.mozilla.org/show_bug.cgi?id=753542)
+	* \<iframe\> の [sandbox 属性をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=341604)
+	* \<input\> に [inputmode 属性の部分的サポートを追加](https://bugzilla.mozilla.org/show_bug.cgi?id=746142) - WHATWG 最新仕様とも少し異なっている状況
+	* [Opus マルチチャンネルオーディオをサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=748144)
+
+
+* DevTools:
+	* [HTML TreeEditor](https://wiki.mozilla.org/DevTools/Features/HTMLTreeEditor) 搭載 - 既存属性以外もフル機能で [HTML のリアルタイム編集が可能に](https://hacks.mozilla.org/2012/09/html-editing-and-other-improvements-in-firefox-17-developer-tools/)
+	* [SouceMap](https://github.com/mozilla/source-map) の[バックエンド実装完了](https://bugzilla.mozilla.org/show_bug.cgi?id=669999) - [あとはデバッガへの統合](https://bugzilla.mozilla.org/show_bug.cgi?id=771597)
+
+* WebAPI:
+	* [Web Activities](https://wiki.mozilla.org/WebAPI/WebActivities) を[実装](https://bugzilla.mozilla.org/show_bug.cgi?id=715814)
+	* [Archive API](https://bugzilla.mozilla.org/show_bug.cgi?id=772434) - ZIP ファイルの Blob オブジェクトの中身にアクセス
+
+* Kilimanjaro:
+	* Android Apps: アプリメニューで [Native Install](https://bugzilla.mozilla.org/show_bug.cgi?id=738546)
+
+
+
+## <a name="firefox16"/> Firefox 16 (2012/10/09)
+https://developer.mozilla.org/ja/docs/Firefox_16_for_developers  
+https://hacks.mozilla.org/2012/07/aurora-16-is-out/  
+
+* 16b2 から [ARMv6 サポート](http://blog.lassey.us/2012/07/25/armv6-support-on-aurora/)
+
+* [Social API のベースが入った](https://bugzilla.mozilla.org/show_bug.cgi?id=765874) - 未完、デフォルトオフ
+* Security:
+	* security.enable_md5_signatures=false として[MD5 証明書を不可に](https://bugzilla.mozilla.org/show_bug.cgi?id=650355#c26)
+
+* Memory:
+	* [Incremental GC](https://bugzilla.mozilla.org/show_bug.cgi?id=735099) - [Fx13 で投入された](https://bugzilla.mozilla.org/show_bug.cgi?id=641025)がすぐ[バックアウトされ](https://bugzilla.mozilla.org/show_bug.cgi?id=734946) また有効化されたが[15 では再度バックアウト](https://bugzilla.mozilla.org/show_bug.cgi?id=768688) - Compartment GC からの変更。about:support で表示されるのはバイナリアドオンのために無効化されているかどうかであって、[設定で無効化されているケースでも Incremental GC: 1 となる](https://bugzilla.mozilla.org/show_bug.cgi?id=734946#c10)
+
+* DevTools:
+	* 開発者ツールバーがデフォルト有効に
+	* **リモートデバッガ**を搭載 - デフォルト無効なので devtools.debugger.remote-enabled=true でオンに
+	* [GCLI にコマンドを追加](https://bugzilla.mozilla.org/show_bug.cgi?id=771555) - addon, resize, restart, cookie, pagemanip
 
 * WebDev:
 	* [Microdata API サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=591467)
@@ -105,23 +196,15 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 	* [IndexedDB を接頭辞なしに](https://bugzilla.mozilla.org/show_bug.cgi?id=726378)
 
 * Android:
-	* **Reading List** 機能を実装
-	* [**Request Desktop Site**](https://bugzilla.mozilla.org/show_bug.cgi?id=766406) - ドメイン名が m であるときに移動、UserAgent 変更、YouTube 向け対応など
-		* `Mozilla/5.0 (X11; Linux x86_64; rv:16.0) Gecko/20100101 Firefox/16.0` のように Linux の UA に切り替わる
+	* **リーダーモードとリーディングリスト**
 	* **ページ中の画像を長押しで共有**
 	* スマートバー長押しでメニューを表示(再実装) - 貼り付け、貼り付けて移動、共有、アドレスをコピー、ホーム画面に追加
 	* URL の `http://` は非表示に
 	* Accessibility: [**キーボードナビゲーション**に対応](http://www.marcozehe.de/2012/06/13/quick-navigation-keys-now-in-nightly-builds-of-firefox-native-for-android/)
 
-* Kilimanjaro:
-	* ？？？ Android Apps: Native Install https://bugzilla.mozilla.org/show_bug.cgi?id=738546
-
-* ？？？[ダウンロードマネージャがパネルに](https://bugzilla.mozilla.org/show_bug.cgi?id=564934) - 最初 Fx14 で実装されたが当面 Nightly だけに
-
-
 
 ## <a name="firefox15"/> Firefox 15 (2012/08/28)
-https://developer.mozilla.org/en/Firefox_15_for_developers  
+https://developer.mozilla.org/ja/docs/Firefox_15_for_developers  
 https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-firefox-aurora-15/  
 
 **Native UI Tablet**
@@ -129,7 +212,7 @@ https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-fi
 * ブラウザ組み込みの安全なリーダとして [PDF.js アドオンをデフォルト同梱に](https://bugzilla.mozilla.org/show_bug.cgi?id=714712)
 
 * Silent Update:
-	* [バックグラウンドアップデートに対応](https://bugzilla.mozilla.org/show_bug.cgi?id=307181) - これでサイレントアップデート化完了？、但し今のところデフォルト無効
+	* [バックグラウンドアップデートに対応](https://bugzilla.mozilla.org/show_bug.cgi?id=307181) - [これでサイレントアップデート化完了](http://ehsanakhgari.org/blog/2012-08-28/firefox-15-updates-are-now-more-silent)
 
 * [Linux にも Web アプリをインストール](https://bugzilla.mozilla.org/show_bug.cgi?id=744193) - Win/Mac は Firefox 14 で対応済み
 
@@ -143,6 +226,7 @@ https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-fi
 	* [画像拡大縮小時の linear vs nearest の選択も賢くなった](https://bugzilla.mozilla.org/show_bug.cgi?id=750598)
 	* [角丸ビデオでも GPU アクセラレーション有効に](https://bugzilla.mozilla.org/show_bug.cgi?id=716439)
 	* 新しいタブページ用の[ページサムネイル生成は選択しているタブに限定](https://bugzilla.mozilla.org/show_bug.cgi?id=744152) - 一方でタイムアウト時間は 2s -> 1s に短縮
+	* WebGL で[圧縮テクスチャ](https://developer.mozilla.org/ja/docs/WebGL/Using_Extensions#WEBGL_compressed_texture_s3tc)に対応
 
 * Codec:
 	* [Opus Codec](http://opus-codec.org/) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=674225) - media.opus.enabled=true で有効化 -> [デフォルト有効に](https://bugzilla.mozilla.org/show_bug.cgi?id=772341)
@@ -152,36 +236,45 @@ https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-fi
 	* [HTML5 Forms の placeholder を空のフォームにフォーカスしている時も表示](https://bugzilla.mozilla.org/show_bug.cgi?id=673873)
 
 * WebDev:
-	* [SPDY v3 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=737470)
-	* [TypedArray の DataView](https://developer.mozilla.org/en/JavaScript_typed_arrays/DataView) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=575688)
+	* [SPDY v3 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=737470) - `network.http.spdy.enabled.v3`=true で有効化
+	* [TypedArray の DataView](https://developer.mozilla.org/ja/JavaScript_typed_arrays/DataView) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=575688)
 	* [form/file のアップロードでファイルの種類を指定する accept 属性をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=377624)
 	* getModifierState() - [KeyboardEvent](https://bugzilla.mozilla.org/show_bug.cgi?id=630811) & [MouseEvent](https://bugzilla.mozilla.org/show_bug.cgi?id=731878) by masayuki
 	* [Unicode 仕様通りの text-transform サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=744357) - 以前はドイツ語の ß->SS だけだった
 	* [**High Resolusion Time**](http://www.w3.org/TR/hr-time/) の [window.performance.now() をサポート](https://bugzilla.mozilla.org/show_bug.cgi/showdependencytree.cgi?id=539095)
-	* [word-break](https://developer.mozilla.org/en/CSS/word-break) に対応
+	* [word-break](https://developer.mozilla.org/ja/CSS/word-break) に対応
+	* [font-feature-settings](https://developer.mozilla.org/ja/docs/CSS/font-feature-settings) の構文を更新
+	* border-image が接頭辞無しで最新仕様に対応
+	* \<audio\>, \<video\> で `played` 属性をサポート - 値は [TimeRanges](https://developer.mozilla.org/ja/docs/DOM/TimeRanges)
+	* \<font\> 要素の非標準属性 `font-weight`, `point-size` サポート削除
 
 * DevTools:
 	* [**レスポンシブモード**を搭載](https://bugzilla.mozilla.org/show_bug.cgi?id=749628)
 	* インスペクタに[**レイアウトビュー**を追加](https://bugzilla.mozilla.org/show_bug.cgi?id=683954) - Fx14 からデフォルトオフで入っていた
 	* **JavaScript デバッガ**がデフォルト有効に (devtools.debugger.enabled=true)
 	* リモートデバッガも devtools.debugger.remote-enabled=true で有効化可能
-	* 開発者ツールバー (GCLI + ツール起動ボタン) を搭載 - devtools.toolbar.enabled=true にすると有効に - [Mozilla Links の解説記事](http://mozillalinks.org/2012/06/meet-firefoxs-web-developer-command-line-and-toolbar/)
+	* 開発者ツールバー (GCLI + ツール起動ボタン) を搭載 - devtools.toolbar.enabled=true にすると有効に - [Mozilla Links の解説記事](http://mozillalinks.org/2012/06/meet-firefoxs-web-developer-command-line-and-toolbar/), [Hacks Blog の解説記事](https://hacks.mozilla.org/2012/08/new-firefox-command-line-helps-you-develop-faster/)
 
 
 * WebAPI:
 	* [Senser API](http://dvcs.w3.org/hg/dap/raw-file/tip/sensor-api/Overview.html) の [**近接センサー** (deviceproximity イベント)](https://bugzilla.mozilla.org/show_bug.cgi?id=738131) に対応
 	* [Senser API](http://dvcs.w3.org/hg/dap/raw-file/tip/sensor-api/Overview.html) の [**光センサー** (devicelight イベント)](https://bugzilla.mozilla.org/show_bug.cgi?id=738465) に対応
 	* [**MediaStorage (DeviceStorage)** API](https://wiki.mozilla.org/WebAPI/DeviceStorageAPI) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=717103) - device.storage.enabled=true にすると有効に
+	* [FileHandle API](https://wiki.mozilla.org/WebAPI/FileHandleAPI) を実装
+	* [Blob](https://developer.mozilla.org/ja/docs/DOM/Blob) コンストラクタに ArrayBuffer だけでなく [ArrayBufferView も渡せるように](https://bugzilla.mozilla.org/show_bug.cgi?id=752402)
 
 * JavaScript:
 	* [ECMA Harmony の**関数デフォルトパラメータ**](https://bugzilla.mozilla.org/show_bug.cgi?id=757676)
-	* ECMAScript 6th の [rest parameter](https://developer.mozilla.org/en/JavaScript/Reference/rest_parameters)
+	* ECMAScript 6th の [rest parameter](https://developer.mozilla.org/ja/JavaScript/Reference/rest_parameters)
 	
 * Android:
 	* [Android 3.x でも Flash 対応](https://bugzilla.mozilla.org/show_bug.cgi?id=687267)
+	* [**Request Desktop Site**](https://bugzilla.mozilla.org/show_bug.cgi?id=766406) - ドメイン名が m であるときに移動、UserAgent 変更、YouTube 向け対応など
+		* `Mozilla/5.0 (X11; Linux x86_64; rv:16.0) Gecko/20100101 Firefox/16.0` のように Linux の UA に切り替わる
 	* **[テキストを範囲選択してコピー](https://bugzilla.mozilla.org/show_bug.cgi?id=695173)**に再対応
 	* **[ページ内検索](https://bugzilla.mozilla.org/show_bug.cgi?id=695172)**に再対応 - メニュー -> その他 -> Find in Page
 	* Migration: [**Android 標準ブラウザからのブックマークインポート**](https://bugzilla.mozilla.org/show_bug.cgi?id=710330)
+	* プライベートデータの消去で対象とする項目を選択できるようになった
 	* タブが1つの時でも右上のボタンをクリックするとタブ一覧画面が表示されるようになった
 	* タブ一覧で左右にスライドするとタブを閉じられるようになった
 	* タブ一覧画面の表示がスライドアニメーションして出てくるように
@@ -192,7 +285,7 @@ https://hacks.mozilla.org/2012/07/debugger-responsive-design-view-and-more-in-fi
 
 
 ## <a name="firefox14"/> Firefox 14 (2012/07/17)
-https://developer.mozilla.org/en/Firefox_14_for_developers  
+https://developer.mozilla.org/ja/docs/Firefox_14_for_developers  
 http://beta.elchi3.de/doctracker/#list=fx&version=14.0  
 http://hacks.mozilla.org/2012/04/aurora-14-is-out-whats-new-in-it/  
 http://blog.mozilla.org/futurereleases/2012/04/27/firefoxaurora14/  
@@ -233,7 +326,7 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 	* [サムネイル画像の生成は選択タブだけに](https://bugzilla.mozilla.org/show_bug.cgi?id=744152)
 
 * WebDev: 
-	* [**Pointer Lock API**](https://developer.mozilla.org/en/API/Pointer_Lock_API) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=633602)
+	* [**Pointer Lock API**](https://developer.mozilla.org/ja/API/Pointer_Lock_API) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=633602)
 	* [`border-image` を最新仕様に合わせて更新](https://bugzilla.mozilla.org/show_bug.cgi?id=497995) - [詳しい解説と活用例](http://dbaron.org/log/20120612-border-image) Fx12 に導入後バックアウトされていた
 	* [DOM 4 Core の Mutation Observer](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html#mutation-observers) を[サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=641821)
 
@@ -264,7 +357,7 @@ http://blog.mozilla.org/futurereleases/2012/05/15/new-firefox-for-android-beta-i
 
 
 ## <a name="firefox13"/> Firefox 13 (2012/06/05)
-https://developer.mozilla.org/en/Firefox_13_for_developers  
+https://developer.mozilla.org/ja/docs/Firefox_13_for_developers  
 http://hacks.mozilla.org/2012/03/firefox-aurora-13-is-out-spdy-on-by-default-and-a-list-of-other-improvements/  
 http://hacks.mozilla.org/2012/03/firefox-aurora-13-developer-tools-updates/  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/13.0  
@@ -320,7 +413,7 @@ https://hacks.mozilla.org/2012/05/getting-snappy-performance-optimisations-in-fi
 	* Style Editor & Scratchpad で行番号をクリックするとその行のコードを選択
 	* [Scrachpad と StyleEditor のデザインをテーマがカスタマイズ可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=721324)
 	* [ソース表示のリンクコンテキストメニューに「リンクのURLをコピー」が追加](https://bugzilla.mozilla.org/show_bug.cgi?id=469434)
-	* [ゾンビコンパートメント](https://developer.mozilla.org/en/Zombie_Compartments)を発見しやすくするため [about:compartments ページ追加](https://bugzilla.mozilla.org/show_bug.cgi?id=702300)
+	* [ゾンビコンパートメント](https://developer.mozilla.org/ja/Zombie_Compartments)を発見しやすくするため [about:compartments ページ追加](https://bugzilla.mozilla.org/show_bug.cgi?id=702300)
 
 * Apps: [Web Apps JS API](https://developer.mozilla.org/en/Apps/Apps_JavaScript_API) [をサポート](https://bugzilla.mozilla.org/show_bug.cgi?id=697006)
 
@@ -524,7 +617,7 @@ http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/
 	* [GCLI](https://wiki.mozilla.org/DevTools/Features/GCLI) のプロトタイプ（まだ実用じゃない）をデフォルトオフで同梱
 
 * CSS: [**3D Transform**](https://bugzilla.mozilla.org/show_bug.cgi?id=505115)
-* JavaScript: Strict Mode で E4X が利用不可能に
+* JavaScript: [Strict Mode で E4X が利用不可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=695577)
 * Design: [Graphite2 サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=631479)
 * Workers: [**`Worker(dataURL)`** が可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=699857) 
 * WebDev:
@@ -603,7 +696,7 @@ https://dev.mozilla.jp/2011/10/compatibility-for-firefox-9/
 http://blog.mozilla.com/futurereleases/2011/08/19/firefoxaurora8/  
 http://blog.mozilla.com/futurereleases/2011/09/30/firefoxbeta8/  
 http://hacks.mozilla.org/2011/08/aurora8/  
-https://developer.mozilla.org/ja/Firefox_8_for_developers  
+https://developer.mozilla.org/ja/docs/Firefox_8_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/8.0  
 https://dev.mozilla.jp/2011/09/add-on-compatibility-for-firefox-8/  
 https://developer.mozilla.org/en/Firefox/Updating_add-ons_for_Firefox_8  
@@ -647,7 +740,7 @@ https://dev.mozilla.jp/2011/08/firefox7/
 http://blog.mozilla.com/futurereleases/2011/07/07/firefoxaurora7/  
 http://blog.mozilla.com/futurereleases/2011/08/18/firefoxbeta7/  
 http://hacks.mozilla.org/2011/07/aurora7/  
-https://developer.mozilla.org/ja/Firefox_7_for_developers  
+https://developer.mozilla.org/ja/docs/Firefox_7_for_developers  
 https://dev.mozilla.jp/2011/08/firefox7-backward-compatibility/  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/7.0  
 https://dev.mozilla.jp/2011/07/firefox-7-compat-looking-to-8/  
@@ -702,7 +795,7 @@ https://dev.mozilla.jp/2011/07/firefox-7-compat-looking-to-8/
 ## <a name="firefox6"/> Firefox 6 (2011/08/16)
 http://blog.mozilla.com/futurereleases/2011/07/08/firefoxbeta6-0-2/  
 http://blog.mozilla.com/futurereleases/2011/05/27/firefoxaurora/  
-https://developer.mozilla.org/ja/Firefox_6_for_developers  
+https://developer.mozilla.org/ja/docs/Firefox_6_for_developers  
 http://hacks.mozilla.org/2011/05/aurora-6-is-here/  
 https://dev.mozilla.jp/2011/06/firefox6-backward-compatibility/  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/6.0  
@@ -753,7 +846,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/6.0
 
 ## <a name="firefox5"/> Firefox 5 (2011/06/21)
 http://blog.mozilla.com/futurereleases/2011/05/20/firefoxbeta/  
-https://developer.mozilla.org/ja/Firefox_5_for_developers  
+https://developer.mozilla.org/ja/docs/Firefox_5_for_developers  
 https://dev.mozilla.jp/2011/06/firefox5-backward-compatibility/  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/5.0  
 https://dev.mozilla.jp/2011/06/making-compatible-with-firefox-5-and-6/  
@@ -772,9 +865,11 @@ https://dev.mozilla.jp/2011/06/making-compatible-with-firefox-5-and-6/
 
 
 ## <a name="firefox4"/> Firefox 4 (2011/03/22)
-https://developer.mozilla.org/ja/Firefox_4_for_developers  
+https://developer.mozilla.org/ja/docs/Firefox_4_for_developers  
 https://developer.mozilla.org/en/New_in_JavaScript_1.8.5  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0  
+
+* 2012/06/30 から TestPilot を開始。大規模なユーザ調査データを元とした UI 設計を開始したバージョン
 
 * [Mac OS X 10.4 や PPC 版はサポート終了、10.5 以降の Intel Mac のみ対応に](http://support.mozilla.org/ja/kb/firefox-no-longer-works-mac-os-x-104-or-powerpc-pr)
 
@@ -803,7 +898,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/4.0
 
 
 ## <a name="firefox3.6"/> Firefox 3.6 (2010-01-21)
-https://developer.mozilla.org/ja/Firefox_3.6_for_developers  
+https://developer.mozilla.org/ja/docs/Firefox_3.6_for_developers  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.6  
 
 * [2012/04/23 にサポート終了](http://mozilla.jp/blog/entry/9135/)
@@ -843,7 +938,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.6
 
 
 ## <a name="firefox3.5"/> Firefox 3.5 (2009/06/30) 
-https://developer.mozilla.org/ja/Firefox_3.5_for_developers  
+https://developer.mozilla.org/ja/docs/Firefox_3.5_for_developers  
 https://developer.mozilla.org/ja/New_in_JavaScript_1.8.1  
 https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.5  
 
@@ -862,7 +957,7 @@ https://addons.mozilla.org/ja/firefox/compatibility/dashboard/3.5
 
 
 ## <a name="firefox3"/> Firefox 3 (2008/06/17)
-https://developer.mozilla.org/ja/Firefox_3_for_developers  
+https://developer.mozilla.org/ja/docs/Firefox_3_for_developers  
 https://developer.mozilla.org/ja/Updating_web_applications_for_Firefox_3  
 https://developer.mozilla.org/ja/Updating_extensions_for_Firefox_3  
 https://developer.mozilla.org/ja/New_in_JavaScript_1.8  
@@ -906,7 +1001,7 @@ http://level.s69.xrea.com/mozilla/index.cgi?id=Firefox30new
 
 
 ## <a name="firefox2"/> Firefox 2 (2006/10/24)
-https://developer.mozilla.org/ja/Firefox_2_for_developers  
+https://developer.mozilla.org/ja/docs/Firefox_2_for_developers  
 https://developer.mozilla.org/ja/JavaScript/New_in_JavaScript/1.7  
 
 * CodeName: Bon Echo
@@ -919,7 +1014,7 @@ https://developer.mozilla.org/ja/JavaScript/New_in_JavaScript/1.7
 
 
 ## <a name="firefox1.5"/> Firefox 1.5 (2005/11/29)
-https://developer.mozilla.org/ja/Firefox_1.5_for_developers  
+https://developer.mozilla.org/ja/docs/Firefox_1.5_for_developers  
 
 * CodeName: Deer Park
 * SVG+XHTML

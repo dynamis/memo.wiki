@@ -28,10 +28,13 @@ Kraken 1.1: http://krakenbenchmark.mozilla.org/
 Kraken 1.1 mirror: http://kraken-mirror.googlecode.com/svn/trunk/kraken/hosted/index.html  
 SunSpider 0.9.1: http://www2.webkit.org/perf/sunspider/sunspider.html   
 SunSpider 0.9.1x50: http://sunspider-mod.googlecode.com/svn/data/hosted/sunspider.html   
+Octane (v1=rev7): http://octane-benchmark.googlecode.com/svn/latest/index.html  
+Octane は Chrome だけ高速な件について: https://hacks.mozilla.org/2012/08/no-single-benchmark-for-the-web/  
 V8 Bench v7: http://v8.googlecode.com/svn/data/benchmarks/v7/run.html   
 V8 Bench v6: http://v8.googlecode.com/svn/data/benchmarks/v6/run.html   
 Dromaeo: http://dromaeo.com/   
 Spinning Balls: http://v8.googlecode.com/svn/branches/bleeding_edge/benchmarks/spinning-balls/index.html
+Box2D: http://kripken.github.com/misc-js-benchmarks/box2d/  
 
 
 

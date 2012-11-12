@@ -1,3 +1,7 @@
+## Safari on iOS6
+https://www.x-fit.jp/tips/131
+
+
 ## Safari on iOS5
 http://www.mobilexweb.com/blog/ios-5-iphone-and-ipad-html5
 
