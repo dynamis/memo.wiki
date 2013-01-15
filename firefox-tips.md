@@ -8,6 +8,9 @@
 	* キーボード https://support.mozilla.org/ja/kb/Keyboard%20shortcuts
 	* マウス https://support.mozilla.org/ja/kb/Mouse%20shortcuts
 
+* コンテキストメニュー
+	* contextmenu イベントの preventDefault() が呼ばれていてもShift キーを押しながらだと Firefox のコンテキストメニューを優先表示可能
+
 * オートスクロール
 	* 中ボタンクリック後マウスポインタを動かすと自動スクロール
 
@@ -78,6 +81,7 @@
 * 新規タブページ
 	* 背景画像の設定方法 http://mozillalinks.org/2012/06/wallpaper-your-firefox-new-tab-page/
 
+
 ## DevTools
 * ソース表示
 	* ページ中のテキストを範囲選択すると右クリックメニューに「選択した部分のソースを表示」が可能になる
@@ -109,6 +113,9 @@
 	* 
 	* [Websocket の送受信データ確認](http://updates.html5rocks.com/2012/05/Websocket-Frame-Inspection-now-in-Chrome-DevTools)
 
+
+## Debug
+* `nglayout.debug.paint_flashing=true` にすると再描画された部分をカラーリング表示
 
 
 ## Firebug

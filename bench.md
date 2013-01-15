@@ -22,6 +22,9 @@ WebGL@Mac: NVIDIA Corporation -- NVIDIA GeForce 320M OpenGL Engine -- 2.1 NVIDIA
 * Safari: https://github.com/dynamis/memo/wiki/bench-safari
 
 
+## <a name="collection"/>Benchmark list page
+* https://wiki.mozilla.org/Benchmarks
+
 
 ## <a name="js"/>JavaScript Bench
 Kraken 1.1: http://krakenbenchmark.mozilla.org/  

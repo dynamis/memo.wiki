@@ -134,6 +134,9 @@ http://dnt.mozilla.org/
 広義の DNT と狭義の DNT - トラッキング対策機能全般と DNT HTTP Header によるもの
 
 ### DNT Header History
+* 参考記事
+	* http://thenextweb.com/apps/2012/11/25/everything-you-need-to-know-about-do-not-track-currently-featuring-microsoft-vs-google-and-mozilla/
+
 * 以前は X-Behavioral-Ad-Opt-Out: 1 ヘッダが提案されていた。
 	* ex: https://addons.mozilla.org/ja/firefox/addon/universal-behavioral-advertisi/
 * Mozilla が取り組む際には最初 X-Do-Not-Track: 1 を検討していたが Stanford の donottrack.us などとも議論して [DNT: 1 とすることになった。](http://blog.mozilla.org/privacy/2011/01/31/dnt-1-tell-sites-i-do-not-want-to-be-tracked/)
