@@ -83,6 +83,9 @@
 
 
 ## DevTools
+* ツールバー
+  * ツールバーを下でなく右に表示するには `devtools.toolbox.sideEnabled=true` とする
+
 * ソース表示
 	* ページ中のテキストを範囲選択すると右クリックメニューに「選択した部分のソースを表示」が可能になる
 
@@ -100,12 +103,13 @@
 
 * スクラッチパッド
 	* 実行、調査、表示の機能は範囲選択して右クリックメニューでも実行可能。その場合選択された部分だけが実行されるのでコードを書き直さずとも特定の変数の調査などができて便利
-	* 名前空間は独立したサンドボックス。Web ページのグローバル変数を定義する時は window.foo=0; などと window 経由でアクセスする
+	* 名前空間は独立したサンドボックス。Web ページのグローバル変数を定義する時は `window.foo=0;` などと window 経由でアクセスする
+	* 実行メニュー → 変数をリセット で変数や定数をリセットできる。書いてるコードは残るのでちょっと書き換えて再実行するときに便利。
 	* 実行コンテキストを Web ページから Chrome へと切り替えたい場合は `devtools.chrome.enabled=true` とすると「実行環境」メニューが追加され選択できるようになる
 	* [ヘルプメニューを追加](https://bugzilla.mozilla.org/show_bug.cgi?id=650760) - リンク先は [MDN のページ](https://developer.mozilla.org/ja/Tools/Scratchpad)
 
 *レスポンシブデザインビュー
-	* プリセット値は devtools.responsiveUI.presets pref に JSON 文字列でカスタマイズ可能
+	* プリセット値は `devtools.responsiveUI.presets` pref に JSON 文字列でカスタマイズ可能
 	* `[{"width": 320, "height": 480},{"width": 360, "height": 640},{"width": 480, "height": 800},
 {"width": 768, "height": 1024},{"width": 800, "height": 1280},{"width": 980, "height": 1280},{"width": 1280, "height": 600},{"width": 1920, "height": 900}]`
 

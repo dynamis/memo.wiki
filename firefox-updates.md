@@ -12,6 +12,7 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 
 * UX:
 	* [新規タブページのデザインと機能を刷新](https://wiki.mozilla.org/Firefox/Features/New_Tab_Page_v2)
+	* [タブグループ機能をアドオンに分離](https://bugzilla.mozilla.org/show_bug.cgi?id=836758)
 
 * Desktop https://wiki.mozilla.org/Features/Desktop
 	* [Multi Search](https://wiki.mozilla.org/Features/Desktop/multi-Search)
@@ -20,6 +21,7 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 * Services https://wiki.mozilla.org/Features/Services
 	* [他のマシンのタブを](https://bugzilla.mozilla.org/show_bug.cgi?id=652040) [Panorama のグループに](https://bugzilla.mozilla.org/show_bug.cgi?id=589336)
 	* [Send Tab to Device](https://addons.mozilla.org/en-US/firefox/addon/send-tab-to-device/) - 他のマシンにタブを開く
+	* Persona ログインしたデバイス間でのデータ共有サービス [Attached Services](https://wiki.mozilla.org/Identity/AttachedServices)
 
 * Perf:
 	* [CSS Border/Gradients が厳密に処理しすぎ＆キャッシュせず遅い](http://blog.mozilla.org/tglek/2012/05/01/pushing-the-borders-out-of-firefox-performance/) -> 最終的には UI の HTML 化もあり？
@@ -56,25 +58,63 @@ Features - Jetpack https://wiki.mozilla.org/Features/Jetpack
 	* ？？？[閉じたタブを復元](https://bugzilla.mozilla.org/show_bug.cgi?id=701725) 機能を復元
 
 
+## <a name="firefox23"/> Firefox 23 (2013/08/06)
+https://developer.mozilla.org/ja/docs/Firefox_23_for_developers  
+https://wiki.mozilla.org/Mobile/Fx23_PRD  
+
+
+
+## <a name="firefox22"/> Firefox 22 (2013/06/25)
+https://developer.mozilla.org/ja/docs/Firefox_22_for_developers  
+https://wiki.mozilla.org/Mobile/Fx22_PRD  
+
+
+* WebDev
+  * [Windows7 以降で H.264/AAC/MP3 サポートがデフォルトオンに](http://blog.pearce.org.nz/2013/02/h264aacmp3-support-now-enabled-by.html)
+
 
 ## <a name="firefox21"/> Firefox 21 (2013/05/14)
 https://developer.mozilla.org/ja/docs/Firefox_21_for_developers  
+https://wiki.mozilla.org/Mobile/Fx21_PRD  
+
+
+* UI:
+	* [UI 向けに フォントファイルを同梱](https://bugzilla.mozilla.org/show_bug.cgi?id=831354) - Open Sans, Charis SIL Compact
+	* [DNT に追跡拒否オンオフだけでなく追跡許可を含めた 3 値設定に変更](https://blog.mozilla.org/privacy/2013/01/28/newdntui/)
+
+* Privacy:
+	* ？？？ [サードパーティ Cookie の helfway-block. Safari のように既に Cookie がある場合はサードバーティ Cookie 送受信を許可する設定を追加](https://bugzilla.mozilla.org/show_bug.cgi?id=818340) - [ML での議論](https://groups.google.com/forum/#!topic/mozilla.dev.privacy/E4Xlla-P-Is)
+
+* WebDev:
+	* [HTML5.1 の \<main> 要素に対応](https://bugzilla.mozilla.org/show_bug.cgi?id=820508)
+
+* DevTools:
+	* [Remote Profiling に対応](https://bugzilla.mozilla.org/show_bug.cgi?id=828049)
+
+
 ## <a name="firefox20"/> Firefox 20 (2013/04/02)
 https://developer.mozilla.org/ja/docs/Firefox_20_for_developers  
+https://wiki.mozilla.org/Mobile/Fx20_PRD  
 
 * ？？？ [Firefox Sync 2.0](milos@mozilla.com)
 
+* Plugins:
+	* [一定時間以上応答のないプラグインは停止できるようになった](https://bugzilla.mozilla.org/show_bug.cgi?id=805591)
+
 * Perf:
 	* [IonMonkey - off thread compilation](https://bugzilla.mozilla.org/show_bug.cgi?id=813559)
+	* [CC を省略して終了時間を 30% 短縮](http://taras.glek.net/blog/2013/01/10/snappy-number-48-now-with-faster-shutdown/)
 
 * WebDev:
 	* [download 属性](http://javascript-reverse.tumblr.com/post/37056936789/html5-download-attribute) を [サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=676619)
 	* [about:net-internals を導入](https://bugzilla.mozilla.org/show_bug.cgi?id=783205)
 
 
+
 ## <a name="firefox19"/> Firefox 19 (2013/02/18)
 https://developer.mozilla.org/ja/docs/Firefox_19_for_developers  
 https://wiki.mozilla.org/Mobile/Fx19  
+https://wiki.mozilla.org/Mobile/Fx19_PRD  
 
 
 * ？？？[ダウンロードマネージャがパネルに](https://bugzilla.mozilla.org/show_bug.cgi?id=564934) - 最初 Fx14 で初期実装されたが当面 Nightly だけで、UI 改善とバグ修正継続中 - `browser.download.useToolkitUI`=true で有効化
@@ -85,6 +125,8 @@ https://wiki.mozilla.org/Mobile/Fx19
 * Perf:
 	* ？？？ [DLBI (Display List Based Invalidation)](https://bugzilla.mozilla.org/show_bug.cgi?id=539356) - 投入後バックアウト
 	* ？？？ [Flash などプラグインが xx 秒以上ハングしたらその旨表示する](https://wiki.mozilla.org/Features/Firefox/Windows_Plugin_Hang_UI)
+	* [Yarr 更新](https://bugzilla.mozilla.org/show_bug.cgi?id=740015)
+	* [画像でコードのチャンクサイズを 4096byte から 16384 byte へ](https://bugzilla.mozilla.org/show_bug.cgi?id=811467)
 
 * security:
 	* [TLC 1.1 に対応](https://bugzilla.mozilla.org/show_bug.cgi?id=565047) - [デフォルトオンに](https://bugzilla.mozilla.org/show_bug.cgi?id=733647) するのはまだ
@@ -92,6 +134,7 @@ https://wiki.mozilla.org/Mobile/Fx19
 * WebDev:
 	* [Page Visibility API](http://w3c-test.org/webperf/tests/submission/Microsoft/PageVisibility/) から[接頭辞を削除](https://bugzilla.mozilla.org/show_bug.cgi?id=812086)
 	* [text-transform: full-width](https://developer.mozilla.org/en-US/docs/CSS/text-transform) を実験的にサポート
+	* [Unicode 6.2 サポート](https://bugzilla.mozilla.org/show_bug.cgi?id=795025)
 
 * DevTools:
 	* [スタイルビューで上下キーによる値の増減が可能に](https://bugzilla.mozilla.org/show_bug.cgi?id=722691)
@@ -105,7 +148,7 @@ https://wiki.mozilla.org/Mobile/Fx19
 
 
 
-## <a name="firefox18"/> Firefox 18 (week of 2013/01/06)
+## <a name="firefox18"/> Firefox 18 (2013/01/08)
 https://developer.mozilla.org/ja/docs/Firefox_18_for_developers  
 https://hacks.mozilla.org/2012/10/aurora-18-hidpi-touch-events/  
 https://wiki.mozilla.org/Mobile/Fx18  
@@ -651,6 +694,9 @@ http://hacks.mozilla.org/2011/11/developer-tools-in-firefox-aurora-10/
 	* 更新前の検証期間はサポート期間が重複する最低 2 バージョンと Aurora/Beta 併せて最短 (2+2)*6=24 週間
 	* 更新版案: 7 バージョン毎に延長サポートリリースを更新、各バージョンは 9 バージョン = 54 週間(1年強)サポート
 	* 検証期間については初期提案と同じく最短で 24 週間
+
+* ブックマーク:
+	* 新規プロファイルのデフォルトブックマークに [ライブブックマーク (ニュースフィード) が含まれなくなった](https://bugzilla.mozilla.org/show_bug.cgi?id=696163)
 
 * Addons: [**アドオンがデフォルト互換に**](http://theunfocused.net/2011/11/19/solving-firefoxs-add-on-compatibility-problem/) - 現在設定で無効化されてるが問題なければ有効化される → 有効化された
 	* [プロジェクトページ](https://wiki.mozilla.org/Features/Add-ons/Add-ons_Default_to_Compatible), [メインバグ](https://bugzilla.mozilla.org/show_bug.cgi?id=692664)
