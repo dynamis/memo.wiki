@@ -15,6 +15,7 @@
   * config 設定とドメインホワイトリストがあることに注意
   * [Mozilla の用意したテストページ](https://mozilla.github.io/webrtc-landing/gum_test.html)
 * Skyway での試験実装 https://github.com/nttcom/SkyWay-ScreenShare
+  * [SkyWay ScreenShareを使ってWebRTCの画面共有機能を実装しよう](https://html5experts.jp/yusuke-naka/16445/)
 
 ### その他
 * [Skyway](http://nttcom.github.io/skyway/)
