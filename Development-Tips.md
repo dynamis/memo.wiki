@@ -1,3 +1,5 @@
+# Tips
+
 ## Lazy Getters
 従来の普通の Lazy Getters は strict モードでは getter only プロパティへの代入ができないためエラーになる
 ```
@@ -22,6 +24,43 @@ class MyPoorClass {
 }
 ```
 
+# Utility Functions
+## sleep
+```
+function sleep(msec) {
+  return new Promise(resolve => setTimeout(resolve, msec));
+}
+```
+
+## addEventListener が callback に処理を戻すまで await する
+```
+await new Promise((resolve) => {
+  SOME_OBJECT.addEventListener('EVNET_NAME', resolve, { once: true });
+});
+```
+
+## 文字列が Blob で受信されたときに文字列に戻す
+```
+/**
+ * Convert Blob to String. Please use like:
+ * 
+ * let str = await readBlobString(blob);
+ * @param  {Blob} blob A blob to be converted to string.
+ * @returns {Promise<String>} A promise that returns a converted string.
+ */
+async function readBlobAsString(blob) {
+  const reader = new FileReader();
+  await new Promise((resolve) => {
+    reader.addEventListener('loadend', resolve, { once: true });
+    reader.readAsArrayBuffer(blob);
+  });
+  const buf = reader.result; // contents of blob as a typed array
+  // TODO: currently only support ASCII, need to support utf-8...
+  return String.fromCharCode.apply(null, new Uint8Array(buf));
+}
+```
+
+# Debug
 
 ## JavaScript モジュール
 * Firefox 59 時点ではデフォルト無効なので有効化: `dom.moduleScripts.enabled` = true
