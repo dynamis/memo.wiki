@@ -60,6 +60,43 @@ async function readBlobAsString(blob) {
 }
 ```
 
+## Fluent で定義した文字列ラベルを読み込む
+```
+const defaultFtlFile = './ftl/messages.ftl';
+const defaultLocale = 'ja';
+/**
+ * Generate gettext like function which return UI text lable defined in the FTL file.
+ * When prefix speficied, lookup for both the key with/without prefix.
+ * @param  {String} ftlfile
+ * @param  {String} prefix
+ * @param  {String|Array} locales
+ */
+async function generateGetText(ftlfile = defaultFtlFile, prefix = '', locales = defaultLocale) {
+  const response = await fetch(ftlfile);
+  const messageSourse = await response.text();
+
+  const messageContext = new Fluent.MessageContext(locales);
+  const errors = messageContext.addMessages(messageSourse);
+  if (errors.length) {
+    // in case the .ftl file have syntax error, show them
+    console.log(errors);
+  }
+  /**
+   * Gettext like function which return UI text label defined in the FTL file.
+   * @param   {String} key
+   * @returns {String}
+   */
+  // return key => messageContext.getMessage(`${prefix}${key}`);
+  return (key) => {
+    let message = messageContext.getMessage(`${prefix}${key}`);
+    if (!message) {
+      message = messageContext.getMessage(key);
+    }
+    return message;
+  };
+}
+```
+
 # Debug
 
 ## JavaScript モジュール
