@@ -122,6 +122,19 @@ async function generateGetText(ftlfile = defaultFtlFile, prefix = '', locales = 
 * node で CORS 対応サーバ作るなら https://www.npmjs.com/package/cors 使う
 
 
+## WebSocket
+* socket.ReadyState が OPEN になる前に socket.send() とかするとエラーメッセージなしで処理をそこで終了してしまう。readyState 確認して送信する Wrapper を用意しておくと呼び出しタイミングが早すぎても大丈夫:
+```
+if (socket.readyState === WebSocket.OPEN) {
+  socket.send(JSON.stringify(data));
+} else {
+  socket.addEventListener('open', () => {
+    socket.send(JSON.stringify(data));
+  }, { once: true });
+}
+```
+
+
 ## WebRTC
 * 確認ダイアログを消したければ: `media.navigator.permission.disabled` = true
 * Windows Firefox での WebRTC Indicator を消す方法は用意されていない。userChrome.css で制御する:
