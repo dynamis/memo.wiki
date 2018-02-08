@@ -1,3 +1,28 @@
+## Lazy Getters
+従来の普通の Lazy Getters は strict モードでは getter only プロパティへの代入ができないためエラーになる
+```
+{
+  get item() {
+    delete this.item;
+    return this.item = SOMETHING_HEAVY_TO_LOAD;
+  }
+}
+```
+
+従って class 定義などで使いたい場合はこんな感じ:
+
+```
+class MyPoorClass {
+  get item() {
+    Object.defineProperty(this, 'item', {
+      SOMETHING_HEAVY_TO_LOAD
+    });
+    return this.item;
+  }
+}
+```
+
+
 ## JavaScript モジュール
 * Firefox 59 時点ではデフォルト無効なので有効化: `dom.moduleScripts.enabled` = true
 * \<script src="..." type="module"> を呼び出し側の方の js 読み込みに使用する。読み込まれるモジュール側は script タグでは読み込まないことに注意。
@@ -18,6 +43,7 @@
 * CORS やプリフライトについて:
   * https://www.html5rocks.com/en/tutorials/cors/
   * https://developer.mozilla.org/ja/docs/Web/HTTP/HTTP_access_control
+* node で CORS 対応サーバ作るなら https://www.npmjs.com/package/cors 使う
 
 
 ## WebRTC
