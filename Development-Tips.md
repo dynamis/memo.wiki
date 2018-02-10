@@ -2,6 +2,13 @@
 * [eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [Add jsdoc comments](https://marketplace.visualstudio.com/items?itemName=stevencl.addDocComments)
 * [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
+* [npm](https://marketplace.visualstudio.com/items?itemName=eg2.vscode-npm-script)
+* [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint)
+* [Sort JSON objects](https://marketplace.visualstudio.com/items?itemName=richie5um2.vscode-sort-json)
+* [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
+* [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
+* [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
+* [Sass](https://marketplace.visualstudio.com/items?itemName=robinbentley.sass-indented)
 
 # Tips
 
