@@ -1,3 +1,8 @@
+# VS Code
+* [eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+* [Add jsdoc comments](https://marketplace.visualstudio.com/items?itemName=stevencl.addDocComments)
+* [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
+
 # Tips
 
 ## Lazy Getters
