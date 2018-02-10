@@ -1,4 +1,8 @@
 # VS Code
+* https://vscode-doc-jp.github.io/docs/userguide/codebasics.html
+* https://vscode-doc-jp.github.io/docs/userguide/editingevolved.html
+
+## Extension
 * [eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [Add jsdoc comments](https://marketplace.visualstudio.com/items?itemName=stevencl.addDocComments)
 * [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
