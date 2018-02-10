@@ -13,6 +13,7 @@
 * [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
 * [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
 * [Sass](https://marketplace.visualstudio.com/items?itemName=robinbentley.sass-indented)
+* [File Tree View](https://marketplace.visualstudio.com/items?itemName=DaGhostman.vs-treeview)
 
 # Tips
 
