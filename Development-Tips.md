@@ -2,18 +2,24 @@
 * https://vscode-doc-jp.github.io/docs/userguide/codebasics.html
 * https://vscode-doc-jp.github.io/docs/userguide/editingevolved.html
 
-## Extension
+## Essential Extensions
 * [eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [Add jsdoc comments](https://marketplace.visualstudio.com/items?itemName=stevencl.addDocComments)
 * [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
+
+
+## More Extensions
+* [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
+* [File Tree View](https://marketplace.visualstudio.com/items?itemName=DaGhostman.vs-treeview)
+* [Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+* [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
 * [npm](https://marketplace.visualstudio.com/items?itemName=eg2.vscode-npm-script)
 * [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint)
 * [Sort JSON objects](https://marketplace.visualstudio.com/items?itemName=richie5um2.vscode-sort-json)
-* [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
-* [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
-* [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
+* [Regex Previewer](https://marketplace.visualstudio.com/items?itemName=chrmarti.regex)
 * [Sass](https://marketplace.visualstudio.com/items?itemName=robinbentley.sass-indented)
-* [File Tree View](https://marketplace.visualstudio.com/items?itemName=DaGhostman.vs-treeview)
+* [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
+
 
 # Tips
 
