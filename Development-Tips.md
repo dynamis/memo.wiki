@@ -2,6 +2,29 @@
 * https://vscode-doc-jp.github.io/docs/userguide/codebasics.html
 * https://vscode-doc-jp.github.io/docs/userguide/editingevolved.html
 
+ユーザ設定例:
+```
+{
+    "files.autoGuessEncoding": true,
+    "workbench.colorTheme": "Visual Studio Light",
+    /* "editor.fontFamily": "Source Han Code JP Normal", */
+    "editor.fontSize": 18,
+    "editor.lineHeight": 20,
+    "editor.minimap.enabled": false,
+    "editor.wordWrapColumn": 80,
+    "editor.wrappingIndent": "same",
+    "editor.tabSize": 2,
+    "editor.renderWhitespace": "all",
+    "javascript.referencesCodeLens.enabled": true,
+    "telemetry.enableTelemetry": false,
+    "typescript.check.npmIsInstalled": false,
+    "typescript.implementationsCodeLens.enabled": true,
+    "typescript.referencesCodeLens.enabled": true,
+    "window.zoomLevel": 0,
+    "workbench.sideBar.location": "left",
+}
+```
+
 ## Essential Extensions
 * [eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [Add jsdoc comments](https://marketplace.visualstudio.com/items?itemName=stevencl.addDocComments)
