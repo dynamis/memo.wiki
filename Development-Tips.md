@@ -45,6 +45,30 @@
 
 
 # Tips
+## Idiom
+### オブジェクトの Shallow Copy
+```
+let copied = Object.assign({}, original};
+let copied = { ...original };
+```
+
+### Date 関連
+```
+let minutesLater = new Date(new Date().getTime() + (1000 * 60 * minutes));
+```
+
+### 真偽チェック
+```
+if (['this', 'or', 'that'].includes(string)) { ... }
+```
+
+### async/await
+```
+async function() {
+  await doAsyncSomthing()
+    .catch() { ... }; // プロミスだから普通に catch できる
+}
+```
 
 ## Lazy Getters
 従来の普通の Lazy Getters は strict モードでは getter only プロパティへの代入ができないためエラーになる
