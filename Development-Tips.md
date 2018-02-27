@@ -202,6 +202,24 @@ async function generateGetText(ftlfile = defaultFtlFile, prefix = '', locales = 
 ## 分割代入
 * 右辺が Object ではないものに対して分割代入しようとすると next() メソッドがないとか Iterable じゃないといった類いのエラーが出ることがあるので要注意
 
+## forEach など配列のメソッドと async await
+次のように forEach に渡す関数を async にしてその中で await をしてもその関数の呼び出し元が await をせずに呼び出してくるので配列の次の要素の処理までに待ち時間を入れることができないことに注意
+```
+// このような書き方では sleep は意味がなく一気に処理される
+arr.forEach(async (item) => {
+  console.log(item); // 何か要素毎の処理
+  await sleep(1000);
+});
+
+// async な配列要素処理メソッドは存在しないため要素の処理毎に待ち時間を入れたい場合は for ループ使う
+(async () => {
+  for (let i=0; i < arr.length; i++) {
+    console.log(arr[i]); // 何か要素毎の処理
+    await sleep(1000);
+  }
+})();
+```
+
 
 ## Cross Origin Fetch
 * 単純な GET/POST リクエストではその応答に `Access-Control-Allow-Origin: *` レスポンスヘッダが必要。
