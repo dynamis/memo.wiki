@@ -19,6 +19,14 @@
     $ sudo update-alternatives --install /usr/bin/cpp cpp /usr/bin/cpp-4.9 50
     ```
 
+* 過去のリリースブランチでのビルド
+  * https://hg.mozilla.org/releases/mozilla-release/
+  ```
+  hg clone https://hg.mozilla.org/releases/mozilla-release/
+  cd mozilla-release
+  hg checkout FENNEC_52_0_2_RELEASE
+  ```
+
 * RUST 使うようになってからの注意
 
 ```
