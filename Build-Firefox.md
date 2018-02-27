@@ -28,3 +28,14 @@ a rust std library for that target installed. Try:
   rustup target add armv7-linux-androideabi
 ```
 とかいわれるときは `rustup target add armv7-linux-androideabi` しておく
+
+## ADB
+Ubuntu の apt-get でインストールされる adb は最新版より管理古くてデバイスを認識できないことがある。
+以下のスクリプトでざっくり最新ビルドに入れ替えてしまえば問題ない。
+```
+#!/bin/bash
+wget https://dl.google.com/android/repository/platform-tools-latest-linux.zip
+unzip \platform-tools-latest-linux.zip
+sudo cp platform-tools/adb /usr/bin/adb
+sudo cp platform-tools/fastboot /usr/bin/fastboot
+```
