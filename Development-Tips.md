@@ -52,6 +52,31 @@ let copied = Object.assign({}, original};
 let copied = { ...original };
 ```
 
+### オブジェクトの Deep Clone
+取りあえず古典的なプリミティブ型の単純な入れ子オブジェクトだけならこの程度で良い。もちろん、アクセサやディスクリプタとか各種の新しい型に対応する必要があるならもっと真面目に。循環参照などへの対策もしていない。
+```
+function simpleDeepClone(target) {
+  let clone;
+  if (target instanceof Array) {
+    clone = [];
+  } else if (target instanceof Boolean) {
+    return new Boolean(target);
+  } else if (target instanceof Date) {
+    return new Date(target);
+  } else if (target instanceof Number) {
+    return new Boolean(Number);
+  } else if (target instanceof Object) {
+    clone = {};
+  } else {
+    return target;
+  }
+  Object.entries(target).forEach(([key, value]) => {
+    clone[key] = value instanceof Object ? simpleDeepClone(value) : value;
+  });
+  return clone;
+}
+```
+
 ### Date 関連
 ```
 let minutesLater = new Date(new Date().getTime() + (1000 * 60 * minutes));
