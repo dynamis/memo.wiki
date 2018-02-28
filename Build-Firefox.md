@@ -4,6 +4,7 @@
 ## Android Firefox
 
 * [MDN のビルド手順説明ページ](https://developer.mozilla.org/ja/docs/Mozilla/Developer_Guide/Build_Documentation/Simple_Firefox_for_Android_build)
+  * Windows 以外でビルドできると書いているので Mac でもできそうだが mach bootstrap が通らないし手動でセットアップしてもなかなかビルド通らないとか平気であるので要注意。Ubuntu 用意するのが確実安心。
 
 * 公式版のビルド設定ファイル (mozconfig):
   * mozilla-central: https://dxr.mozilla.org/mozilla-central/source/mobile/android/config/mozconfigs
