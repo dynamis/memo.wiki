@@ -220,6 +220,39 @@ arr.forEach(async (item) => {
 })();
 ```
 
+## async/await と throw
+次のように await せずに anotherAsync を呼ぶとその中で投げられた例外はキャッチされない。これは async 関数の呼び出しは非同期的なものであり、await で呼び出さない限り anotherAsync 内の例外が投げられる前に someAsync 関数の処理を最後まで完了してその返値となる Promise は resolved 状態に移行するため。
+someAsync.catch でキャッチしたいのであれば someAsync の実行完了前に例外を投げる必要があり、呼び出し先の非同期関数での例外をキャッチしたいのであれば oneMoreAsync のように await 付きで呼び出す必要がある。
+```
+async function anotherAsync() {
+  throw new Error("error in anotherAsync");
+}
+async function oneMoreAsync() {
+  throw new Error("error in oneMoreAsync");
+}
+async function someAsync() {
+  anotherAsync();
+  await oneMoreAsync()
+}
+someAsync()
+  .catch(e => {
+    console.log(e);
+  })
+```
+
+同様に、例外を投げる再帰呼び出し async 関数では自己呼び出し時に await を付けなければ再帰呼び出し時の例外をキャッチできなくなる
+```
+async function recursiveAsync(c = 0) {
+  if (c < 3) {
+    // await を付けなければ再帰呼び出し先からの例外をキャッチし損なうので注意
+    await recursiveAsync(c + 1);
+  } else {
+    throw Error(c);
+  }
+}
+recursiveAsync().catch(e => console.log(e));
+```
+
 
 ## Cross Origin Fetch
 * 単純な GET/POST リクエストではその応答に `Access-Control-Allow-Origin: *` レスポンスヘッダが必要。
