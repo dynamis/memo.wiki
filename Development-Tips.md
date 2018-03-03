@@ -92,6 +92,14 @@ function simpleDeepClone(target) {
 ### Date 関連
 ```
 let minutesLater = new Date(new Date().getTime() + (1000 * 60 * minutes));
+
+function isToday(date = new Date()) {
+  const d = new Date(date); // Dateに変換できる数値や文字列を受けられるように
+  const lastMidnight = new Date();
+  lastMidnight.setHours(0, 0, 0, 0);
+  const timeDiff = d.getTime() - lastMidnight.getTime();
+  return timeDiff >= 0 && timeDiff < (1000 * 60 * 60 * 24);
+}
 ```
 
 ### 真偽チェック
