@@ -93,6 +93,12 @@ function simpleDeepClone(target) {
 ```
 let minutesLater = new Date(new Date().getTime() + (1000 * 60 * minutes));
 
+function getLastMidnight(date = new Date()) {
+  const d = new Date(date); // コピーして引数を書き換えない＆Dateに変換できる数値や文字列を受けられるように
+  d.setHours(0, 0, 0, 0);
+  return d;
+}
+
 function isToday(date = new Date()) {
   const d = new Date(date); // Dateに変換できる数値や文字列を受けられるように
   const lastMidnight = new Date();
