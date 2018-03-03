@@ -125,9 +125,9 @@ async function() {
 従来の普通の Lazy Getters は strict モードでは getter only プロパティへの代入ができないためエラーになる
 ```
 {
-  get item() {
-    delete this.item;
-    return this.item = SOMETHING_HEAVY_TO_LOAD;
+  get lazyProperty() {
+    delete this.lazyProperty;
+    return this.lazyProperty = somethingHeavyToLoad();
   }
 }
 ```
@@ -136,11 +136,11 @@ async function() {
 
 ```
 class MyPoorClass {
-  get item() {
-    Object.defineProperty(this, 'item', {
-      SOMETHING_HEAVY_TO_LOAD
+  get lazyProperty() {
+    Object.defineProperty(this, 'lazyProperty', {
+      value: somethingHeavyToLoad(),
     });
-    return this.item;
+    return this.lazyProperty;
   }
 }
 ```
@@ -153,11 +153,23 @@ function sleep(msec) {
 }
 ```
 
-## addEventListener が callback に処理を戻すまで await する
+## addEventListener が callback に処理を戻すまで await する (既に発生済みにイベントを待ち受けない場合に限る)
 ```
-await new Promise((resolve) => {
-  SOME_OBJECT.addEventListener('EVNET_NAME', resolve, { once: true });
-});
+let event = await new Promise((resolve) => {
+    someEventTarget.addEventListener('eventName', resolve, { once: true });
+  });
+```
+
+## ready (open etc) イベントで callback 実行するイベントリスナを await する (既に ready なら即座に、まだなら待ってから実行したい場合)
+```
+let event = await new Promise((resolve) => {
+    if (someEventTarget.readyState === 'READY') {
+      resolve(someEventObject);
+    }
+    else {
+      someEventTarget.addEventListener('ready', resolve, { once: true });
+    }
+  });
 ```
 
 ## 文字列が Blob で受信されたときに文字列に戻す
