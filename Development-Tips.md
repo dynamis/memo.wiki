@@ -294,7 +294,7 @@ arr.forEach(async (item) => {
   * プロミスは一度解決してしまうと再度 then/catch が呼ばれることがない
 
 
-### async/await と throw
+### async/await と throw/catch
 次のように await せずに anotherAsync を呼ぶとその中で投げられた例外はキャッチされない。これは async 関数の呼び出しは非同期的なものであり、await で呼び出さない限り anotherAsync 内の例外が投げられる前に someAsync 関数の処理を最後まで完了してその返値となる Promise は resolved 状態に移行するため。
 someAsync.catch でキャッチしたいのであれば someAsync の実行完了前に例外を投げる必要があり、呼び出し先の非同期関数での例外をキャッチしたいのであれば oneMoreAsync のように await 付きで呼び出す必要がある。
 ```
@@ -325,6 +325,54 @@ async function recursiveAsync(c = 0) {
   }
 }
 recursiveAsync().catch(e => console.log(e));
+```
+
+### async/await と throw/catch 利用時の注意
+await は Promise が解決されるまで待機して resolved の値を取得するが、reject されてしまった場合は catch しなければそこでコードが実行停止されてしまうし `resolved = await asyncFunc()` と代入しようとしていた変数 `resolved` は何も代入されずに `undefined` となってしまうことに注意。
+
+以下、async 関数または Promise を await する場合の挙動を示すコードサンプル
+
+```
+willResolve = async () => {
+  return "resolved";
+}
+willReject = async () => {
+  throw new Error("rejected");
+}
+willResolveExecutor = (resolve, reject) => {
+  resolve("resolved");
+}
+willRejectExecutor = (resolve, reject) => {
+  reject(new Error("rejected"));
+}
+
+(async () => {
+  let resolved = await willResolve().catch(() => {
+    console.log(1, "catched"); // 呼ばれない
+  });
+  console.info(2, resolved); // 2 resolved
+  
+  resolved = await willReject().catch(() => {
+    console.log(3, "catched"); // 3 catched
+  });
+  console.info(4, resolved); // 4 undefined
+
+  resolved = await new Promise(willResolveExecutor).catch(() => {
+    console.log(5, "catched"); // 呼ばれない
+  });
+  console.info(6, resolved); // 6 resolved
+
+  resolved = await new Promise(willRejectExecutor).catch(() => {
+    console.log(7, "catched"); // 7 catched
+  });
+  console.info(8, resolved); // 8 undefined
+
+  resolved = await new Promise(willRejectExecutor); // Error: rejected (キャッチされない)
+  console.info(9, resolved); // これ以降のコードは実行されない
+
+  alert("never executed"); // 例外キャッチしなかったので実行されない
+})();
+
 ```
 
 
