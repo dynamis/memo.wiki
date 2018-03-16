@@ -62,6 +62,7 @@
   * airbnb ルール
   * 単一行の無効化: `// eslint-disable-line <無効化するルール名>` もしくは `// eslint-disable-next-line <無効化するルール名>`
   * 複数行の無効化: `/* eslint-disable <無効化するルール名> */` から `/* eslint-enable <無効化するルール名> */`
+  * その他の調整 https://eslint.org/docs/user-guide/configuring
 * [Prettier で自動統一](https://prettier.io/)
 
 # Tips
