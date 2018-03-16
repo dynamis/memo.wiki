@@ -10,7 +10,8 @@
 ## Firefox DevTools
 
 
-# VS Code
+# Editors
+## VS Code
 * https://vscode-doc-jp.github.io/docs/userguide/codebasics.html
 * https://vscode-doc-jp.github.io/docs/userguide/editingevolved.html
 
@@ -55,6 +56,13 @@
 * [Sass](https://marketplace.visualstudio.com/items?itemName=robinbentley.sass-indented)
 * [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
 
+
+## Coding Rule
+* [eslint で自動チェック](https://eslint.org/)
+  * airbnb ルール
+  * 単一行の無効化: `// eslint-disable-line <無効化するルール名>` もしくは `// eslint-disable-next-line <無効化するルール名>`
+  * 複数行の無効化: `/* eslint-disable <無効化するルール名> */` から `/* eslint-enable <無効化するルール名> */`
+* [Prettier で自動統一](https://prettier.io/)
 
 # Tips
 ## Idiom
