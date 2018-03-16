@@ -59,7 +59,8 @@
 
 ## Coding Rule
 * [eslint で自動チェック](https://eslint.org/)
-  * airbnb ルール
+  * [airbnb ルール](https://github.com/airbnb/javascript)
+    * [モダンでメンテナンスされており一番広く使われているルール](http://www.npmtrends.com/eslint-config-airbnb-vs-eslint-config-standard-vs-eslint-config-google)
   * 単一行の無効化: `// eslint-disable-line <無効化するルール名>` もしくは `// eslint-disable-next-line <無効化するルール名>`
   * 複数行の無効化: `/* eslint-disable <無効化するルール名> */` から `/* eslint-enable <無効化するルール名> */`
   * その他の調整 https://eslint.org/docs/user-guide/configuring
