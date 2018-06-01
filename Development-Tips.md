@@ -70,6 +70,7 @@
 * [Prettier で自動統一](https://prettier.io/)
   * [eslint と一緒に使う場合の手順](https://prettier.io/docs/en/eslint.html)
   * VS Code の設定に `  "editor.formatOnSave": true,` を追加することで保存時の自動整形が実行される
+  * その他の設定: https://prettier.io/docs/en/options.html
   * airbnb 標準ルールに近づけるか整形ルールは prettier 標準にするのかはプロジェクト次第
 
 ``` .sh
@@ -103,7 +104,7 @@ plugins:
 
 ``` .yml
 # .prettierrc:
-# https://prettier.io/docs/en/configuration.html
+# see: https://prettier.io/docs/en/options.html
 printWidth: 120
 tabWidth: 2
 singleQuote: false
