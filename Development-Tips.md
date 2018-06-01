@@ -40,9 +40,10 @@
 
 ## Essential Extensions
 * [eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
-  * `eslint --init` で airbnb ルールを選択して有効化しておけば VS Code 上でエラーチェックが可能
+  * `eslint --init` で airbnb ルールを選択して有効化しておけば VS Code 上でエラーチェックが可能になる
   * `Cmd+Shift+P` で `>eslint fix all auto-fixable problems` を選択するとルールに従った自動整形が可能。但しコード整形に Prettier を使う場合は eslint の自動修正機能は使わないで良い
 * [prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+  * prettier プラグインをインストールしてから `Cmd + ,` で VS Code の設定開いて `  "editor.formatOnSave": true,` を追加することで保存時の自動整形が実行される
 * [Add jsdoc comments](https://marketplace.visualstudio.com/items?itemName=stevencl.addDocComments)
 * [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
 
@@ -69,7 +70,6 @@
   * その他の調整 https://eslint.org/docs/user-guide/configuring
 * [Prettier で自動統一](https://prettier.io/)
   * [eslint と一緒に使う場合の手順](https://prettier.io/docs/en/eslint.html)
-  * VS Code の設定に `  "editor.formatOnSave": true,` を追加することで保存時の自動整形が実行される
   * その他の設定: https://prettier.io/docs/en/options.html
   * airbnb 標準ルールに近づけるか整形ルールは prettier 標準にするのかはプロジェクト次第
 
