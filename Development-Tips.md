@@ -88,7 +88,7 @@ npm install --save-dev eslint-plugin-prettier
 ```
 
 ``` .yml
-# .eslint.yml ファイルの例:
+# .eslint.yml:
 extends: 
   - airbnb-base
   - prettier
@@ -102,8 +102,8 @@ plugins:
 ```
 
 ``` .yml
-# .prettier.yml ファイルの例:
-# .prettierrc
+# .prettierrc:
+# https://prettier.io/docs/en/configuration.html
 printWidth: 120
 tabWidth: 2
 singleQuote: false
