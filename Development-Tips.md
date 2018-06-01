@@ -78,12 +78,13 @@
 # eslint をインストール
 npm install -g eslint
 # eslint の airbnb ルールをインストール
-eslint-config-airbnb-base
+npm install --save-dev eslint-config-airbnb-base
+
 # prettier をインストール
 npm install --save-dev prettier
 # eslint のルールのうちコード整形は上書きで無効化して prettier に任せるプラグイン
 npm install --save-dev eslint-config-prettier
-# prettier のエラーを VS Code 上で表示させたい場合
+# prettier のエラーを VS Code 上で表示させたい場合 (optional)
 npm install --save-dev eslint-plugin-prettier
 
 ```
