@@ -40,6 +40,8 @@
 
 ## Essential Extensions
 * [eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+  * `eslint --init` で airbnb ルールを選択して有効化しておけば VS Code 上でエラーチェックが可能
+  * `Cmd+Shift+P` で `>eslint fix all auto-fixable problems` を選択するとルールに従った自動整形が可能
 * [Add jsdoc comments](https://marketplace.visualstudio.com/items?itemName=stevencl.addDocComments)
 * [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
 
