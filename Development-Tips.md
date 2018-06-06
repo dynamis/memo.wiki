@@ -457,14 +457,7 @@ if (socket.readyState === WebSocket.OPEN) {
 }
 ```
 
-* 単にブラウザ間のメッセージ中継に使うだけなら Socket.io サーバをサクッと立てる
-  * https://socket.io/docs/#using-it-just-as-a-cross-browser-websocket
-
-* 接続切れても再接続させる処理は自分で書く (もしくはモジュールを使う) 必要がある
-  * https://github.com/websockets/ws/wiki/Websocket-client-implementation-for-auto-reconnect
-  * https://www.npmjs.com/package/persistent-ws
-  * https://www.npmjs.com/package/ws-reconnect
-  * https://www.npmjs.com/package/reconnect-ws
+* ブラウザ間のメッセージ中継とか自動再接続とかしたくなったら素の WebSocket を使わず socket.io を使って解決する。
 
 ## WebRTC
 * 確認ダイアログを消したければ: `media.navigator.permission.disabled` = true
