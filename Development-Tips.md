@@ -239,7 +239,9 @@ arr.forEach(async (item) => {
 * プロミスの欠点、向いていない処理
   * うっかりプロミスを返す処理を await などせずに素通ししてしまうと try/catch し損ねる
   * プロミスは一度解決してしまうと再度 then/catch が呼ばれることがない
-
+* プロミス利用時の注意
+  * `Promise.all` は渡すプロミス全てが解決すればその値のリストが得られるが一つでもリジェクトされれば即実行停止 (fail fast) され他の解決した値を取得できない all or nothing な実装であることに注意
+    * 一部のプロミスでエラーがあっても良い処理を並列実行させたい場合は並列処理する [Promise が解決されるかリジェクトされたかに応じて異なる値で解決する map 関数を使って処理する](https://nmaggioni.xyz/2016/10/13/Avoiding-Promise-all-fail-fast-behavior/)とか、他の一部プラットフォームの実装で Promise.when などが提供されているものをユーリティティ関数で実装しておく
 
 ### async/await と throw/catch
 次のように await せずに anotherAsync を呼ぶとその中で投げられた例外はキャッチされない。これは async 関数の呼び出しは非同期的なものであり、await で呼び出さない限り anotherAsync 内の例外が投げられる前に someAsync 関数の処理を最後まで完了してその返値となる Promise は resolved 状態に移行するため。
