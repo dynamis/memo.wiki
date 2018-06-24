@@ -1,7 +1,6 @@
 dynamis のメモ  
 
-* [Firefox の変更点](wiki/firefox-updates)  
-* [実験プロジェクトなど](wiki/experiments)  
+* [Firefox の変更点](wiki/firefox-updates)   
 * [ブラウザベンチマーク](wiki/bench)  
  * [Firefox](wiki/bench-firefox), [Aurora](wiki/bench-aurora), [Nightly](wiki/bench-nightly) 
  * [IE](wiki/bench-ie), [Chrome](wiki/bench-chrome), [Safari](wiki/bench-safari)
