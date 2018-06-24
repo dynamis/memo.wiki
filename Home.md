@@ -1,10 +1,6 @@
 dynamis のメモ  
 
-* [Firefox の変更点](wiki/firefox-updates)   
-* [ブラウザベンチマーク](wiki/bench)  
- * [Firefox](wiki/bench-firefox), [Aurora](wiki/bench-aurora), [Nightly](wiki/bench-nightly) 
- * [IE](wiki/bench-ie), [Chrome](wiki/bench-chrome), [Safari](wiki/bench-safari)
-* [リファレンス](wiki/references)
- * [ライブラリ](wiki/library)  
- * [統計データ](wiki/metrics)
+* [Dev Tips](https://github.com/dynamis/memo/wiki/Development-Tips)
+* [エディタと設定](https://github.com/dynamis/memo/wiki/Editors)
+* [コーディングルール](https://github.com/dynamis/memo/wiki/Coding-Rule)
 * [その他ページ一覧](wiki/_pages)
