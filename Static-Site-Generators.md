@@ -7,6 +7,9 @@
   * gatsby-forty [demo](http://gatsby-forty.surge.sh/)
   * https://github.com/haysclark/gatsby-starter-casper [demo](https://haysclark.github.io/gatsby-starter-casper/)
   * gatsby-dimension [demo](http://gatsby-dimension.surge.sh/)
+  * gatsby-material-starter [demo](https://vagr9k.github.io/gatsby-material-starter/) - NetlifyCMS サポートあり
+  * gatsby-docs-starter [demo](https://gatsby-docs-starter.netlify.com/) - サイドバーのある、チュートリアルなどの簡単なドキュメントサイト向け
+  * gatsby-starter-minimal-blog [demo](https://minimal-blog.netlify.com/) シンプルなブログやステップバイステップコンテンツ
 
 ## 統計データ
 
