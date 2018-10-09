@@ -1,6 +1,7 @@
 ## JavaScript エンジンの名称についてのまとめ
 JavaScript エンジン周りに猿が一杯いて訳分からなくなる人 (自分) のためのまとめメモ。
 
+
 ### SpiderMonkey
 Firefox の JavaScript エンジンの名称。JavaScript エンジンの名称としては SpiderMonkey のみであり、これ以外の 〜monkey は SpiderMonkey の中で使われる JIT エンジンや WebAssembly エンジンなどのモジュール部分を指すことに注意。
 
@@ -31,15 +32,19 @@ https://wiki.mozilla.org/Tamarin
 ### JägerMonkey (JeagerMonkey)
 2010 年 SpiderMonkey で初めて採用された Method JIT エンジン。現在既に使われていない。
 
+2011 年には型推論 (Type Inference) が追加で導入される。
+
 * https://wiki.mozilla.org/JaegerMonkey
+* https://blog.mozilla.org/futurereleases/2011/11/10/type-inference-to-firefox-beta/
 
 
 ### IonMonkey
 2012 年の Firefox 18 以降で使われている Method JIT エンジン。
 
-比較的単純な機械語を生成していた TraceMonkey や JägerMonkey よりも高度な最適化を行い更なる高速化を実現した。
+一旦中間表現 (IR: intermediate representation) に変換してから最適化テクニックを適用する実装の JIT エンジンで、比較的単純な変換で機械語を生成していた TraceMonkey や JägerMonkey よりも更なる高速化を実現した。
 
 * https://blog.mozilla.org/javascript/2012/09/12/ionmonkey-in-firefox-18/
+* https://dev.mozilla.jp/2012/09/ionmonkey-in-firefox-18/
 
 
 ### Baseline JIT
@@ -48,6 +53,7 @@ https://wiki.mozilla.org/Tamarin
 JägerMonkey は IonMonkey 用に最適な設計で作られたものとは言えないもので、インタープリタと IonMonkey の間に入れるのに適した設計の JIT エンジンとして投入された。変数の型に依存する JägerMonkey (IonMonkey) と異なり、型の変更があってもインラインキャッシュチェインを拡張していくだけでインタープリタ実行にまで戻らずに済むほか、IonMonkey と組み合わせて使うのに適した設計の比較的軽量な最適化を行う JIT エンジン。
 
 * https://blog.mozilla.org/javascript/2013/04/05/the-baseline-compiler-has-landed/
+* https://dev.mozilla.jp/2013/04/the-baseline-compiler-has-landed/
 
 
 ### OdinMonkey
@@ -86,8 +92,13 @@ file:///Users/dynamis/temp/wasm-talk-2017/trace.jpg
 ![TraceMonkey](file:///Users/dynamis/temp/wasm-talk-2017/trace.jpg)
 
 
-### WASM/ASM
+### WebAssembly
 
-発端は Mozilla Research が 2009 年から取り組んでいた研究で、2012 年に C/C++ から JavaScript にコンパイルする Emscripten ツールチェインを公開、2013 年にはその出力のフォーマットを asm.js として仕様にまとめ Firefox への最適化実装まで行い、2014 年以降に 3D ゲームエンジンでのデモンストレーションを始めとして asm.js の威力を示したことで業界全体が Web に於ける型固定コードの高速実行環境は JavaScript との後方互換性を維持した asm.js を選ぶこととなる。
+WebAssemlby およびその元となる asm.js の発端は Mozilla Research が 2009 年から取り組んでいた研究。2012 年に C/C++ から JavaScript にコンパイルする Emscripten ツールチェインを公開、2013 年にはその出力のフォーマットを asm.js として仕様にまとめ Firefox への最適化実装まで行い、2014 年以降に 3D ゲームエンジンでのデモンストレーションを始めとして asm.js の威力を示したことで業界全体で Web に於ける型固定コードの高速実行環境として (Google が開発・推進していた PNaCl などではなく) JavaScript との後方互換性を維持した asm.js を選ぶこととなった。
 
 asm.js では型が一意に決まる JavaScript のサブセット記法を定義しただけで、パース時間や転送時間を下げるためのバイナリフォーマットなどの定義は行わなかったが、Virtual Machine も含めて定義したものが WebAssembly。64bit の数値など asm.js にはなかった機能のサポートなども含まており、機能的に等価ではない。なお、WebAssembly のバイナリ形式は実際にそれを実行することとなる、既存の JIT エンジンである IonMonkey や TurboFan で扱いやすくすることも念頭に置いて設計された。
+
+* 最初のアナウンス: https://blog.mozilla.org/luke/2015/06/17/webassembly/
+* Goal and MVP: https://github.com/WebAssembly/design/blob/master/HighLevelGoals.md
+* ブラウザ間の合意とプレビューの終了 (リリース予告): https://lists.w3.org/Archives/Public/public-webassembly/2017Feb/0002.html
+* MVP 以降の追加機能: https://github.com/WebAssembly/design/blob/master/FutureFeatures.md
