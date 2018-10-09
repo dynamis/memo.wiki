@@ -60,5 +60,6 @@ Chrome 69 (V8 v6.9) で導入された WebAssembly の Baseline Compiler
 
 ### その他
 
+* V8 リリースから 10 年の歴史まとめ https://v8.dev/blog/10-years
 * Orinoco: 新しい GC https://v8.dev/blog/orinoco
 * parallel Scavenger: Orinoco の同時並列 GC https://v8.dev/blog/orinoco-parallel-scavenger
