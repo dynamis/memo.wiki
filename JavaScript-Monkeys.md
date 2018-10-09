@@ -8,19 +8,19 @@ Firefox の JavaScript エンジンの名称。JavaScript エンジンの名称�
 https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey
 
 
-### Tamarin
+### Tamarin (deprecated)
 2006/11 に Adobe が (Mozilla との ECMAScript 用 JIT エンジンの共同開発を目指して) Flash で採用する ActionScript 用の JIT エンジン部分を公開したもの。JavaScript 用のエンジンではない。
 
 https://wiki.mozilla.org/Tamarin
 
 
-### ActionMonkey
+### ActionMonkey (deprecated)
 Tamarin を SpiderMonkey に統合しようとしたプロジェクト。Tamarin の開発速度が SpiderMonkey に追いつかないなどを理由に破棄されて TraceMonkey に取って代わられたため正式リリース版に搭載されたことはない。
 
 https://wiki.mozilla.org/Tamarin
 
 
-### TraceMonkey
+### TraceMonkey (deprecated)
 2008 年に公開し、2009 年リリースの Firefox 3.5 にて SpiderMonkey に最初に正式採用された JIT である、Tracing JIT エンジン。現在既に使われていない。
 
 ループ処理を検出する Tracing のオーバーヘッドがあるだけでなく、ネイティブコードも多い JavaScript において Tracing JIT では安定した高速化が実現できず、一般的な JIT 実装である Method JIT の JägerMonkey に置き換えられることになる。
@@ -29,7 +29,7 @@ https://wiki.mozilla.org/Tamarin
 * https://www.mozilla.jp/blog/entry/3800/
 
 
-### JägerMonkey (JeagerMonkey)
+### JägerMonkey / JeagerMonkey (deprecated)
 2010 年 SpiderMonkey で初めて採用された Method JIT エンジン。現在既に使われていない。
 
 2011 年には型推論 (Type Inference) が追加で導入される。
