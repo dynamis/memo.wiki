@@ -23,12 +23,12 @@ Crankshaft の欠点を補うため 2013 年にプロジェクトを開始し 20
 
 CrankShaft よりも高度な最適化を行うだけでなく、13000-16000 行あったプラットフォーム依存コードを 3000 行以下に減らしプラットフォーム依存性を下げる役割も果たしている。
 
+* https://v8.dev/blog/turbofan-jit
 * https://v8.dev/blog/launching-ignition-and-turbofan
 * https://blog.chromium.org/2015/07/revving-up-javascript-performance-with.html
-* https://v8.dev/blog/turbofan-jit
 
 ### Ignition
-2016 年にモバイル端末でのメモリ消費量削減の要求が高まる中、TurboFan のバックエンドとして開発されたインタープリタ。Chrome 53 から順次 (512MB 以下の Android 端末から) 導入され、V8 v5.9 (Chrome 59) で全面採用される。
+2016 年にモバイル端末でのメモリ消費量削減の要求が高まる中、TurboFan のバックエンドとして開発されたインタープリタ。Chrome 53 から順次 (512MB 以下の Android 端末から) 導入され、2017 年に V8 v5.9 (Chrome 59) で全面採用される。
 
 Iginition では AST は Ignition BytecodeGenerator でバイトコードに変換され、Ignition Interpreter が実行する (JavaScript を直接インタープリタ実行するわけではない)。コードがホットになると TurboFan の BytecodeGraphBuilder がバイトコードを TurboFan で最適化する Graph に変換して最適化とコード生成を行う流れ。
 
@@ -36,7 +36,16 @@ Iginition では AST は Ignition BytecodeGenerator でバイトコードに変�
 
 * https://docs.google.com/presentation/d/1OqjVqRhtwlKeKfvMdX6HaCIu9wpZsrzqpIVIwQSuiXQ/edit#slide=id.g1357e6d1a4_0_58
 * https://v8.dev/blog/ignition-interpreter
+* https://v8.dev/blog/launching-ignition-and-turbofan
 * http://benediktmeurer.de/2016/11/25/v8-behind-the-scenes-november-edition/
+
+
+### WebAssembly サポート (特に名称なし？)
+
+WebAssembly に対応する当初は wasm を低レベル TurboFan Graph に変換して従来の TurboFan のパイプラインで処理するだけの実装から開始された。SpiderMonkey における BaldrMonkey と同じようなものなのだが、V8 では OdinMonkey における SIMD の試験サポートのような形で特別な開発がされていたりするわけでも、特別大きなモジュールが作られているわけでもないからか、これに特に名称を付けていない様子 (少なくともアナウンスなどでは言及されていない)。
+
+* https://v8.dev/blog/webassembly-experimental
+* http://benediktmeurer.de/2016/12/20/v8-behind-the-scenes-december-edition/
 
 ### Liftoff
 
