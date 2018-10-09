@@ -76,6 +76,12 @@ JägerMonkey は IonMonkey 用に最適な設計で作られたものとは言�
 * https://medium.com/mozilla-tech/why-webassembly-is-a-game-changer-for-the-web-and-a-source-of-pride-for-mozilla-and-firefox-dda80e4c43cb
 
 
+### RabaldrMonkey
+WebAssembly の Baseline Compiler に付けられた名前。
+
+* https://bugzilla.mozilla.org/show_bug.cgi?id=1316801
+* https://dxr.mozilla.org/mozilla-central/source/js/src/wasm/WasmBaselineCompile.cpp
+
 ### T シャツ
 
 [John Howard](http://www.monkeyink.com/ink/) がデザインした JaegerMonkey, IonMonkey, OdinMonkey, BaldrMonkey の T シャツが作られている:
