@@ -19,7 +19,7 @@ Ignition + TurboFan への切替によって Full codegen (と Crankshaft) は�
 * https://wingolog.org/archives/2011/07/05/v8-a-tale-of-two-compilers
 
 ### TurboFan
-Crankshaft の欠点を補うため 2013 年にプロジェクトを開始し 2015 年に Chrome 41 から段階的に導入され V8 v5.9 (Chrome 59) で全面採用された JavaScript の最適化コンパイラ。
+Crankshaft の欠点を補うため 2013 年にプロジェクトを開始し 2015 年に Chrome 41 (V8 v4.1) から段階的に導入され Chrome 59 (V8 v5.9) で全面採用された JavaScript の最適化コンパイラ。
 
 CrankShaft よりも高度な最適化を行うだけでなく、13000-16000 行あったプラットフォーム依存コードを 3000 行以下に減らしプラットフォーム依存性を下げる役割も果たしている。
 
@@ -28,7 +28,7 @@ CrankShaft よりも高度な最適化を行うだけでなく、13000-16000 行
 * https://blog.chromium.org/2015/07/revving-up-javascript-performance-with.html
 
 ### Ignition
-2016 年にモバイル端末でのメモリ消費量削減の要求が高まる中、TurboFan のバックエンドとして開発されたインタープリタ。Chrome 53 から順次 (512MB 以下の Android 端末から) 導入され、2017 年に V8 v5.9 (Chrome 59) で全面採用される。
+2016 年にモバイル端末でのメモリ消費量削減の要求が高まる中、TurboFan のバックエンドとして開発されたインタープリタ。Chrome 53 から順次 (512MB 以下の Android 端末から) 導入され、2017 年に Chrome 59 (V8 v5.9) で全面採用される。
 
 Iginition では AST は Ignition BytecodeGenerator でバイトコードに変換され、Ignition Interpreter が実行する (JavaScript を直接インタープリタ実行するわけではない)。コードがホットになると TurboFan の BytecodeGraphBuilder がバイトコードを TurboFan で最適化する Graph に変換して最適化とコード生成を行う流れ。
 
@@ -42,13 +42,16 @@ Iginition では AST は Ignition BytecodeGenerator でバイトコードに変�
 
 ### WebAssembly サポート (特に名称なし？)
 
+Chrome 57 (V8 5.7) からデフォルトで WebAssembly サポートが有効に。
+
 WebAssembly に対応する当初は wasm を低レベル TurboFan Graph に変換して従来の TurboFan のパイプラインで処理するだけの実装から開始された。SpiderMonkey における BaldrMonkey と同じようなものなのだが、V8 では OdinMonkey における SIMD の試験サポートのような形で特別な開発がされていたりするわけでも、特別大きなモジュールが作られているわけでもないからか、これに特に名称を付けていない様子 (少なくともアナウンスなどでは言及されていない)。
 
 * https://v8.dev/blog/webassembly-experimental
+* https://v8.dev/blog/v8-release-57
 * http://benediktmeurer.de/2016/12/20/v8-behind-the-scenes-december-edition/
 
 ### Liftoff
 
-V8 v6.9 で導入された WebAssembly の Baseline Compiler
+Chrome 69 (V8 v6.9) で導入された WebAssembly の Baseline Compiler
 
 * https://v8.dev/blog/liftoff
