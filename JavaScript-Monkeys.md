@@ -8,7 +8,7 @@ https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey
 
 
 ### Tamarin
-2006/11 に Adobe が (Mozilla との ECMAScript 用 JIT エンジンの共同開発を目指して) Flash で採用する ActionScript 用の JIT エンジン部分を公開したもの。
+2006/11 に Adobe が (Mozilla との ECMAScript 用 JIT エンジンの共同開発を目指して) Flash で採用する ActionScript 用の JIT エンジン部分を公開したもの。JavaScript 用のエンジンではない。
 
 https://wiki.mozilla.org/Tamarin
 
@@ -80,3 +80,14 @@ JägerMonkey は IonMonkey 用に最適な設計で作られたものとは言�
 ![BaldrMonkey](http://ffp4g1ylyit3jdyti1hqcvtb-wpengine.netdna-ssl.com/luke/files/2016/06/baldr.jpg)
 
 see: https://blog.mozilla.org/luke/2014/01/05/monkeys/
+
+file:///Users/dynamis/temp/wasm-talk-2017/trace.jpg
+
+![TraceMonkey](file:///Users/dynamis/temp/wasm-talk-2017/trace.jpg)
+
+
+### WASM/ASM
+
+発端は Mozilla Research が 2009 年から取り組んでいた研究で、2012 年に C/C++ から JavaScript にコンパイルする Emscripten ツールチェインを公開、2013 年にはその出力のフォーマットを asm.js として仕様にまとめ Firefox への最適化実装まで行い、2014 年以降に 3D ゲームエンジンでのデモンストレーションを始めとして asm.js の威力を示したことで業界全体が Web に於ける型固定コードの高速実行環境は JavaScript との後方互換性を維持した asm.js を選ぶこととなる。
+
+asm.js では型が一意に決まる JavaScript のサブセット記法を定義しただけで、パース時間や転送時間を下げるためのバイナリフォーマットなどの定義は行わなかったが、Virtual Machine も含めて定義したものが WebAssembly。64bit の数値など asm.js にはなかった機能のサポートなども含まており、機能的に等価ではない。なお、WebAssembly のバイナリ形式は実際にそれを実行することとなる、既存の JIT エンジンである IonMonkey や TurboFan で扱いやすくすることも念頭に置いて設計された。
