@@ -61,9 +61,11 @@ JägerMonkey は IonMonkey 用に最適な設計で作られたものとは言�
 
 従来 JavaScript では型推論を行った上でネイティブコードを生成して高速化していたが、ソースコードの時点で型が固定可能・型の変更による ballout が生じる可能性のない記法に限った JavaScript と完全互換なサブセットを asm.js として定義し、型の監視と変更時の ballout などのペナルティ無しで高速実行可能にしたもの。コンパイラとしては既存の JIT エンジン (IonMonkey) をほぼそのまま利用しているものであり、JIT エンジンというよりは asm.js 対応モジュールというべき実装。
 
+なお、OdinMonkey では単に asm.js の実行だけでなく SIMD の試験サポートの実装なども行われていた。
+
 * https://wiki.mozilla.org/Javascript:SpiderMonkey:OdinMonkey
 * http://kripken.github.io/mloc_emscripten_talk/
-
+* https://blog.mozilla.org/javascript/2015/03/10/state-of-simd-js-performance-in-firefox/
 
 ### BaldrMonkey
 2017 年にリリースした WebAssembly 対応モジュール。
@@ -108,3 +110,10 @@ asm.js では型が一意に決まる JavaScript のサブセット記法を定�
 * Goal and MVP: https://github.com/WebAssembly/design/blob/master/HighLevelGoals.md
 * ブラウザ間の合意とプレビューの終了 (リリース予告): https://lists.w3.org/Archives/Public/public-webassembly/2017Feb/0002.html
 * MVP 以降の追加機能: https://github.com/WebAssembly/design/blob/master/FutureFeatures.md
+
+
+### その他
+
+
+* バイトコードキャッシュによる高速起動: https://blog.mozilla.org/javascript/2017/12/12/javascript-startup-bytecode-cache/
+* ストリーミングコンパイラ https://hacks.mozilla.org/2018/01/making-webassembly-even-faster-firefoxs-new-streaming-and-tiering-compiler/
