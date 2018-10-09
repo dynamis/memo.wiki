@@ -1,0 +1,82 @@
+## JavaScript エンジンの名称についてのまとめ
+JavaScript エンジン周りに猿が一杯いて訳分からなくなる人 (自分) のためのまとめメモ。
+
+### SpiderMonkey
+Firefox の JavaScript エンジンの名称。JavaScript エンジンの名称としては SpiderMonkey のみであり、これ以外の 〜monkey は SpiderMonkey の中で使われる JIT エンジンや WebAssembly エンジンなどのモジュール部分を指すことに注意。
+
+https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey
+
+
+### Tamarin
+2006/11 に Adobe が (Mozilla との ECMAScript 用 JIT エンジンの共同開発を目指して) Flash で採用する ActionScript 用の JIT エンジン部分を公開したもの。
+
+https://wiki.mozilla.org/Tamarin
+
+
+### ActionMonkey
+Tamarin を SpiderMonkey に統合しようとしたプロジェクト。Tamarin の開発速度が SpiderMonkey に追いつかないなどを理由に破棄されて TraceMonkey に取って代わられたため正式リリース版に搭載されたことはない。
+
+https://wiki.mozilla.org/Tamarin
+
+
+### TraceMonkey
+2008 年に公開し、2009 年リリースの Firefox 3.5 にて SpiderMonkey に最初に正式採用された JIT である、Tracing JIT エンジン。現在既に使われていない。
+
+ループ処理を検出する Tracing のオーバーヘッドがあるだけでなく、ネイティブコードも多い JavaScript において Tracing JIT では安定した高速化が実現できず、一般的な JIT 実装である Method JIT の JägerMonkey に置き換えられることになる。
+
+* https://andreasgal.com/2008/08/22/tracing-the-web/
+* https://www.mozilla.jp/blog/entry/3800/
+
+
+### JägerMonkey (JeagerMonkey)
+2010 年 SpiderMonkey で初めて採用された Method JIT エンジン。現在既に使われていない。
+
+* https://wiki.mozilla.org/JaegerMonkey
+
+
+### IonMonkey
+2012 年の Firefox 18 以降で使われている Method JIT エンジン。
+
+比較的単純な機械語を生成していた TraceMonkey や JägerMonkey よりも高度な最適化を行い更なる高速化を実現した。
+
+* https://blog.mozilla.org/javascript/2012/09/12/ionmonkey-in-firefox-18/
+
+
+### Baseline JIT
+2013 年に JägerMonkey を置き換える形で投入された Method JIT エンジン。
+
+JägerMonkey は IonMonkey 用に最適な設計で作られたものとは言えないもので、インタープリタと IonMonkey の間に入れるのに適した設計の JIT エンジンとして投入された。変数の型に依存する JägerMonkey (IonMonkey) と異なり、型の変更があってもインラインキャッシュチェインを拡張していくだけでインタープリタ実行にまで戻らずに済むほか、IonMonkey と組み合わせて使うのに適した設計の比較的軽量な最適化を行う JIT エンジン。
+
+* https://blog.mozilla.org/javascript/2013/04/05/the-baseline-compiler-has-landed/
+
+
+### OdinMonkey
+2013 年の Firefox 22 から搭載された asm.js 対応モジュール。
+
+従来 JavaScript では型推論を行った上でネイティブコードを生成して高速化していたが、ソースコードの時点で型が固定可能・型の変更による ballout が生じる可能性のない記法に限った JavaScript と完全互換なサブセットを asm.js として定義し、型の監視と変更時の ballout などのペナルティ無しで高速実行可能にしたもの。コンパイラとしては既存の JIT エンジン (IonMonkey) をほぼそのまま利用しているものであり、JIT エンジンというよりは asm.js 対応モジュールというべき実装。
+
+* https://wiki.mozilla.org/Javascript:SpiderMonkey:OdinMonkey
+* http://kripken.github.io/mloc_emscripten_talk/
+
+
+### BaldrMonkey
+2017 年にリリースした WebAssembly 対応モジュール。
+
+北欧神話において戦争と死の神である Odin の息子が光の神の Baldr であることから付けられた名前。WebAssembly として他のブラウザベンダーと足並みを揃えてリリースを行うようになっていることもあり、コードネームでの説明記事などはあまり見られない。
+
+* https://bugzilla.mozilla.org/show_bug.cgi?id=1234985
+* https://developer.mozilla.org/ja/docs/WebAssembly
+* https://research.mozilla.org/webassembly/
+* https://medium.com/mozilla-tech/why-webassembly-is-a-game-changer-for-the-web-and-a-source-of-pride-for-mozilla-and-firefox-dda80e4c43cb
+
+
+### T シャツ
+
+[John Howard](http://www.monkeyink.com/ink/) がデザインした JaegerMonkey, IonMonkey, OdinMonkey, BaldrMonkey の T シャツが作られている:
+
+![JagerMonkey](https://ffp4g1ylyit3jdyti1hqcvtb-wpengine.netdna-ssl.com/luke/files/2014/01/jagermonkey800.jpg)
+![IonMonkey](https://ffp4g1ylyit3jdyti1hqcvtb-wpengine.netdna-ssl.com/luke/files/2014/01/ION_MONKEY800.jpg)
+![OdinMonkey](https://ffp4g1ylyit3jdyti1hqcvtb-wpengine.netdna-ssl.com/luke/files/2014/01/odinmonkey800.jpg)
+![BaldrMonkey](http://ffp4g1ylyit3jdyti1hqcvtb-wpengine.netdna-ssl.com/luke/files/2016/06/baldr.jpg)
+
+see: https://blog.mozilla.org/luke/2014/01/05/monkeys/
