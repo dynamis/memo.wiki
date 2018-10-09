@@ -2,12 +2,12 @@
 
 V8 周りのモジュール名がいろいろあって分からなくなる人のためのまとめ。
 
-### Full codegen
+### Full codegen (deprecated)
 V8 リリース時のコンパイラ。JavaScript の AST から比較的シンプルな最適化のみを行ってネイティブコードを生成する。
 
 Ignition + TurboFan への切替によって Full codegen (と Crankshaft) は引退する。
 
-### Crankshaft
+### Crankshaft (deprecated)
 2010 年に導入されたコンパイルインフラストラクチャ。Base Compiler で高速なコンパイルをした上で実行時プロファイリングをして最適化コンパイラによる高度な最適化を行うことで、起動時間の短縮とピークパフォーマンスの向上を両立。
 
 内部的には AST から高レベル IR (Hydrogen) と低レベル IR (Lithium) を経て最適化されたネイティブコードの生成をしている。
