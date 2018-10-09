@@ -5,6 +5,7 @@ V8 周りのモジュール名がいろいろあって分からなくなる人�
 ### Full codegen (deprecated)
 V8 リリース時のコンパイラ。JavaScript の AST から比較的シンプルな最適化のみを行ってネイティブコードを生成する。
 
+リリース当初はインタープリタ無しでいきなりコンパイルする実装に驚かれたが、結局その後の JavaScript の言語機能の追加やそのための最適化などを行っていくことができないことや、
 Ignition + TurboFan への切替によって Full codegen (と Crankshaft) は引退する。
 
 ### Crankshaft (deprecated)
@@ -12,13 +13,13 @@ Ignition + TurboFan への切替によって Full codegen (と Crankshaft) は�
 
 内部的には AST から高レベル IR (Hydrogen) と低レベル IR (Lithium) を経て最適化されたネイティブコードの生成をしている。
 
-Ignition + TurboFan への切替によって Crankshaft (と Full codegen) は引退する。
+しかし Full codegen +　Crankshaft による実装では例えば try catch 構文を用いたコードの最適化に対応できず、ECMAScript 5th 以降で追加される新機能に対応していくには 1 万行を超えるアーキテクチャ依存のコードをメンテする必要がある状況だった (完全に最初の V8 設計方針の間違いとしか思えない(笑))。Ignition + TurboFan への切替によって Crankshaft (と Full codegen) は引退する。
 
 * https://blog.chromium.org/2010/12/new-crankshaft-for-v8.html
 * https://wingolog.org/archives/2011/07/05/v8-a-tale-of-two-compilers
 
 ### TurboFan
-2015 年に Chrome 41 から段階的に導入され V8 v5.9 (Chrome 59) で全面採用された JavaScript の最適化コンパイラ。
+Crankshaft の欠点を補うため 2013 年にプロジェクトを開始し 2015 年に Chrome 41 から段階的に導入され V8 v5.9 (Chrome 59) で全面採用された JavaScript の最適化コンパイラ。
 
 CrankShaft よりも高度な最適化を行うだけでなく、13000-16000 行あったプラットフォーム依存コードを 3000 行以下に減らしプラットフォーム依存性を下げる役割も果たしている。
 
