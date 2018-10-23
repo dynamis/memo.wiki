@@ -10,6 +10,8 @@
   * gatsby-material-starter [demo](https://vagr9k.github.io/gatsby-material-starter/) - NetlifyCMS サポートあり
   * gatsby-docs-starter [demo](https://gatsby-docs-starter.netlify.com/) - サイドバーのある、チュートリアルなどの簡単なドキュメントサイト向け
   * gatsby-starter-minimal-blog [demo](https://minimal-blog.netlify.com/) シンプルなブログやステップバイステップコンテンツ
+  * Gatsby 1.x のバグを踏むようなテンプレートもあるので要注意。せめて 2.0 以降対応を選ばないのバージョンアップ大変 https://www.gatsbyjs.org/docs/migrating-from-v1-to-v2/
+    * 
 
 ## 統計データ
 
