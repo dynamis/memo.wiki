@@ -1,5 +1,5 @@
 # Debian
-apt update して死ぬのが嫌なら arm64 のカスタムビルドを使う
+apt update して死ぬのが嫌なら arm64 のカスタムビルドを使う。但しスレッドに書かれているとおり arm64 の widevinecdm は存在しない。
 
 https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881/64
 
