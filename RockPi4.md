@@ -7,7 +7,10 @@ dpkg-reconfigure keyboard-configuration
 ```
 
 ## apt
-Radxa のものを使う: https://wiki.radxa.com/Rockpi4/radxa-apt
+Radxa のものを使うように設定する。標準のもので apt upgrade しちゃうと Chromium や Firefox 起動しなくなったりする。
+
+- http://apt.radxa.com/
+- https://wiki.radxa.com/Rockpi4/radxa-apt
 
 ```
 echo "deb http://apt.radxa.com/stretch/ stretch main" | sudo tee /etc/apt/sources.list.d/apt-radxa-com.list
