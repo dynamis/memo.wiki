@@ -9,7 +9,7 @@ https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-h
 sudo ln -sf /usr/share/zoneinfo/YourArea/YourCity /etc/localtime
 ```
 
-### ロケール背邸
+### ロケール設定
 ```
 sudo dpkg-reconfigure locales
 ```
@@ -40,3 +40,8 @@ sudo apt-get install rockchip-overlay rockchip-fstab
 ```
 
 ## Chromium
+apt install chromium で入れられるやつ起動しない問題
+
+```
+sudo apt-get install libnotify-cil-dev
+```
