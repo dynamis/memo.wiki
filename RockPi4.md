@@ -7,10 +7,15 @@ dpkg-reconfigure keyboard-configuration
 ```
 
 ## apt
-Radxa のものを使うように設定する。標準のもので apt upgrade しちゃうと Chromium や Firefox 起動しなくなったりする。
+標準のもので apt upgrade しちゃうと Chromium や Firefox 起動しなくなったりする。
+Radxa のものを使う。[但しそれでも問題あるらしい](https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881)
 
 - http://apt.radxa.com/
 - https://wiki.radxa.com/Rockpi4/radxa-apt
+
+```
+Radxa’s apt repository is a mess, many of their “stretch ARM64” debs were built on Ubuntu, they will break Debian ARM64 if you run “sudo apt upgrade” without any protection. I blocked most of their packages in /etc/apt/preferences.d, until they fix their repo, you’d better leave those pins as is.
+```
 
 ```
 echo "deb http://apt.radxa.com/stretch/ stretch main" | sudo tee /etc/apt/sources.list.d/apt-radxa-com.list
