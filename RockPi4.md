@@ -6,7 +6,12 @@ https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-h
 ## 基本設定
 ### タイムゾーン設定
 ```
-sudo timedatectl set-timezone Asia/Tokyo
+sudo ln -sf /usr/share/zoneinfo/YourArea/YourCity /etc/localtime
+```
+
+### ロケール背邸
+```
+sudo dpkg-reconfigure locales
 ```
 
 ### キーボード設定変更
