@@ -1,5 +1,5 @@
 # Debian
-apt update して死ぬのが嫌ならカスタムビルドを使う
+apt update して死ぬのが嫌なら arm64 のカスタムビルドを使う
 
 https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881/64
 
