@@ -1,6 +1,12 @@
-# Debian の設定
+# Debian
 
-## キーボード設定変更
+## 基本設定
+### タイムゾーン設定
+```
+sudo timedatectl set-timezone Asia/Tokyo
+```
+
+### キーボード設定変更
 次のコマンドで変更して再起動。最初の選択は Generic 105 のままでよい
 ```
 dpkg-reconfigure keyboard-configuration
