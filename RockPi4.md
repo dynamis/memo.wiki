@@ -1,7 +1,7 @@
 # 設定
 
 ## キーボード設定変更
-次のコマンドで変更して再起動。最初の選択は Generic 101 でよい
+次のコマンドで変更して再起動。最初の選択は Generic 105 のままでよい
 ```
 dpkg-reconfigure keyboard-configuration
 ```
