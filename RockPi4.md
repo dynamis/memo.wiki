@@ -20,6 +20,30 @@ sudo dpkg-reconfigure locales
 dpkg-reconfigure keyboard-configuration
 ```
 
+### CPU 周波数 (governor) 変更
+0-3 と 4,5 のコアが同一周波数で動作するので、0,4 の二つに対して設定すれば十分:
+
+```sh
+cpufreq-set -g performance
+cpufreq-set -g performance -c 4
+cpufreq-info | grep current
+```
+
+### GPU 周波数 (governor) 変更
+専用コマンドを使うのでは無く `/sys/class/devfreq/ff9a0000.gpu/` 配下のファイルを読み書きすれば変更可能。リダイレクト後の処理には sudo が効かない (ため `sudo sh -c '...'` する) ことに注意。
+
+```sh
+cat /sys/class/devfreq/ff9a0000.gpu/available_governors
+cat /sys/class/devfreq/ff9a0000.gpu/available_frequencies
+sudo sh -c 'echo performance > /sys/class/devfreq/ff9a0000.gpu/governor'
+cat /sys/class/devfreq/ff9a0000.gpu/cur_freq
+```
+
+ref:
+- ck-env のスクリプトを利用してもよい https://github.com/ctuning/ck-env/tree/master/platform.init/firefly-linux
+- rockchip の説明ページ: gpu (mali) governor http://opensource.rock-chips.com/wiki_Mali
+
+
 ## apt
 標準のもので apt upgrade しちゃうと Chromium や Firefox 起動しなくなったりする。
 Radxa のものを使う。[但しそれでも問題あるらしい](https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881)
