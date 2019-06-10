@@ -44,6 +44,15 @@ ref:
 - ck-env のスクリプトを利用してもよい https://github.com/ctuning/ck-env/tree/master/platform.init/firefly-linux
 - rockchip の説明ページ: gpu (mali) governor http://opensource.rock-chips.com/wiki_Mali
 
+### TCP/UDP offload (checksumming) の無効化
+特に問題が無ければ良いが、通信が不安定な場合などは [TCP/UDP offload が不安定な要因になっているという報告がある](https://forum.radxa.com/t/does-this-affect-rock-pi-4/1086) ので無効化する必要がありそう。
+
+```sh
+sudo apt install ethtool
+sudo ethtool -k eth0
+sudo ethtool -K eth0 rx off tx off
+sudo ethtool -k eth0
+```
 
 ## apt
 標準のもので apt upgrade しちゃうと Chromium や Firefox 起動しなくなったりする。
