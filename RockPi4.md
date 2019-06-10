@@ -1,7 +1,8 @@
 # Debian
 apt update して死ぬのが嫌なら arm64 のカスタムビルドを使う。但しスレッドに書かれているとおり arm64 の widevinecdm は存在しない？
 
-https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881/64
+https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases
+https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881
 
 ## 基本設定
 ### タイムゾーン設定
@@ -46,7 +47,7 @@ ref:
 
 ## apt
 標準のもので apt upgrade しちゃうと Chromium や Firefox 起動しなくなったりする。
-Radxa のものを使う。[但しそれでも問題あるらしい](https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881)
+Radxa のものを使う。但し、[それでも問題あるらしい](https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881) ので現実的には[解消済みのカスタムビルド](https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases)を使う (または同様に Radxa のパッケージに対する無視リストを記載する) しか無いかも。
 
 - http://apt.radxa.com/
 - https://wiki.radxa.com/Rockpi4/radxa-apt
