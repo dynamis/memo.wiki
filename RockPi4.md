@@ -1,5 +1,5 @@
 # Debian
-`apt update` したら Ubuntu 向けのパッケージがインストールされて辛いのでカスタムビルドを使う。但しスレッドに書かれているとおり arm64 の widevinecdm は存在しない？
+`apt update` したら Ubuntu 向けのパッケージがインストールされて辛いのでカスタムビルドを使う。但しスレッドに書かれているとおり arm64 の widevinecdm は存在しないのだとすると Paravi の再生は不可能。
 
 https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases
 https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881
