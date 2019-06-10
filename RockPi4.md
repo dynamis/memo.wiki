@@ -1,8 +1,11 @@
-# Debian
+# RockPi4 (Debian) メモ
+- 公式 Debian Desktop イメージ: https://wiki.radxa.com/Rockpi4/downloads
+  - 公式解説 Wiki ページ: https://wiki.radxa.com/Rockpi4/Debian
+
 `apt update` したら Ubuntu 向けのパッケージがインストールされて辛いのでカスタムビルドを使う。但しスレッドに書かれているとおり arm64 の widevinecdm は存在しないのだとすると Paravi の再生は不可能。
 
-https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases
-https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881
+- https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases
+- https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881
 
 ## 基本設定
 ### タイムゾーン設定
@@ -75,3 +78,10 @@ sudo apt-get install rockchip-overlay rockchip-fstab
 
 ### Chromium
 chrome://flags/#enable-quic で `Experimental QUIC protocol` を Enabled にすると `http/2+quic/43` で通信され YouTube 再生時の waiting が減る。
+
+----------------------------------------
+# RockPi4 (Ubuntu) メモ
+- 公式 Ubuntu Server イメージ: https://wiki.radxa.com/Rockpi4/downloads
+  - 公式解説 Wiki ページ: https://wiki.radxa.com/Rockpi4/Ubuntu
+
+公式手順通りで Ubuntu Mate のデスクトップ環境がインストールされるが、Chromium の GPU アクセラレーションが殆どオフになっており YouTube のフレームドロップ率が高くなりすぎる。
