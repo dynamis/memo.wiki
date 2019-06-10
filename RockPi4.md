@@ -86,4 +86,4 @@ chrome://flags/#enable-quic で `Experimental QUIC protocol` を Enabled にす�
 
 公式手順通りで Ubuntu Mate のデスクトップ環境がインストールされるが、Chromium の GPU アクセラレーションが殆どオフになっており YouTube のフレームドロップ率が高くなりすぎる。
 
-[NanoPC-T4 向けの Ubuntu ベース環境](http://wiki.friendlyarm.com/wiki/index.php/NanoPC-T4) ではしっかりビルドされているので何とかなるはずだが
+[NanoPi NEO4](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO4) などの [FriendlyDesktop_18.04_for_RK3399](http://wiki.friendlyarm.com/wiki/index.php/FriendlyDesktop_18.04_for_RK3399) ではしっかりビルドされているので何とかなるはずだが
