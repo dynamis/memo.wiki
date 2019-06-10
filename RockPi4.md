@@ -63,3 +63,6 @@ sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install rockchip-overlay rockchip-fstab
 ```
+
+### Chromium
+chrome://flags/#enable-quic で `Experimental QUIC protocol` を Enabled にすると `http/2+quic/43` で通信され YouTube 再生時の waiting が減る。
