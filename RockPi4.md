@@ -48,7 +48,7 @@ ref:
 - rockchip の説明ページ: gpu (mali) governor http://opensource.rock-chips.com/wiki_Mali
 
 ### TCP/UDP offload (checksumming) の無効化
-特に問題が無ければ良いが、通信が不安定な場合などは [TCP/UDP offload が不安定な要因になっているという報告がある](https://forum.radxa.com/t/does-this-affect-rock-pi-4/1086) ので無効化する必要がありそう。
+特に問題が無ければ良いが、[少なくとも Ubuntu では TCP/UDP offload が不安定な要因になっているという報告がある](https://forum.radxa.com/t/does-this-affect-rock-pi-4/1086) ので通信が不安定な場合は無効化する。
 
 ```sh
 sudo apt install ethtool
