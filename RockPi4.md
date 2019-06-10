@@ -62,10 +62,3 @@ sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install rockchip-overlay rockchip-fstab
 ```
-
-## Chromium
-apt install chromium で入れられるやつ起動しない問題
-
-```
-sudo apt-get install libnotify-cil-dev
-```
