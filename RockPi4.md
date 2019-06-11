@@ -72,7 +72,8 @@ sudo ethtool -k eth0
 ### armbian-config
 Armbian では `raspi-config` 的なコマンド `armbian-config` が用意されているのでそれを使う。
 
-Tinkerboard 向けに解説している記事も参考に: https://qiita.com/BlueBlue/items/ce104abefd5b385e1980
+- armbian-configを使って簡単に初期設定を行う方法 https://www.suke-blog.com/armbian-config/
+- Tinkerboard 向けに記事: https://qiita.com/BlueBlue/items/ce104abefd5b385e1980
 
 ## apt
 標準のもので apt upgrade しちゃうと Chromium や Firefox 起動しなくなったりする。
