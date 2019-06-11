@@ -3,6 +3,7 @@
 ## ビルドイメージ
 - Armbian (Ubuntu Bionic / Desibn Stretch) https://dl.armbian.com/rockpi-4b/archive/
   - ダウンロードページ (簡単な説明も) https://www.armbian.com/rock-pi-4/
+  - 公式ドキュメント https://docs.armbian.com/
   - Debian の Desktop 版など archive URL にしか置いてないビルドもあるので dl.armbian.com からダウンロードするのが良い
   - Radxa 公式イメージよりも安定して使えるのでオススメかも
 - Radxa 公式 Debian Desktop イメージ: https://wiki.radxa.com/Rockpi4/downloads
