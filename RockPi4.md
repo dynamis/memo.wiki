@@ -1,15 +1,19 @@
-# RockPi4 (Debian)
+# RockPi4
 
 ## ビルドイメージ
-- Armbian によるビルドイメージ https://dl.armbian.com/rockpi-4b/archive/
+- Armbian (Ubuntu Bionic / Desibn Stretch) https://dl.armbian.com/rockpi-4b/archive/
   - ダウンロードページ (簡単な説明も) https://www.armbian.com/rock-pi-4/
-  - Ubuntu Bionic と Debian Stretch のビルドイメージがある。archive URL にしか置いてないビルドもあるので dl.armbian.com からダウンロードするのが良い
+  - Debian の Desktop 版など archive URL にしか置いてないビルドもあるので dl.armbian.com からダウンロードするのが良い
   - Radxa 公式イメージよりも安定して使えるのでオススメかも
 - Radxa 公式 Debian Desktop イメージ: https://wiki.radxa.com/Rockpi4/downloads
   - 公式解説 Wiki ページ: https://wiki.radxa.com/Rockpi4/Debian
-  - `apt update` したら Ubuntu 向けのパッケージがインストールされて辛い。辛すぎる。
+  - `apt update` したら Ubuntu 向けのパッケージがインストールされて辛い。辛すぎる。カスタムビルドや Armbian のビルドの方が良い。
 - カスタム ARM64 Debian ビルドイメージ https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases
   - https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881
+- Radxa 公式 Ubuntu Server イメージ: https://wiki.radxa.com/Rockpi4/downloads
+  - 公式解説 Wiki ページ: https://wiki.radxa.com/Rockpi4/Ubuntu
+  - 公式手順通りで Ubuntu Mate のデスクトップ環境がインストールされるが、Chromium の GPU アクセラレーションが殆どオフになっており YouTube のフレームドロップ率が高くなりすぎる。Armbian のビルドの方が良い。
+
 
 ## 基本設定
 ### タイムゾーン設定
@@ -47,6 +51,8 @@ sudo sh -c 'echo performance > /sys/class/devfreq/ff9a0000.gpu/governor'
 cat /sys/class/devfreq/ff9a0000.gpu/cur_freq
 ```
 
+note: Debian で確認済み。Ubuntu Bionic では該当ファイルが無いため他の方法が必要。未確認。
+
 ref:
 - ck-env のスクリプトを利用してもよい https://github.com/ctuning/ck-env/tree/master/platform.init/firefly-linux
 - rockchip の説明ページ: gpu (mali) governor http://opensource.rock-chips.com/wiki_Mali
@@ -80,14 +86,5 @@ sudo apt-get upgrade
 sudo apt-get install rockchip-overlay rockchip-fstab
 ```
 
-### Chromium
+## Chromium
 chrome://flags/#enable-quic で `Experimental QUIC protocol` を Enabled にすると `http/2+quic/43` で通信され YouTube 再生時の waiting が減る。
-
-----------------------------------------
-# RockPi4 (Ubuntu) メモ
-- 公式 Ubuntu Server イメージ: https://wiki.radxa.com/Rockpi4/downloads
-  - 公式解説 Wiki ページ: https://wiki.radxa.com/Rockpi4/Ubuntu
-
-公式手順通りで Ubuntu Mate のデスクトップ環境がインストールされるが、Chromium の GPU アクセラレーションが殆どオフになっており YouTube のフレームドロップ率が高くなりすぎる。
-
-[NanoPi NEO4](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO4) などの [FriendlyDesktop_18.04_for_RK3399](http://wiki.friendlyarm.com/wiki/index.php/FriendlyDesktop_18.04_for_RK3399) ではしっかりビルドされているので何とかなるはずだが
