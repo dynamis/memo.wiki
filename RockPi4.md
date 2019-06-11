@@ -69,6 +69,11 @@ sudo ethtool -K eth0 rx off tx off
 sudo ethtool -k eth0
 ```
 
+### armbian-config
+Armbian では `raspi-config` 的なコマンド `armbian-config` が用意されているのでそれを使う。
+
+Tinkerboard 向けに解説している記事も参考に: https://qiita.com/BlueBlue/items/ce104abefd5b385e1980
+
 ## apt
 標準のもので apt upgrade しちゃうと Chromium や Firefox 起動しなくなったりする。
 Radxa のものを使う。但し、[それでも問題あるらしい](https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881) ので現実的には[解消済みのカスタムビルド](https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases)を使う (または同様に Radxa のパッケージに対する無視リストを記載する) しか無いかも。
