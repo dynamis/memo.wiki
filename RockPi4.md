@@ -1,11 +1,15 @@
-# RockPi4 (Debian) メモ
-- 公式 Debian Desktop イメージ: https://wiki.radxa.com/Rockpi4/downloads
+# RockPi4 (Debian)
+
+## ビルドイメージ
+- Armbian によるビルドイメージ https://dl.armbian.com/rockpi-4b/archive/
+  - ダウンロードページ (簡単な説明も) https://www.armbian.com/rock-pi-4/
+  - Ubuntu Bionic と Debian Stretch のビルドイメージがある。archive URL にしか置いてないビルドもあるので dl.armbian.com からダウンロードするのが良い
+  - Radxa 公式イメージよりも安定して使えるのでオススメかも
+- Radxa 公式 Debian Desktop イメージ: https://wiki.radxa.com/Rockpi4/downloads
   - 公式解説 Wiki ページ: https://wiki.radxa.com/Rockpi4/Debian
-
-`apt update` したら Ubuntu 向けのパッケージがインストールされて辛いのでカスタムビルドを使う。但しスレッドに書かれているとおり arm64 の widevinecdm は存在しないのだとすると Paravi の再生は不可能。
-
-- https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases
-- https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881
+  - `apt update` したら Ubuntu 向けのパッケージがインストールされて辛い。辛すぎる。
+- カスタム ARM64 Debian ビルドイメージ https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases
+  - https://forum.radxa.com/t/new-custom-debian-arm64-build-4-4-154-c83-is-finally-here/881
 
 ## 基本設定
 ### タイムゾーン設定
