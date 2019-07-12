@@ -23,6 +23,6 @@ unofficial ファイルとして提供しいろいろな所で説明している
 - unofficial branding ロゴファイルをソースツリー以外で配付・利用許諾している配布元は見たことがない
   - [デザイナーのサイト](http://blog.seanmartell.com/brands/) にリストはされているがオリジナルファイルの配布元として掲載されているわけではないし利用許諾を行っているページでもない。
 - [Debian による Firefox 商標利用停止問題が起きた当時 (2006 年) のやりとり](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=354622#44) では Mozilla 側は unofficial branding は Nightly/Alpha 版でありテスト・安定性・品質などがリリース版に相当しないことを表す意図で使われているためリリース品質を意図する場合に使うなといっていた
-  - ある程度安定しているビルドに対して使うべきロゴではないという意図はなくなったというような話がない限り、テストビルドや安定性を未検証のビルド以外では使うべきではないと考えられる
+  - その後 Nightly なども専用のブランディングロゴが用意されたため Mozilla 謹製の Nightly/Alpha 版であることを示す意図は無くなっていると思われるが、安定ビルドに対して使うべきロゴではないという話が撤回されていない限り (というか例え Mozilla が撤回していてもユーザの解釈としては変わらないと思われるため)、テストビルドや安定性未検証のビルド以外では例え Mozilla から利用許諾が得られるとしても使うべきではない
 - unofficial branding ロゴは[商標登録されていない](https://www.mozilla.org/en-US/foundation/trademarks/list/)
   - G-Fox は明らかに unofficial branding のロゴをベースにしているが商標上類似とみられるようなものではない。 
