@@ -9,13 +9,15 @@ TL;DR
 登録商標リスト: https://www.mozilla.org/en-US/foundation/trademarks/list/
 
 ## アンオフィシャルブランディングロゴについて
-mozilla-central のソースツリーに [unofficial branding ファイル群](https://dxr.mozilla.org/mozilla-central/source/browser/branding/unofficial) が含まれているがこれに対してライセンスは設定されていないように見える。
+mozilla-central のソースツリーに [unofficial branding ファイル群](https://dxr.mozilla.org/mozilla-central/source/browser/branding/unofficial) が含まれているがこれに対してライセンスは設定されておらず、ロゴファイルの利用には Mozilla からの個別明示的な利用許諾が必要なファイルと思われる。
+
+unofficial ファイルとして提供しいろいろな所で説明している文章などから、一般に第三者が利用しても構わないと許諾を与えているという解釈をすることで利用可能と考えることは出来るが、個人レベルならともかく企業の法務レベルではそのような解釈 (リスク) は認められないのが普通。
 
 - Mozilla のソースツリーのライセンスは about:license ([license.html](https://dxr.mozilla.org/mozilla-central/source/toolkit/content/license.html)) に記載 
   - デフォルトライセンスは [MPL 2.0](https://www.mozilla.org/en-US/MPL/2.0/)
   - 画像などは Creative Commons にするなどという記述はないので画像も含めて MPL 2.0 の元で提供されている
-  - しかし MPL 2.0 では `This License does not grant any rights in the trademarks, service marks, or logos of any Contributor` という技術があり、商標・サービスマーク・ロゴは MPL 2.0 での利用許諾対象から除外される
-  - 従って、ロゴファイルは別途明示的なライセンス記述がない限り OSS ライセンスで配付されていないことになる
+  - しかし MPL 2.0 では `This License does not grant any rights in the trademarks, service marks, or logos of any Contributor` という記述があり、商標・サービスマーク・ロゴは MPL 2.0 での利用許諾対象から除外される
+  - 従って、ロゴファイルは別途明示的なライセンス記述がない限り OSS ライセンスで著作権の利用許諾がされていない
 - unofficial branding ファイルに対して個別ライセンスの明示はソースツリー上に見当たらない
   - [Firefox の名前とロゴは使うなと書いてる](https://dxr.mozilla.org/mozilla-central/source/browser/LICENSE) が unofficial への言及はない 
 - unofficial branding ロゴファイルをソースツリー以外で配付・利用許諾している配布元は見たことがない
