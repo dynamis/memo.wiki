@@ -1,0 +1,24 @@
+# Mozilla Firefox のロゴの取り扱いについて
+TL;DR 
+- アンオフィシャルブランディングロゴは明示的な著作権利用許諾が与えられていないように見える
+- 個人レベルでは Mozilla が容認しているため問題ないが、企業でリリースする製品などにおいては Mozilla から個別明示的な許可を得るか、利用せずに別のブランディングに置き換えるのが無難
+- オフィシャルブランティングロゴは Mozilla がビルドするオフィシャルブラウザと Debian などのごく一部例外的な OSS プロジェクトでのみ個別に利用許諾が与えられている。著作権および商標権の双方で Mozilla が権利を保持しておりその利用には Mozilla が用意しているガイドラインに従って利用する。カスタムブラウザなどで利用することは一般的には許諾されない。
+
+## オフィシャルブランドロゴについて
+商標および著作権の両方を Mozilla が保持しており、ガイドラインなどで許諾されている範囲以外の利用については個別明示的な許可が必要: https://mozilla.design/firefox/
+登録商標リスト: https://www.mozilla.org/en-US/foundation/trademarks/list/
+
+## アンオフィシャルブランディングロゴについて
+mozilla-central のソースツリーに [unofficial branding ファイル群](https://dxr.mozilla.org/mozilla-central/source/browser/branding/unofficial) が含まれているがこれに対してライセンスは設定されていないように見える。
+
+- Mozilla のソースツリーのライセンスは about:license ([license.html](https://dxr.mozilla.org/mozilla-central/source/toolkit/content/license.html)) に記載 
+  - デフォルトライセンスは [MPL 2.0](https://www.mozilla.org/en-US/MPL/2.0/)
+  - 画像などは Creative Commons にするなどという記述はないので画像も含めて MPL 2.0 の元で提供されている
+  - しかし MPL 2.0 では `This License does not grant any rights in the trademarks, service marks, or logos of any Contributor` という技術があり、商標・サービスマーク・ロゴは MPL 2.0 での利用許諾対象から除外される
+  - 従って、ロゴファイルは別途明示的なライセンス記述がない限り OSS ライセンスで配付されていないことになる
+- unofficial branding ファイルに対して個別ライセンスの明示はソースツリー上に見当たらない
+  - [Firefox の名前とロゴは使うなと書いてる](https://dxr.mozilla.org/mozilla-central/source/browser/LICENSE) が unofficial への言及はない 
+- unofficial branding ロゴファイルをソースツリー以外で配付・利用許諾している配布元は見たことがない
+  - [デザイナーのサイト](http://blog.seanmartell.com/brands/) にリストはされているがオリジナルファイルの配布元として掲載されているわけではないし利用許諾を行っているページでもない。
+- unofficial branding ロゴは[商標登録されていない](https://www.mozilla.org/en-US/foundation/trademarks/list/)
+  - G-Fox は明らかに unofficial branding のロゴをベースにしているが商標上類似とみられるようなものではない。 
