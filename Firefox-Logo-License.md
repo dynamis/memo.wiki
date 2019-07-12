@@ -9,7 +9,7 @@ TL;DR
 登録商標リスト: https://www.mozilla.org/en-US/foundation/trademarks/list/
 
 ## アンオフィシャルブランディングロゴについて
-mozilla-central のソースツリーに [unofficial branding ファイル群](https://dxr.mozilla.org/mozilla-central/source/browser/branding/unofficial) が含まれているがこれに対してライセンスは設定されておらず、ロゴファイルの利用には Mozilla からの個別明示的な利用許諾が必要なファイルと思われる。
+mozilla-central のソースツリーに [unofficial branding ファイル群](https://dxr.mozilla.org/mozilla-central/source/browser/branding/unofficial) が含まれているが、以下の通りこれに対してライセンスは設定されておらず、ロゴファイルの利用には Mozilla からの個別明示的な利用許諾が必要なファイルと思われる。
 
 unofficial ファイルとして提供しいろいろな所で説明している文章などから、一般に第三者が利用しても構わないと許諾を与えているという解釈をすることで利用可能と考えることは出来るが、個人レベルならともかく企業の法務レベルではそのような解釈 (リスク) は認められないのが普通。
 
