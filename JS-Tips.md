@@ -1,8 +1,3 @@
-# see also:
-* [DevTools](DevTools)
-* [Editors](Editors) 
-* [Coding Rule](Coding-Rule)
-
 # Tips
 ## Idiom
 ### オブジェクトの Shallow Copy
